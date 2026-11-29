@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-26T10:25:32Z",
+  "publication": "2026-11-29T09:49:32Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -29119,7 +29119,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "1991-09-03",
       "tld_updated": [
-        "2026-11-02"
+        "2026-11-28"
       ],
       "annotations": {
         "rdap_source": "supplemental",
@@ -29133,12 +29133,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 22882,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "088ad52a5e8e9adf54345cb21753a54f71bfb8e2674f08b02b64ab53f45eab9f"
-        },
         {
           "key_tag": 53666,
           "algorithm": 8,
@@ -114637,7 +114631,7 @@
         "iana": {
           "sponsor": "InterNetX Corp.",
           "admin": "InterNetX",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "InterNetX, Corp",
@@ -114656,7 +114650,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-07-03",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ],
       "events": {
         "delegation": "2014-08-16"
@@ -114683,6 +114677,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "44371eb8133d637de5a5f08b4465f9f92624d581808bb4547635815d455bd804"
+        },
+        {
+          "key_tag": 18221,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "ea7331b0edbbd1346f47b7ebfc338e6432f706b25916200f7c81c2bc305e6229"
         }
       ],
       "nameservers": [
@@ -147896,7 +147896,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "1989-08-27",
       "tld_updated": [
-        "2026-11-18"
+        "2026-11-28"
       ],
       "annotations": {
         "rdap_source": "IANA",
@@ -147914,12 +147914,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 5134,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "2e7f12833596203dbef32dbcebc2cfd2f6d3aa4432a9bb39927394c6cf1a844a"
-        },
         {
           "key_tag": 5027,
           "algorithm": 8,
@@ -174958,7 +174952,7 @@
         "iana": {
           "sponsor": "InterNetX Corp.",
           "admin": "InterNetX",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "InterNetX, Corp",
@@ -174977,7 +174971,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-07-09",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ],
       "events": {
         "delegation": "2015-07-24"
@@ -175004,6 +174998,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "8414f09570e69f8ff6099ef53136aa4304a85fe21bcb1f65e937af7c5e5133cd"
+        },
+        {
+          "key_tag": 49150,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "fc843608041f2405b9fc0b4a9503ce37447e77d733a32e4733d56393994ad7b3"
         }
       ],
       "nameservers": [
@@ -176508,7 +176508,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2025-08-27"
+        "2026-11-28"
       ],
       "events": {
         "delegation": "2015-09-26"
@@ -176536,6 +176536,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "cd787970d0a7de33bc49589fb72d41bde6db32c4470c93c170eb8f2d25978128"
+        },
+        {
+          "key_tag": 24169,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "534c8672005ebd079fac2863f9ca002e587adec2d6f1d22e9dcb9630923c7544"
         }
       ],
       "nameservers": [
