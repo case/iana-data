@@ -1,6 +1,6 @@
 {
   "RDAP_BOOTSTRAP": {
-    "last_checked": "2026-11-29T09:49:04Z",
+    "last_checked": "2026-11-30T10:59:54Z",
     "headers": {
       "etag": "\"1182e-642f50662aab6-gzip\"",
       "last_modified": "Thu, 06 Nov 2025 23:00:01 GMT"
@@ -15,15 +15,15 @@
     }
   },
   "TLD_LIST": {
-    "last_checked": "2026-11-29T09:49:04Z",
+    "last_checked": "2026-11-30T10:59:54Z",
     "headers": {
       "etag": "\"2548-643b0e096fc2a\"",
       "last_modified": "Sun, 16 Nov 2025 07:07:01 GMT"
     },
     "cache_data": {
       "url": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
-      "etag": "W/\"2528-66164f0a17180-br\"",
-      "last_modified": "Sun, 29 Nov 2026 07:07:02 GMT",
+      "etag": "W/\"2528-661790e78d180-br\"",
+      "last_modified": "Mon, 30 Nov 2026 07:07:02 GMT",
       "cache_control": "public, max-age=600, s-maxage=600",
       "cache_max_age": "600",
       "last_downloaded": "2026-11-21T09:09:52Z"
@@ -34,7 +34,7 @@
       "etag": "W/\"329e3-19aa7ccdea5-br\"",
       "last_modified": "Fri, 21 Nov 2025 19:03:32 GMT"
     },
-    "last_checked": "2026-11-29T09:49:10Z",
+    "last_checked": "2026-11-30T10:59:56Z",
     "last_downloaded": "2025-11-21T19:03:32Z",
     "last_changed": "2025-11-21T19:03:10Z",
     "cache_data": {
@@ -42,22 +42,22 @@
     }
   },
   "IPTOASN": {
-    "last_downloaded": "2026-11-29T06:03:12Z",
-    "last_checked": "2026-11-29T09:49:33Z",
-    "run_id": "46231738699"
+    "last_downloaded": "2026-11-30T06:44:41Z",
+    "last_checked": "2026-11-30T11:00:15Z",
+    "run_id": "46368472784"
   },
   "GTLDS_JSON": {
-    "last_checked": "2026-11-29T09:49:10Z",
+    "last_checked": "2026-11-30T10:59:56Z",
     "cache_data": {
       "url": "https://www.icann.org/resources/registries/gtlds/v2/gtlds.json",
-      "last_modified": "Sun, 29 Nov 2026 05:47:15 GMT",
+      "last_modified": "Mon, 30 Nov 2026 05:47:17 GMT",
       "cache_control": "max-age=28800",
       "cache_max_age": "28800",
-      "last_downloaded": "2026-11-29T09:49:10Z"
+      "last_downloaded": "2026-11-30T10:59:56Z"
     }
   },
   "IANA_TLDS_SCHEMA": {
-    "last_checked": "2026-11-29T09:49:04Z",
+    "last_checked": "2026-11-30T10:59:54Z",
     "cache_data": {
       "url": "https://data.iana.org/TLD/v1/tlds-schema.json",
       "etag": "W/\"44d6-65de5ed5420ca-br\"",
@@ -68,7 +68,7 @@
     }
   },
   "IANA_TLDS": {
-    "last_checked": "2026-11-29T09:49:05Z",
+    "last_checked": "2026-11-30T10:59:54Z",
     "cache_data": {
       "url": "https://data.iana.org/TLD/v1/tlds.json",
       "etag": "W/\"2c7da7-66156dbffe336-br\"",
