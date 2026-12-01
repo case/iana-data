@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-01T18:34:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -22,7 +22,7 @@
       "iana": {
         "sponsor": "Universal Postal Union",
         "admin": "Universal Postal Union",
-        "tech": "Identity Digital Inc."
+        "tech": "Identity Digital Limited"
       },
       "icann": {
         "registry_operator": "Universal Postal Union",
@@ -41,7 +41,7 @@
     "rdap_server": "https://rdap.identitydigital.services/rdap/",
     "tld_created": "2012-08-07",
     "tld_updated": [
-      "2025-05-15"
+      "2026-11-30"
     ],
     "events": {
       "delegation": "2012-08-07"
@@ -67,6 +67,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "5b8265dc3f1952980ab5369253c4a4ed9d674d91b8c39360b22a7deaef168fe0"
+      },
+      {
+        "key_tag": 14545,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "8358c342b8d702addb46c3917c5040f2514381ecdf5413ce54f51b4ca3309015"
       }
     ],
     "nameservers": [

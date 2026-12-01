@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-01T18:34:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.nic.ntt/rdap/",
     "tld_created": "2015-01-08",
     "tld_updated": [
-      "2025-12-11"
+      "2026-11-30"
     ],
     "events": {
       "delegation": "2015-02-03"
@@ -57,10 +57,10 @@
     },
     "ds_records": [
       {
-        "key_tag": 25342,
+        "key_tag": 16642,
         "algorithm": 8,
         "digest_type": 2,
-        "digest": "ea2c4b6b2ba73249c5827c4c5058c61f90337bd0ae315021f26bcee9e132f5d4"
+        "digest": "56fa947afd56a5f7bbd0d7a810d6f5caf81c3abe7dc0f9b3a2f06a512f47ecff"
       }
     ],
     "nameservers": [

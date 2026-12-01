@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-29T09:49:32Z",
+  "publication": "2026-12-01T18:34:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -2097,7 +2097,7 @@
       "rdap_server": "https://rdap.nic.accountant/",
       "tld_created": "2015-02-05",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-03-25"
@@ -2128,6 +2128,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d07b6b81becef22a22bf731c3eb8932cb97414e494675ef8c7771d4b768ab6f5"
+        },
+        {
+          "key_tag": 99,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "ffb96f84f820d9d6e4fbf2378286cfb280e3c55052bb71a5655056bf684186b7"
         }
       ],
       "nameservers": [
@@ -16987,7 +16993,7 @@
       "rdap_server": "https://rdap.nic.baseball/",
       "tld_created": "2016-09-29",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2016-10-30"
@@ -17014,6 +17020,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "440e52af38c50a3e6eddd224aa4c2ddb50a3b6313ebd36baaace8ff520d03a07"
+        },
+        {
+          "key_tag": 45407,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "ca1691d2cc91b3b0ab2166bfd47ec4cbbbe156c7ffd40841d2a775ae2f0243b2"
         }
       ],
       "nameservers": [
@@ -20879,7 +20891,7 @@
       "rdap_server": "https://rdap.nic.bid/",
       "tld_created": "2014-02-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2014-03-02"
@@ -20910,6 +20922,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "72f2c783cc339208a8dfe0411272ce3a327c4610b3fd6dd67b6e4c5b27b868bb"
+        },
+        {
+          "key_tag": 8021,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "116cff4341a26dfbb5ead737a904351d0dbcafc17f377b158b8ed5ab4d294195"
         }
       ],
       "nameservers": [
@@ -135273,7 +135291,7 @@
       "rdap_server": "https://rdap.nic.ntt/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2025-12-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-02-03"
@@ -135295,10 +135313,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 25342,
+          "key_tag": 16642,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "ea2c4b6b2ba73249c5827c4c5058c61f90337bd0ae315021f26bcee9e132f5d4"
+          "digest": "56fa947afd56a5f7bbd0d7a810d6f5caf81c3abe7dc0f9b3a2f06a512f47ecff"
         }
       ],
       "nameservers": [
@@ -147713,7 +147731,7 @@
         "iana": {
           "sponsor": "Universal Postal Union",
           "admin": "Universal Postal Union",
-          "tech": "Identity Digital Inc."
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Universal Postal Union",
@@ -147732,7 +147750,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2012-08-07",
       "tld_updated": [
-        "2025-05-15"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2012-08-07"
@@ -147758,6 +147776,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "5b8265dc3f1952980ab5369253c4a4ed9d674d91b8c39360b22a7deaef168fe0"
+        },
+        {
+          "key_tag": 14545,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "8358c342b8d702addb46c3917c5040f2514381ecdf5413ce54f51b4ca3309015"
         }
       ],
       "nameservers": [
@@ -160680,7 +160704,7 @@
       "rdap_server": "https://rdap.nic.sakura/rdap/",
       "tld_created": "2015-06-04",
       "tld_updated": [
-        "2025-12-03"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-07-02"
@@ -160701,10 +160725,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 52330,
+          "key_tag": 33247,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "1ec9c8bb9dec28f30de9520fac9478b2dc3be4b6e12bc7c5469ac3e0e3fd63cb"
+          "digest": "20abe484b7bfd42ce1ec17801a775c77c10d2573ba49724fa75852aa5e68850e"
         }
       ],
       "nameservers": [
