@@ -34,7 +34,7 @@ provenance = "github-attestations"
 [[tools.jactionlint]]
 version = "2.6.0"
 backend = "packslip:github.com/jdx/jactionlint"
-specifiers = ["v2.6.0"]
+specifiers = ["2.6.0"]
 
 [tools.jactionlint."platforms.linux-arm64"]
 checksum = "sha256:c726185a85f26d09aa94ea556509a19827979074b35d65f357f3a4947573e934"

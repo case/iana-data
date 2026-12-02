@@ -18,4 +18,4 @@ locked = true
 uv = "0.13.9"
 shellcheck = "0.11.0"
 dprint = "0.65.0"
-jactionlint = "v2.6.0"
+jactionlint = "2.6.0"

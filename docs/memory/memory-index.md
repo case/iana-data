@@ -11,6 +11,7 @@ Agents: consult before suggesting layout, naming, dependencies, vendors, or conv
 
 ## Log (newest first)
 
+- [2026-11-27 Renovate mise tag prefix](log/2026-11-27-renovate-mise-prefix.md) - Renovate's mise github backend kept jactionlint's `v` tag prefix, which mise drops, so a policy `packageRules` entry strips it for that tool; a test fails if a tool it names sets `version_prefix`. Renovate 44.234.1 also wanted `dependencyDashboard` as `{"enabled": false}`
 - [2026-11-19 Renovate for mise.toml](log/2026-11-19-mise-renovate.md) - Dependabot cannot read `mise.toml`, so a weekly workflow runs Renovate's `mise` manager with the job's `GITHUB_TOKEN`. One policy file holds it to `mise.toml`, a fail-closed 7-day wait and `mise lock` in safe mode; repository config and caller variables cannot override it. A committed `mise.lock` pins each tool's checksum on four platforms, strict for this repo only, and one pinned mise reads it everywhere. The image digest is rotated by hand
 - [2026-11-11 Dependabot cooldown](log/2026-11-11-dependabot-cooldown.md) - the Dependabot cooldown is 7 days for every ecosystem, down from 14, and manual bumps follow the same rule
 - [2026-11-11 iptoasn labels](log/2026-11-11-iptoasn-labels.md) - iptoasn reworded its labels, drifting 72 of 74 curated `asn` names. The old spellings moved to `archived.asn` and 82 new ones joined `source_names.asn`, matched by ASN number and kept only when a full build shows them on a TLD nameserver address
