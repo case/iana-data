@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.sony.com",
-    "whois_server": "whois.nic.sony",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-03-06",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-04-16"
@@ -65,6 +64,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "f783850c3c82680a57c926b79098ee5de999772dcf6745a56fcab20ce9330de5"
+      },
+      {
+        "key_tag": 20305,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "f89fb0bcf8226ba577b1d54f6bf8169296394fecd6571af46be0ca171ef8adf6"
       }
     ],
     "nameservers": [

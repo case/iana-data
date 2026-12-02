@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -19,52 +19,83 @@
         "tech": "CANAL+ TELECOM"
       }
     },
-    "registry_url": "https://www.dom-enic.com",
-    "whois_server": "whois.mediaserv.net",
+    "registry_url": "http://www.nic.mq",
+    "whois_server": "whois.nic.mq",
+    "rdap_server": "https://rdap.nic.mq/",
     "tld_created": "1997-03-28",
     "tld_updated": [
-      "2021-10-18"
+      "2026-12-02"
     ],
     "annotations": {
+      "rdap_source": "IANA",
       "country_name_iso": "Martinique",
+      "as_org_aliases": [
+        "Netnod AB",
+        "Packet Clearing House"
+      ],
+      "as_org_slugs": [
+        "netnod",
+        "packet-clearing-house"
+      ],
       "geographic_scope": "country"
     },
     "nameservers": [
       {
-        "hostname": "ns1-fr.mediaserv.net",
+        "hostname": "d.nic.fr",
         "ipv4": [
           {
-            "ip": "185.56.51.194",
-            "asn": 36924,
-            "as_org": "GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS",
-            "as_country": "CI"
+            "ip": "194.0.9.1",
+            "asn": 2484,
+            "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_country": "FR"
           }
         ],
-        "ipv6": []
+        "ipv6": [
+          {
+            "ip": "2001:678:c::1",
+            "asn": 2484,
+            "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_country": "FR"
+          }
+        ]
       },
       {
-        "hostname": "ns1-gp.mediaserv.net",
+        "hostname": "f.ext.nic.fr",
         "ipv4": [
           {
-            "ip": "213.188.172.1",
-            "asn": 21351,
-            "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-            "as_country": "GP"
+            "ip": "194.146.106.46",
+            "asn": 8674,
+            "as_org": "NETNOD-IX Netnod AB",
+            "as_country": "SE"
           }
         ],
-        "ipv6": []
+        "ipv6": [
+          {
+            "ip": "2001:67c:1010:11::53",
+            "asn": 8674,
+            "as_org": "NETNOD-IX Netnod AB",
+            "as_country": "SE"
+          }
+        ]
       },
       {
-        "hostname": "ns1-mq.mediaserv.net",
+        "hostname": "g.ext.nic.fr",
         "ipv4": [
           {
-            "ip": "213.16.20.3",
-            "asn": 21351,
-            "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-            "as_country": "GP"
+            "ip": "194.0.36.1",
+            "asn": 42,
+            "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+            "as_country": "US"
           }
         ],
-        "ipv6": []
+        "ipv6": [
+          {
+            "ip": "2001:678:4c::1",
+            "asn": 42,
+            "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+            "as_country": "US"
+          }
+        ]
       }
     ]
   }

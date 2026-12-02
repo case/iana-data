@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.playstation.com",
-    "whois_server": "whois.nic.playstation",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-09-24",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-11-07"
@@ -65,6 +64,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "a730646c6d6a5e9ad966881eea96e688600d163a409ae2bfe3a33bdbc780211a"
+      },
+      {
+        "key_tag": 21892,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "6934a8e61120fe79a3b3c3e451c20c5b3c998d74d827ccd0651e45d61ba61de6"
       }
     ],
     "nameservers": [

@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.kia.com",
-    "whois_server": "whois.nic.kia",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-09-17",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-09-26"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "f0e9a6aaf2b84cdd23a98ec5926f0d9f921351207278b1d02ef8067895466377"
+      },
+      {
+        "key_tag": 54049,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "79f1d3e8d9f05c0a624d5e98c277d20b11e2a1d36056cc92a8a7d56f04164fbd"
       }
     ],
     "nameservers": [

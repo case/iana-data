@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.brother.com/",
-    "whois_server": "whois.nic.brother",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-04-09",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-05-12"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "8955e563809e8dfe8f6b18fb0b23ad043dc6957e2aac1a5f2c8b4ca3244270eb"
+      },
+      {
+        "key_tag": 14344,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "31cbe6308e2e52339c7ab40c37804f6d3c4a1b86f653815981d85f0d032f9a5f"
       }
     ],
     "nameservers": [

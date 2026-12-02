@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.hyundai.com",
-    "whois_server": "whois.nic.hyundai",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-09-17",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-09-26"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "d4178e0bd6ef00a383544da7d1856cb37034c64a64cf70d1e08d67bb9ee2e3b2"
+      },
+      {
+        "key_tag": 13940,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "f7c1b389d1011102a40bb45e38953c5bed8e31f360df791f5b629ece934dc7f7"
       }
     ],
     "nameservers": [

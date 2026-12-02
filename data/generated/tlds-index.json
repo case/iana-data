@@ -1,6 +1,6 @@
 {
   "description": "Index of per-TLD data files at data/generated/tld/",
-  "publication": "2026-12-01T18:34:25Z",
+  "publication": "2026-12-02T23:50:34Z",
   "count": 1603,
   "tlds": [
     {
@@ -315,7 +315,7 @@
       "delegated": true,
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-02"
       ]
     },
     {
@@ -887,7 +887,7 @@
       "delegated": true,
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-01"
       ]
     },
     {
@@ -1326,10 +1326,7 @@
       "tld": "bl",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2007-10-10"
-      ]
+      "tld_created": "2007-10-11"
     },
     {
       "tld": "black",
@@ -1596,10 +1593,7 @@
       "tld": "bq",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2010-12-20",
-      "tld_updated": [
-        "2010-12-20"
-      ]
+      "tld_created": "2010-12-20"
     },
     {
       "tld": "br",
@@ -1625,7 +1619,7 @@
       "delegated": true,
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-22"
+        "2026-12-01"
       ]
     },
     {
@@ -1652,7 +1646,7 @@
       "delegated": true,
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -2714,7 +2708,7 @@
       "delegated": true,
       "tld_created": "2015-04-23",
       "tld_updated": [
-        "2024-09-11"
+        "2026-12-02"
       ]
     },
     {
@@ -3557,10 +3551,7 @@
     {
       "tld": "eh",
       "type": "cctld",
-      "delegated": false,
-      "tld_updated": [
-        "1999-09-26"
-      ]
+      "delegated": false
     },
     {
       "tld": "email",
@@ -3631,7 +3622,7 @@
       "delegated": true,
       "tld_created": "2015-02-19",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -4041,7 +4032,7 @@
       "delegated": true,
       "tld_created": "2015-10-29",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -4356,7 +4347,7 @@
       "delegated": true,
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ]
     },
     {
@@ -4590,7 +4581,7 @@
       "delegated": true,
       "tld_created": "1996-07-25",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-02"
       ]
     },
     {
@@ -5211,7 +5202,7 @@
       "delegated": true,
       "tld_created": "2016-05-13",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ]
     },
     {
@@ -5337,7 +5328,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -5508,7 +5499,7 @@
       "delegated": true,
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6247,7 +6238,7 @@
       "delegated": true,
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6337,7 +6328,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6679,7 +6670,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -7433,10 +7424,7 @@
       "tld": "mf",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2008-05-29"
-      ]
+      "tld_created": "2007-10-11"
     },
     {
       "tld": "mg",
@@ -7516,7 +7504,7 @@
       "delegated": true,
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -7786,7 +7774,7 @@
       "delegated": true,
       "tld_created": "1997-03-28",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-02"
       ]
     },
     {
@@ -8047,7 +8035,7 @@
       "delegated": true,
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -9033,7 +9021,7 @@
       "delegated": true,
       "tld_created": "2015-09-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -9645,7 +9633,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10005,7 +9993,7 @@
       "delegated": true,
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
@@ -10311,7 +10299,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10608,7 +10596,7 @@
       "delegated": true,
       "tld_created": "2015-12-23",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10662,7 +10650,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10815,7 +10803,7 @@
       "delegated": true,
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
@@ -11540,7 +11528,7 @@
       "delegated": true,
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -11585,7 +11573,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -11835,10 +11823,7 @@
       "tld": "um",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2008-04-21",
-      "tld_updated": [
-        "2008-04-20"
-      ]
+      "tld_created": "2008-04-21"
     },
     {
       "tld": "unicom",
@@ -12367,7 +12352,7 @@
       "delegated": true,
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
