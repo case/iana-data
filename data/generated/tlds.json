@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-02T23:50:34Z",
+  "publication": "2026-12-04T02:50:07Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -76306,7 +76306,7 @@
       "rdap_server": "https://rdap.nic.gf/",
       "tld_created": "1996-07-25",
       "tld_updated": [
-        "2026-12-02"
+        "2026-12-03"
       ],
       "annotations": {
         "rdap_source": "IANA",
@@ -76321,6 +76321,14 @@
         ],
         "geographic_scope": "country"
       },
+      "ds_records": [
+        {
+          "key_tag": 19198,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "61e4ba9aec0937db0670704f021167185a73085b0e875562cc84c3f8e080bef3"
+        }
+      ],
       "nameservers": [
         {
           "hostname": "d.nic.fr",
@@ -126365,7 +126373,7 @@
       "rdap_server": "https://rdap.nic.mq/",
       "tld_created": "1997-03-28",
       "tld_updated": [
-        "2026-12-02"
+        "2026-12-03"
       ],
       "annotations": {
         "rdap_source": "IANA",
@@ -126380,6 +126388,14 @@
         ],
         "geographic_scope": "country"
       },
+      "ds_records": [
+        {
+          "key_tag": 25065,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "4a0980ce0f3e3a86a9b39207c499be588973b7113f15a360e9c34879e3a58540"
+        }
+      ],
       "nameservers": [
         {
           "hostname": "d.nic.fr",
@@ -140507,11 +140523,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-03"
       ],
       "events": {
         "delegation": "2016-07-15"
@@ -140539,6 +140554,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a4b88bfb2b883fdf8ca5630562061fd5d7979f203962d1f4c5a0c9d79c4d3aff"
+        },
+        {
+          "key_tag": 25979,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "9b36378c3785023963d0e86130dd4429586427036c7d8d5b2ed8829bdab59f31"
         }
       ],
       "nameservers": [

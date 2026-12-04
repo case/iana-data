@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-02T23:50:34Z",
+  "publication": "2026-12-04T02:50:07Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -24,7 +24,7 @@
     "rdap_server": "https://rdap.nic.mq/",
     "tld_created": "1997-03-28",
     "tld_updated": [
-      "2026-12-02"
+      "2026-12-03"
     ],
     "annotations": {
       "rdap_source": "IANA",
@@ -39,6 +39,14 @@
       ],
       "geographic_scope": "country"
     },
+    "ds_records": [
+      {
+        "key_tag": 25065,
+        "algorithm": 13,
+        "digest_type": 2,
+        "digest": "4a0980ce0f3e3a86a9b39207c499be588973b7113f15a360e9c34879e3a58540"
+      }
+    ],
     "nameservers": [
       {
         "hostname": "d.nic.fr",
