@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-05T10:08:57Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -33,7 +33,7 @@
     "rdap_server": "https://rdap.nic.weatherchannel/",
     "tld_created": "2016-01-22",
     "tld_updated": [
-      "2026-03-01"
+      "2026-12-04"
     ],
     "events": {
       "delegation": "2016-01-28"
