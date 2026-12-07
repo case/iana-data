@@ -395,7 +395,7 @@ Dependencies:
 - [tenacity](https://github.com/jd/tenacity) - Friendly HTTP retries
 - [selectolax](https://github.com/rushter/selectolax) - HTML parsing
 - [jsonschema](https://github.com/python-jsonschema/jsonschema) - Validates the IANA TLD JSON against IANA's schema
-- [pyright](https://github.com/microsoft/pyright) - Type checking
+- [ty](https://github.com/astral-sh/ty) - Type checking
 - [pytest](https://github.com/pytest-dev/pytest/) - Testing & coverage framework
 - [pycountry](https://github.com/pycountry/pycountry/) - ISO 3166 country code name mapping
 

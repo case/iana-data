@@ -7,6 +7,7 @@ guarded by ``__main__``; importing only adjusts sys.path and pulls helpers.
 import importlib.util
 import json
 from pathlib import Path
+from typing import Any
 
 import httpx2
 import pytest
@@ -203,7 +204,7 @@ def test_enrich_places_skips_place_without_info_link():
 
 def test_enrich_places_subtypes_none_processes_subtypeless_entries():
     # The country-coordinates overlay entries carry an info_link but no subtype.
-    overlay: dict = {
+    overlay: dict[str, dict[str, Any]] = {
         "bv": {"info_link": "https://en.wikipedia.org/wiki/Bouvet_Island"},
         "tk": {"info_link": "https://en.wikipedia.org/wiki/Tokelau"},
     }
@@ -219,7 +220,9 @@ def test_enrich_places_subtypes_none_processes_subtypeless_entries():
 def test_enrich_places_default_filter_skips_subtypeless_entries():
     # Guard: under the default GEO_SUBTYPES filter, a subtypeless overlay-style
     # entry is not processed (so the two files don't cross-contaminate).
-    overlay: dict = {"bv": {"info_link": "https://en.wikipedia.org/wiki/Bouvet_Island"}}
+    overlay: dict[str, dict[str, Any]] = {
+        "bv": {"info_link": "https://en.wikipedia.org/wiki/Bouvet_Island"}
+    }
     with _client(_coords_handler) as client:
         added, failed = fpc.enrich_places(overlay, client, refresh=False, delay=0)
     assert added == 0
@@ -284,7 +287,7 @@ def test_check_coordinates_ignores_antimeridian_wrap():
 
 
 def test_check_coordinates_subtypes_none_processes_overlay():
-    overlay: dict = {
+    overlay: dict[str, dict[str, Any]] = {
         "bv": {
             "info_link": "https://en.wikipedia.org/wiki/Bouvet_Island",
             "coordinates": {"lat": 0.0, "lon": 0.0},

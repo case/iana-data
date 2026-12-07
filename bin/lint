@@ -54,8 +54,8 @@ group "Python: ruff check (${paths[*]})" \
   uv run ruff check "${paths[@]}"
 group "Python: ruff format --check (${paths[*]})" \
   uv run ruff format --check "${paths[@]}"
-group "Python: pyright (${paths[*]})" \
-  uv run pyright "${paths[@]}"
+group "Python: ty check (${paths[*]})" \
+  uv run ty check "${paths[@]}"
 group "Shell: shellcheck (${#shell_scripts[@]} scripts under bin/)" \
   shellcheck "${shell_scripts[@]}"
 group "JSON: parse + canonical format (whole repo)" \

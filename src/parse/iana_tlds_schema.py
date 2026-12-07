@@ -9,6 +9,7 @@ from typing import Any
 
 from jsonschema import Draft202012Validator
 from jsonschema.exceptions import SchemaError
+from jsonschema.protocols import Validator
 from referencing import Registry
 from referencing.exceptions import Unresolvable
 
@@ -30,7 +31,7 @@ _HOLLOW_DOCUMENT: dict[str, Any] = {
 _EXTERNAL_REFERENCE = "schema refers outside itself:"
 
 
-def _validator(schema: Any) -> Draft202012Validator:
+def _validator(schema: Any) -> Validator:
     # An empty registry: a $ref outside the schema is refused, never fetched.
     # Formats are assertions only with a checker; format-nongpl supplies them.
     return Draft202012Validator(
