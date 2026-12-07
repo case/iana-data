@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-01T18:34:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.nic.baseball/",
     "tld_created": "2016-09-29",
     "tld_updated": [
-      "2024-05-11"
+      "2026-11-30"
     ],
     "events": {
       "delegation": "2016-10-30"
@@ -62,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "440e52af38c50a3e6eddd224aa4c2ddb50a3b6313ebd36baaace8ff520d03a07"
+      },
+      {
+        "key_tag": 45407,
+        "algorithm": 13,
+        "digest_type": 2,
+        "digest": "ca1691d2cc91b3b0ab2166bfd47ec4cbbbe156c7ffd40841d2a775ae2f0243b2"
       }
     ],
     "nameservers": [

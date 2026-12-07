@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.toray.com",
-    "whois_server": "whois.nic.toray",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-04-16",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-05-01"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "940a6f87f2d2482fc5541e20e646f38bb0535e7700d3317690bb42030c822d2c"
+      },
+      {
+        "key_tag": 56201,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "168f742b7c62970234957ede70875b51f65a954ce56bc2289d4610a1adb5a44b"
       }
     ],
     "nameservers": [

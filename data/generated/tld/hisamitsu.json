@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.gmoregistry.com/en/",
-    "whois_server": "whois.nic.gmo",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2016-05-13",
     "tld_updated": [
-      "2023-06-12"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2016-06-02"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "02836f0e9fdb7e3ca5983577ccfed953698bd173d92a2e65650f73f14c39ac8d"
+      },
+      {
+        "key_tag": 54209,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "9b52f5da29db4437b5c3c9b3e3f7a0ac01fa8e73b857512917aec743b5a2a858"
       }
     ],
     "nameservers": [

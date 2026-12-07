@@ -32,7 +32,24 @@
     "mergeConfidence": "never",
     "minimumReleaseAge": "never"
   },
-  "dependencyDashboard": false,
+  "dependencyDashboard": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "description": "mise drops a leading v from GitHub release tags, but Renovate's mise github backend keeps it unless version_prefix is set. See docs/memory/log/2026-11-27-renovate-mise-prefix.md.",
+      "matchManagers": [
+        "mise"
+      ],
+      "matchDepNames": [
+        "jactionlint"
+      ],
+      "matchDatasources": [
+        "github-releases"
+      ],
+      "extractVersion": "^v?(?<version>.+)$"
+    }
+  ],
   "branchPrefix": "renovate-mise/",
   "groupName": "mise tools",
   "separateMajorMinor": false,

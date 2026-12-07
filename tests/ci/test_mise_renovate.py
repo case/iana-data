@@ -5,6 +5,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -81,7 +82,8 @@ def renovate_inputs(facts) -> dict[str, str]:
         ("groupName", "mise tools"),
         ("prConcurrentLimit", 1),
         ("branchConcurrentLimit", 1),
-        ("dependencyDashboard", False),
+        # 44.234.1 asks to migrate the boolean form, and check-report.py fails on that warning.
+        ("dependencyDashboard", {"enabled": False}),
         ("platformCommit", "enabled"),
         # Without it, a repository run that ends in an error can still exit 0.
         ("exitCodeForErrors", True),
@@ -92,6 +94,37 @@ def renovate_inputs(facts) -> dict[str, str]:
 )
 def test_policy_setting(policy, key, expected):
     assert policy.get(key) == expected
+
+
+REPO_MISE_TOML = REPO_ROOT / "mise.toml"
+# Renovate's mise github backend keeps a tag's `v`; mise names tag `v2.6.0` as version `2.6.0`.
+GITHUB_BACKEND_V_RULE = {
+    "matchManagers": ["mise"],
+    "matchDepNames": ["jactionlint"],
+    "matchDatasources": ["github-releases"],
+    "extractVersion": "^v?(?<version>.+)$",
+}
+
+
+def test_github_backend_tools_drop_the_tag_v_as_mise_does(policy):
+    rules = [
+        {key: value for key, value in rule.items() if key != "description"}
+        for rule in policy.get("packageRules", [])
+    ]
+    assert rules == [GITHUB_BACKEND_V_RULE]
+
+
+def test_no_tool_the_v_rule_names_sets_a_version_prefix():
+    """The rule replaces the extractVersion Renovate derives from version_prefix."""
+    tools = tomllib.loads(REPO_MISE_TOML.read_text(encoding="utf-8"))["tools"]
+    named = GITHUB_BACKEND_V_RULE["matchDepNames"]
+    assert set(named) <= set(tools), named
+    prefixed = [
+        name
+        for name in named
+        if isinstance(tools[name], dict) and "version_prefix" in tools[name]
+    ]
+    assert prefixed == []
 
 
 def test_lock_updates_are_not_skipped(policy):

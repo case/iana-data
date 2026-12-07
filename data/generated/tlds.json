@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-21T09:10:17Z",
+  "publication": "2026-12-05T10:08:57Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -2097,7 +2097,7 @@
       "rdap_server": "https://rdap.nic.accountant/",
       "tld_created": "2015-02-05",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-03-25"
@@ -2128,6 +2128,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d07b6b81becef22a22bf731c3eb8932cb97414e494675ef8c7771d4b768ab6f5"
+        },
+        {
+          "key_tag": 99,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "ffb96f84f820d9d6e4fbf2378286cfb280e3c55052bb71a5655056bf684186b7"
         }
       ],
       "nameservers": [
@@ -4998,7 +5004,7 @@
       "rdap_server": "https://rdap.nic.aig/",
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2015-05-02"
@@ -5026,6 +5032,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "572786514068659a43816cef2d3774db47dec4783a3133f6bd7d63d0a37dcca1"
+        },
+        {
+          "key_tag": 4390,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "32f53976d7b99840c0ddb24d5478a60fd7889bce778dd6b0409d83128d0a973c"
         }
       ],
       "nameservers": [
@@ -14614,7 +14626,7 @@
       "rdap_server": "https://rdap.nic.axa/",
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2014-03-19"
@@ -14642,6 +14654,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "4d57320629ffdd40e328d66e6b2c7ebca3945ce8d09a78e6e336dddb6ead6711"
+        },
+        {
+          "key_tag": 47073,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "f1b208c170bde27898debe0c5f8822edc485d66cb75b8da37b0ca473027c2986"
         }
       ],
       "nameservers": [
@@ -16987,7 +17005,7 @@
       "rdap_server": "https://rdap.nic.baseball/",
       "tld_created": "2016-09-29",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2016-10-30"
@@ -17014,6 +17032,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "440e52af38c50a3e6eddd224aa4c2ddb50a3b6313ebd36baaace8ff520d03a07"
+        },
+        {
+          "key_tag": 45407,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "ca1691d2cc91b3b0ab2166bfd47ec4cbbbe156c7ffd40841d2a775ae2f0243b2"
         }
       ],
       "nameservers": [
@@ -20879,7 +20903,7 @@
       "rdap_server": "https://rdap.nic.bid/",
       "tld_created": "2014-02-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2014-03-02"
@@ -20910,6 +20934,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "72f2c783cc339208a8dfe0411272ce3a327c4610b3fd6dd67b6e4c5b27b868bb"
+        },
+        {
+          "key_tag": 8021,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "116cff4341a26dfbb5ead737a904351d0dbcafc17f377b158b8ed5ab4d294195"
         }
       ],
       "nameservers": [
@@ -22097,9 +22127,6 @@
       "iana_tag": "country-code",
       "type": "cctld",
       "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2007-10-10"
-      ],
       "annotations": {
         "country_name_iso": "Saint Barthélemy",
         "geographic_scope": "country"
@@ -26320,9 +26347,6 @@
       "iana_tag": "country-code",
       "type": "cctld",
       "tld_created": "2010-12-20",
-      "tld_updated": [
-        "2010-12-20"
-      ],
       "annotations": {
         "country_name_iso": "Bonaire, Sint Eustatius and Saba",
         "geographic_scope": "country"
@@ -26650,11 +26674,10 @@
         }
       },
       "registry_url": "http://www.bridgestone.com/",
-      "whois_server": "whois.nic.bridgestone",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-22"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-05-01"
@@ -26682,6 +26705,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "aa4b874cf014a4df2e7dc9e5a6b8b3efa5dc966a834f4802beb19b5cd7442403"
+        },
+        {
+          "key_tag": 39314,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "0c78597c9a1abd1554fc97f1627f160d1e9e8b885cca888b802f7982a5b0f4b8"
         }
       ],
       "nameservers": [
@@ -27180,11 +27209,10 @@
         }
       },
       "registry_url": "http://www.brother.com/",
-      "whois_server": "whois.nic.brother",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-05-12"
@@ -27212,6 +27240,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "8955e563809e8dfe8f6b18fb0b23ad043dc6957e2aac1a5f2c8b4ca3244270eb"
+        },
+        {
+          "key_tag": 14344,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "31cbe6308e2e52339c7ab40c37804f6d3c4a1b86f653815981d85f0d032f9a5f"
         }
       ],
       "nameservers": [
@@ -29119,7 +29153,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "1991-09-03",
       "tld_updated": [
-        "2026-11-02"
+        "2026-11-28"
       ],
       "annotations": {
         "rdap_source": "supplemental",
@@ -29133,12 +29167,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 22882,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "088ad52a5e8e9adf54345cb21753a54f71bfb8e2674f08b02b64ab53f45eab9f"
-        },
         {
           "key_tag": 53666,
           "algorithm": 8,
@@ -31009,11 +31037,10 @@
         }
       },
       "registry_url": "http://nic.canon",
-      "whois_server": "whois.nic.canon",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-01-29",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-04"
@@ -31043,6 +31070,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "9a1fc16a90acf3c7d3233480f45f595debdef3f71ae637bf3f8093670dda7d8a"
+        },
+        {
+          "key_tag": 36839,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "8fec511198d1fb8229c9a8b0f8e4c2b6652c947281489aced02a5e8265afb9cf"
         }
       ],
       "nameservers": [
@@ -31147,7 +31180,7 @@
       "rdap_server": "https://rdap.nic.capetown/rdap/",
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ],
       "events": {
         "delegation": "2014-06-19"
@@ -31181,6 +31214,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "3b828190e412d1780fd97c538547f6698f1db01570ffae56efb91f4e4735e6a6"
+        },
+        {
+          "key_tag": 61110,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "a1cc10b1317c9dde66457d59ed2fd086fe5e7628d0300690595868bd31f6fe3c"
         }
       ],
       "nameservers": [
@@ -45062,7 +45101,7 @@
       "rdap_server": "https://rdap.nic.corsica/",
       "tld_created": "2015-04-23",
       "tld_updated": [
-        "2024-09-11"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2015-05-16"
@@ -45089,10 +45128,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 21857,
+          "key_tag": 10165,
           "algorithm": 13,
           "digest_type": 2,
-          "digest": "238b2bc116369bacaf90b7cc71b61a9765aba03f6855db89cef0788193d99e20"
+          "digest": "46c33f6b228f0f2421f1bced42c10d53a0fa1b07701913b8a5fa38061b698c08"
         }
       ],
       "nameservers": [
@@ -49700,11 +49739,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-03-04"
@@ -49734,6 +49772,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "fb16fd51d18855f4127721bab619ca805d69817a84ce73b90be152205ca31a40"
+        },
+        {
+          "key_tag": 52645,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "8f400c302ed27c5d83f17570aa54b5ae27eb3f7df8b9c414efd356147ddc90dc"
         }
       ],
       "nameservers": [
@@ -54139,7 +54183,7 @@
         "iana": {
           "sponsor": "Discover Financial Services",
           "admin": "Discover Financial Services",
-          "tech": "Identity Digital Inc."
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Discover Financial Services",
@@ -54158,7 +54202,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2025-05-29"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-28"
@@ -54186,6 +54230,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "47124d6ed5ec3c86d3c52d6b2a4e60471e84227e9b6d8c16a6f85723c9f5f072"
+        },
+        {
+          "key_tag": 27509,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "8ee874f6d99c74c875670e4ddc23d3f4974be87782f725cfd693e6f51b7b0790"
         }
       ],
       "nameservers": [
@@ -55001,11 +55051,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/",
-      "whois_server": "whois.nic.dnp",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-02-27",
       "tld_updated": [
-        "2019-08-28"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-03-11"
@@ -55035,6 +55084,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "51c787a8914386558c84d6cc426e45e73445a0d91094d2a8fb8f4d0ecdb60293"
+        },
+        {
+          "key_tag": 60055,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "c8c5ded4dc215e01b7715b2a4cde4f553a505c491ac53a20f470c105abdfb1c7"
         }
       ],
       "nameservers": [
@@ -57185,7 +57240,7 @@
       "rdap_server": "https://rdap.nic.durban/rdap/",
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ],
       "events": {
         "delegation": "2014-06-19"
@@ -57219,6 +57274,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "12f972c27bf0e22f2c4740bf8a4769d7113ed0beff1cf79c070af070203f81a1"
+        },
+        {
+          "key_tag": 50324,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "4f83b7317d5f08f149031c7a91dcba89056f2af80af49f869744ed0dfd5f81c7"
         }
       ],
       "nameservers": [
@@ -59188,9 +59249,6 @@
       "delegated": false,
       "iana_tag": "country-code",
       "type": "cctld",
-      "tld_updated": [
-        "1999-09-26"
-      ],
       "annotations": {
         "country_name_iso": "Western Sahara",
         "geographic_scope": "country"
@@ -60303,11 +60361,10 @@
         }
       },
       "registry_url": "http://www.epson.com",
-      "whois_server": "whois.nic.epson",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-02-19",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-03-03"
@@ -60335,6 +60392,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "9183de01e842231d1f1f951de9b25c160dfddbab7411aadfc6fa69764b7d44e2"
+        },
+        {
+          "key_tag": 18584,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "c1cb240d872f5f5d5b95c6c50b6df831554cbdf7e3c43dd6ab1e4763d9d41ee0"
         }
       ],
       "nameservers": [
@@ -60964,7 +61027,7 @@
       "whois_server": "whois.nic.es",
       "tld_created": "1988-04-14",
       "tld_updated": [
-        "2026-10-26"
+        "2026-11-24"
       ],
       "annotations": {
         "iana_sponsor_alias": "Red.es",
@@ -60985,12 +61048,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 54404,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "c130df280cd8ebb99c8b6c8335b9fd5f1d709641494e044c8085b1ac21833b47"
-        },
         {
           "key_tag": 4901,
           "algorithm": 8,
@@ -67182,11 +67239,10 @@
         }
       },
       "registry_url": "http://www.firestone.com/",
-      "whois_server": "whois.nic.firestone",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-10-29",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-12-05"
@@ -67214,6 +67270,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "4ffb2b67bad9d7c6d0def9ec1dc4ac201ef4137364729662e19f329c10801634"
+        },
+        {
+          "key_tag": 27659,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "f4d310a9fb50b532d209b7643a46077fcfa39e9ea14d9c58dbeb93b58a8fd065"
         }
       ],
       "nameservers": [
@@ -72411,11 +72473,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2016-07-07"
@@ -72443,6 +72504,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "b04465dafdf63b8c89ef0baefd4c6e602c6ac778794f8f196941169ba669db4b"
+        },
+        {
+          "key_tag": 6851,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "24fd1ef928454c40afe728e1ec36ad9518190b6c40f5cc5a4e99b3fd458f3c52"
         }
       ],
       "nameservers": [
@@ -76228,52 +76295,91 @@
           "tech": "CANAL+ TELECOM"
         }
       },
-      "registry_url": "https://www.dom-enic.com",
-      "whois_server": "whois.mediaserv.net",
+      "registry_url": "http://www.nic.gf",
+      "whois_server": "whois.nic.gf",
+      "rdap_server": "https://rdap.nic.gf/",
       "tld_created": "1996-07-25",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-03"
       ],
       "annotations": {
+        "rdap_source": "IANA",
         "country_name_iso": "French Guiana",
+        "as_org_aliases": [
+          "Netnod AB",
+          "Packet Clearing House"
+        ],
+        "as_org_slugs": [
+          "netnod",
+          "packet-clearing-house"
+        ],
         "geographic_scope": "country"
       },
+      "ds_records": [
+        {
+          "key_tag": 19198,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "61e4ba9aec0937db0670704f021167185a73085b0e875562cc84c3f8e080bef3"
+        }
+      ],
       "nameservers": [
         {
-          "hostname": "ns1-fr.mediaserv.net",
+          "hostname": "d.nic.fr",
           "ipv4": [
             {
-              "ip": "185.56.51.194",
-              "asn": 36924,
-              "as_org": "GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS",
-              "as_country": "CI"
+              "ip": "194.0.9.1",
+              "asn": 2484,
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_country": "FR"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:678:c::1",
+              "asn": 2484,
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_country": "FR"
+            }
+          ]
         },
         {
-          "hostname": "ns1-gp.mediaserv.net",
+          "hostname": "f.ext.nic.fr",
           "ipv4": [
             {
-              "ip": "213.188.172.1",
-              "asn": 21351,
-              "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-              "as_country": "GP"
+              "ip": "194.146.106.46",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:67c:1010:11::53",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
+            }
+          ]
         },
         {
-          "hostname": "ns1-mq.mediaserv.net",
+          "hostname": "g.ext.nic.fr",
           "ipv4": [
             {
-              "ip": "213.16.20.3",
-              "asn": 21351,
-              "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-              "as_country": "GP"
+              "ip": "194.0.36.1",
+              "asn": 42,
+              "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+              "as_country": "US"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:678:4c::1",
+              "asn": 42,
+              "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+              "as_country": "US"
+            }
+          ]
         }
       ]
     },
@@ -76462,11 +76568,10 @@
         }
       },
       "registry_url": "http://nic.ggee",
-      "whois_server": "whois.nic.ggee",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2019-08-07"
+        "2026-11-24"
       ],
       "events": {
         "delegation": "2014-12-25"
@@ -76499,6 +76604,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "0d54d07bebf1a6afe76ecf6d55c48698d8f233b719009329e4465b75078479d5"
+        },
+        {
+          "key_tag": 53225,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "46fd8436b76fd4863d5b2c4ac46276d79d4fdda3b2a138d09d90bef1d1308da8"
         }
       ],
       "nameservers": [
@@ -78760,11 +78871,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-02-27",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-05-03"
@@ -78797,6 +78907,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a4cd5d4fc4b18dc7162e94a9f9ac801ad4e67a5db3048691bee28e4f2cc7666b"
+        },
+        {
+          "key_tag": 26314,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "ae58d2eb31a1839d16d8a9e6a2bb70231178fa4b985df863ca461ee894a70815"
         }
       ],
       "nameservers": [
@@ -79512,11 +79628,10 @@
         }
       },
       "registry_url": "http://nic.goldpoint",
-      "whois_server": "whois.nic.goldpoint",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-02-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-19"
@@ -79546,6 +79661,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "b83db888a853c9309a732e6ae3fdbb3ffaee325641b4f2f33ef6a4c468ac206c"
+        },
+        {
+          "key_tag": 40045,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "ed9b49396fd8663e587195a800f3aab0ca70f74b2171c1f684af39760ef3a591"
         }
       ],
       "nameservers": [
@@ -86046,11 +86167,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-05-13",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2016-06-02"
@@ -86078,6 +86198,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "02836f0e9fdb7e3ca5983577ccfed953698bd173d92a2e65650f73f14c39ac8d"
+        },
+        {
+          "key_tag": 54209,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "9b52f5da29db4437b5c3c9b3e3f7a0ac01fa8e73b857512917aec743b5a2a858"
         }
       ],
       "nameservers": [
@@ -86178,11 +86304,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-04-23",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-05-01"
@@ -86212,6 +86337,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "03ea91ac19aeb9ffa37874a5f0f27f2a04c6eeae162fd7d9c87f083447d31e5f"
+        },
+        {
+          "key_tag": 57902,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "5b93cc4d72ae7ec9c9cdda1d232dc2f992e5f8373d8c6c2526aece3281354097"
         }
       ],
       "nameservers": [
@@ -88185,11 +88316,10 @@
         }
       },
       "registry_url": "http://honda.com",
-      "whois_server": "whois.nic.honda",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-04-30"
@@ -88217,6 +88347,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "4214b1e2ffb881035440b32cb3c90675e1051a23ab5424fc07111eb917643338"
+        },
+        {
+          "key_tag": 23140,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "a3f0e8fc05314fa0724c8668e43af842680bbfc5eed1ba23d6ead4fc21b2f360"
         }
       ],
       "nameservers": [
@@ -90915,11 +91051,10 @@
         }
       },
       "registry_url": "http://www.hyundai.com",
-      "whois_server": "whois.nic.hyundai",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-09-26"
@@ -90947,6 +91082,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d4178e0bd6ef00a383544da7d1856cb37034c64a64cf70d1e08d67bb9ee2e3b2"
+        },
+        {
+          "key_tag": 13940,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "f7c1b389d1011102a40bb45e38953c5bed8e31f360df791f5b629ece934dc7f7"
         }
       ],
       "nameservers": [
@@ -93509,7 +93650,7 @@
       "rdap_server": "https://rdap.nixiregistry.in/rdap/",
       "tld_created": "1989-05-08",
       "tld_updated": [
-        "2026-10-12"
+        "2026-11-25"
       ],
       "annotations": {
         "iana_sponsor_alias": "NIXI.in",
@@ -93985,11 +94126,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-03-04"
@@ -94019,6 +94159,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "4ba4a2e65269a0d1e93c17c160c744302700307d21c67889b9abac72644c5227"
+        },
+        {
+          "key_tag": 26860,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "95aa1363e130dda260f7ceb07d6dab903d072f9aadcd15d10705e3af3c119e78"
         }
       ],
       "nameservers": [
@@ -98077,11 +98223,10 @@
         }
       },
       "registry_url": "http://nic.jcb",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-23"
@@ -98111,6 +98256,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a21f8529ce9b38a28a4b03251ca112bf0528655d5cd28901b8585389de8261fd"
+        },
+        {
+          "key_tag": 49747,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "3befa2aac2d982c27d7c786b66c2f0d4273723de42d45baf01263032171785a2"
         }
       ],
       "nameservers": [
@@ -98956,7 +99107,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2024-04-23"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -98984,6 +99135,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d03f2390954d50f114b39620e940a7de9d1fb60661cdeb43757b5d4a76fa8180"
+        },
+        {
+          "key_tag": 50770,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "d6e1614053be87b9b6bfa63a6e901d830a7c7a7586bd1bd7cad018453cf99307"
         }
       ],
       "nameservers": [
@@ -100073,7 +100230,7 @@
       "rdap_server": "https://rdap.nic.joburg/rdap/",
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ],
       "events": {
         "delegation": "2014-06-19"
@@ -100107,6 +100264,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d027f109b59baeb30bc000dc1f2d34b57d9ba404923f899bb07e4badd0dc2136"
+        },
+        {
+          "key_tag": 25698,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "ed9be57b57f7b805fb170a7bce876c2cb8558b372bcf12f82f04783cb8bdde4f"
         }
       ],
       "nameservers": [
@@ -101511,11 +101674,10 @@
         }
       },
       "registry_url": "http://nic.kddi",
-      "whois_server": "whois.nic.kddi",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-09"
@@ -101545,6 +101707,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "871a87191b82d082df95647615db803c3cf6e7b80578b018118c2dd27d7fa00b"
+        },
+        {
+          "key_tag": 49130,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "c7c7596adaa6fb0f96b866ee7a628dd5f0716477828bba03d0754fd342b8b35e"
         }
       ],
       "nameservers": [
@@ -102521,11 +102689,10 @@
         }
       },
       "registry_url": "http://www.kia.com",
-      "whois_server": "whois.nic.kia",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-09-26"
@@ -102553,6 +102720,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "f0e9a6aaf2b84cdd23a98ec5926f0d9f921351207278b1d02ef8067895466377"
+        },
+        {
+          "key_tag": 54049,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "79f1d3e8d9f05c0a624d5e98c277d20b11e2a1d36056cc92a8a7d56f04164fbd"
         }
       ],
       "nameservers": [
@@ -103793,11 +103966,10 @@
         }
       },
       "registry_url": "http://www.komatsu.com/",
-      "whois_server": "whois.nic.komatsu",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-03-26"
@@ -103825,6 +103997,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "2bad7d0a51246fef1f7924da2d095396b030d518f3e6fb791299b4618ef8b2fc"
+        },
+        {
+          "key_tag": 58384,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "a7b69e9b7e7840c4b3439f0d30637ad080bccc7e0df77087c687e1031639ddf1"
         }
       ],
       "nameservers": [
@@ -105280,11 +105458,10 @@
         }
       },
       "registry_url": "http://nic.kyoto",
-      "whois_server": "whois.nic.kyoto",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-28"
@@ -105314,6 +105491,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "e5237b981fa00a1f097e791e68f746f2596b7b111f07a2f824c265f98ae5d861"
+        },
+        {
+          "key_tag": 7865,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "4f76b0ece682848d8a9861b536c6687bac5b6a7d1175e5231c07b7f51b8e2184"
         }
       ],
       "nameservers": [
@@ -108999,11 +109182,10 @@
         }
       },
       "registry_url": "http://lexus.jp/",
-      "whois_server": "whois.nic.lexus",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-07-26"
@@ -109031,6 +109213,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "5e836746a8e2e867c1eb27292293f5af3e849c0b5f2462c86ffa9ee85668348d"
+        },
+        {
+          "key_tag": 13324,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "86c01bebcc4253e80c11c0fe28a26880586b19910fdeaa891094409b350890f4"
         }
       ],
       "nameservers": [
@@ -113321,11 +113509,10 @@
         }
       },
       "registry_url": "http://nic.lotte",
-      "whois_server": "whois.nic.lotte",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-14"
@@ -113355,6 +113542,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "5d13945c642b308e7d91b7653614033529d3c6b95c38c0edb47913efc809d769"
+        },
+        {
+          "key_tag": 39146,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "08c10937e477285ac9aabb9dcc293ef1d42f7b4304f65d257875750cea4ff3bf"
         }
       ],
       "nameservers": [
@@ -114559,7 +114752,7 @@
         "iana": {
           "sponsor": "InterNetX Corp.",
           "admin": "InterNetX",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "InterNetX, Corp",
@@ -114578,7 +114771,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-07-03",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ],
       "events": {
         "delegation": "2014-08-16"
@@ -114605,6 +114798,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "44371eb8133d637de5a5f08b4465f9f92624d581808bb4547635815d455bd804"
+        },
+        {
+          "key_tag": 18221,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "ea7331b0edbbd1346f47b7ebfc338e6432f706b25916200f7c81c2bc305e6229"
         }
       ],
       "nameservers": [
@@ -118848,7 +119047,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2007-09-24",
       "tld_updated": [
-        "2020-10-19"
+        "2026-11-23"
       ],
       "annotations": {
         "rdap_source": "supplemental",
@@ -118867,6 +119066,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "7708c8a6d5d72b63214bbff50cb54553f7e07a1fa5e9074bd8d63c43102d8559"
+        },
+        {
+          "key_tag": 11657,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "104fa3cadf5b1a6f3892eef5494e505455fc390e0229cb4efc0ddc3ca1a6282e"
         }
       ],
       "nameservers": [
@@ -120776,9 +120981,6 @@
       "iana_tag": "country-code",
       "type": "cctld",
       "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2008-05-29"
-      ],
       "annotations": {
         "country_name_iso": "Saint Martin (French part)",
         "geographic_scope": "country"
@@ -122004,11 +122206,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2016-07-07"
@@ -122036,6 +122237,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "1e5bc196fd959fbefb2cbd681475be0ff1de7fbd074b2ce338894ec2b011c0dc"
+        },
+        {
+          "key_tag": 7861,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "b35f40a176f9aaa86cf0e54d6db5fd81b93ad542c25c934877e51d5ee5bcb566"
         }
       ],
       "nameservers": [
@@ -126161,52 +126368,91 @@
           "tech": "CANAL+ TELECOM"
         }
       },
-      "registry_url": "https://www.dom-enic.com",
-      "whois_server": "whois.mediaserv.net",
+      "registry_url": "http://www.nic.mq",
+      "whois_server": "whois.nic.mq",
+      "rdap_server": "https://rdap.nic.mq/",
       "tld_created": "1997-03-28",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-03"
       ],
       "annotations": {
+        "rdap_source": "IANA",
         "country_name_iso": "Martinique",
+        "as_org_aliases": [
+          "Netnod AB",
+          "Packet Clearing House"
+        ],
+        "as_org_slugs": [
+          "netnod",
+          "packet-clearing-house"
+        ],
         "geographic_scope": "country"
       },
+      "ds_records": [
+        {
+          "key_tag": 25065,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "4a0980ce0f3e3a86a9b39207c499be588973b7113f15a360e9c34879e3a58540"
+        }
+      ],
       "nameservers": [
         {
-          "hostname": "ns1-fr.mediaserv.net",
+          "hostname": "d.nic.fr",
           "ipv4": [
             {
-              "ip": "185.56.51.194",
-              "asn": 36924,
-              "as_org": "GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS",
-              "as_country": "CI"
+              "ip": "194.0.9.1",
+              "asn": 2484,
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_country": "FR"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:678:c::1",
+              "asn": 2484,
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_country": "FR"
+            }
+          ]
         },
         {
-          "hostname": "ns1-gp.mediaserv.net",
+          "hostname": "f.ext.nic.fr",
           "ipv4": [
             {
-              "ip": "213.188.172.1",
-              "asn": 21351,
-              "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-              "as_country": "GP"
+              "ip": "194.146.106.46",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:67c:1010:11::53",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
+            }
+          ]
         },
         {
-          "hostname": "ns1-mq.mediaserv.net",
+          "hostname": "g.ext.nic.fr",
           "ipv4": [
             {
-              "ip": "213.16.20.3",
-              "asn": 21351,
-              "as_org": "CANALPLUSTELECOM Canal + Telecom SAS",
-              "as_country": "GP"
+              "ip": "194.0.36.1",
+              "asn": 42,
+              "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+              "as_country": "US"
             }
           ],
-          "ipv6": []
+          "ipv6": [
+            {
+              "ip": "2001:678:4c::1",
+              "asn": 42,
+              "as_org": "WOODYNET-1 - WoodyNet, Inc.",
+              "as_country": "US"
+            }
+          ]
         }
       ]
     },
@@ -128708,11 +128954,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.nagoya",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-01-16",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-01-29"
@@ -128746,6 +128991,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c856432f455a59b06c6964821f01a64fc0957dcb854eb10435e79caeb6c2486d"
+        },
+        {
+          "key_tag": 60484,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "af3af41865cc644d74357ff0df0dc9462c3dfe73b60f3da7bc3339fa7d81cabf"
         }
       ],
       "nameservers": [
@@ -129638,11 +129889,10 @@
         }
       },
       "registry_url": "http://www.nec.com/",
-      "whois_server": "whois.nic.nec",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-05-09"
@@ -129670,6 +129920,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "077c18d635da43d7201764e89118f552f72428b12763f1bc258a5619b71458e7"
+        },
+        {
+          "key_tag": 52742,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "37d2ae9a47497b38c4e1110a7b8d1a11ec6d607937ed48faf88be9c95658dd36"
         }
       ],
       "nameservers": [
@@ -131312,7 +131568,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-21",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-03"
@@ -131335,12 +131591,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 56221,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "345df818dfd28c7973070c5f0fcb467d1143c1ed05cb9f9837a3262ecced4538"
-        },
         {
           "key_tag": 4531,
           "algorithm": 8,
@@ -132204,11 +132454,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.nhk",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-04-24",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-06-04"
@@ -132238,6 +132487,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "6e9c65a3131229436d4c649a5b32377024f1a8d74ae38dfbadde3a007d00c6ae"
+        },
+        {
+          "key_tag": 59987,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "0fda5edaac95b75de3a0e0f9d81ec78bbdd820fdff18a3384f531d55e686f039"
         }
       ],
       "nameservers": [
@@ -132467,11 +132722,10 @@
         }
       },
       "registry_url": "http://nic.nico",
-      "whois_server": "whois.nic.nico",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-02-05",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-10"
@@ -132501,6 +132755,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "3f35a47bf0b6846b18a619300c133843de302c9606273a21a965f49da2f23e0a"
+        },
+        {
+          "key_tag": 36689,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "af9b8398407f484c2cba93d5a48eeffb98a9f75693eb82eab895a8246812a0ca"
         }
       ],
       "nameservers": [
@@ -132781,7 +133041,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-10-01",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-01-28"
@@ -132804,12 +133064,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 964,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "6faa1f2be2e7b7e40d1e6cfffd831fe4d8a2c2d9b46429719f67eac2ce582eb7"
-        },
         {
           "key_tag": 53317,
           "algorithm": 8,
@@ -133103,11 +133357,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-03-04"
@@ -133137,6 +133390,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "2f8edb59d650bf63c13e67695e5254d4ceeeb25ffaf456727e367da003182256"
+        },
+        {
+          "key_tag": 42167,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "5297a86595ffe5f80e0e31d3548e364a2c9714568ed5fb3a4169f7b773b338c0"
         }
       ],
       "nameservers": [
@@ -133241,7 +133500,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-03-30"
@@ -133264,12 +133523,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 44131,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "32d4c201896f44da75382b4afbb92e9765f528feab2f80548a800fc4b26442c1"
-        },
         {
           "key_tag": 23255,
           "algorithm": 8,
@@ -134479,7 +134732,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-11"
@@ -134502,12 +134755,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 30316,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "06bcb6632fc4327ba1d5abff7caca06f7d01fcadefba3aea17db0839c5c9cc4a"
-        },
         {
           "key_tag": 59504,
           "algorithm": 8,
@@ -135193,7 +135440,7 @@
       "rdap_server": "https://rdap.nic.ntt/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2025-12-11"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-02-03"
@@ -135215,10 +135462,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 25342,
+          "key_tag": 16642,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "ea2c4b6b2ba73249c5827c4c5058c61f90337bd0ae315021f26bcee9e132f5d4"
+          "digest": "56fa947afd56a5f7bbd0d7a810d6f5caf81c3abe7dc0f9b3a2f06a512f47ecff"
         }
       ],
       "nameservers": [
@@ -135925,7 +136172,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-09-03",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-09-23"
@@ -135948,12 +136195,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 26464,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "540d7e7cb6f111d9ea048e3801806a4814b6c1dd229f3a2414aae8facce3cb13"
-        },
         {
           "key_tag": 64540,
           "algorithm": 8,
@@ -136464,11 +136705,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.okinawa",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-02-20",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-03-02"
@@ -136498,6 +136738,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "ed3cf17ef5286ee0af90213fd802871a672213fece32038557dd2a0375a2e6c2"
+        },
+        {
+          "key_tag": 29000,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "7af5eb1043be14fd1f38f5bdeb1a42a90f2d253202eacf6303cbd457768a017f"
         }
       ],
       "nameservers": [
@@ -138642,7 +138888,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-06-18",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-07-09"
@@ -138665,12 +138911,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 10282,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "5719fca748be7253d9b0c4cd2c07454768bf9f5411e940ba7ec7d4954e55582c"
-        },
         {
           "key_tag": 60989,
           "algorithm": 8,
@@ -139183,7 +139423,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-24"
@@ -139206,12 +139446,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 25234,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "5290155e291fba766eb200f5e95ac883babfbbfda64f5ad243068c7c8dc6019b"
-        },
         {
           "key_tag": 27380,
           "algorithm": 8,
@@ -139502,11 +139736,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.otsuka",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-06-26",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-08-27"
@@ -139536,6 +139769,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "99fa7ba5260c1c400fc5d65616fd3d796a6ab5aea557314cab10392de8fc90b3"
+        },
+        {
+          "key_tag": 32075,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "9f48af951934721becc98c1ac34dfcbaeb09d4ecbb4d04a2d34561457f8f3a9d"
         }
       ],
       "nameservers": [
@@ -140284,11 +140523,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-03"
       ],
       "events": {
         "delegation": "2016-07-15"
@@ -140316,6 +140554,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a4b88bfb2b883fdf8ca5630562061fd5d7979f203962d1f4c5a0c9d79c4d3aff"
+        },
+        {
+          "key_tag": 25979,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "9b36378c3785023963d0e86130dd4429586427036c7d8d5b2ed8829bdab59f31"
         }
       ],
       "nameservers": [
@@ -141599,7 +141843,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-11"
@@ -141622,12 +141866,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 43702,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "59e6008039a16f566f18227380a702f8168707059629da13cbfb9d1203e5ef93"
-        },
         {
           "key_tag": 11971,
           "algorithm": 8,
@@ -144069,7 +144307,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-03-07"
@@ -144092,12 +144330,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 6694,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "61db4e4ae88a08e546af5490ac950221659b53669a6d54bbe6ff662568c5e6d7"
-        },
         {
           "key_tag": 21724,
           "algorithm": 8,
@@ -146138,11 +146370,10 @@
         }
       },
       "registry_url": "http://www.playstation.com",
-      "whois_server": "whois.nic.playstation",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-09-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-11-07"
@@ -146172,6 +146403,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a730646c6d6a5e9ad966881eea96e688600d163a409ae2bfe3a33bdbc780211a"
+        },
+        {
+          "key_tag": 21892,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "6934a8e61120fe79a3b3c3e451c20c5b3c998d74d827ccd0651e45d61ba61de6"
         }
       ],
       "nameservers": [
@@ -146938,7 +147175,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-10-29",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-01"
@@ -146961,12 +147198,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 40264,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "137c7b7b6be3d79ff1c7f5ddb9525cd8bf14b821dcec08ff5a3a7b128e58660b"
-        },
         {
           "key_tag": 54905,
           "algorithm": 8,
@@ -147659,7 +147890,7 @@
         "iana": {
           "sponsor": "Universal Postal Union",
           "admin": "Universal Postal Union",
-          "tech": "Identity Digital Inc."
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Universal Postal Union",
@@ -147673,12 +147904,12 @@
           "date_removed": null
         }
       },
-      "registry_url": "http://www.upu.int",
+      "registry_url": "https://trust.post",
       "whois_server": "whois.nic.post",
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2012-08-07",
       "tld_updated": [
-        "2025-05-15"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2012-08-07"
@@ -147700,10 +147931,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 35725,
+          "key_tag": 14545,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "5b8265dc3f1952980ab5369253c4a4ed9d674d91b8c39360b22a7deaef168fe0"
+          "digest": "8358c342b8d702addb46c3917c5040f2514381ecdf5413ce54f51b4ca3309015"
         }
       ],
       "nameservers": [
@@ -147842,7 +148073,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "1989-08-27",
       "tld_updated": [
-        "2026-11-18"
+        "2026-11-28"
       ],
       "annotations": {
         "rdap_source": "IANA",
@@ -147860,12 +148091,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 5134,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "2e7f12833596203dbef32dbcebc2cfd2f6d3aa4432a9bb39927394c6cf1a844a"
-        },
         {
           "key_tag": 5027,
           "algorithm": 8,
@@ -149326,7 +149551,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-02-19",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-04-20"
@@ -149349,12 +149574,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 17329,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "f6623efa3c197e122f7037a659f8e7fb2cec4d91af518653d04b44f15a72abc9"
-        },
         {
           "key_tag": 34739,
           "algorithm": 8,
@@ -151104,7 +151323,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-02-11"
@@ -151127,12 +151346,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 50191,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "53a702c1bc2e7246d8027839bc8c43ecb48a28139d2ecbc0350e4c6ca3bc623a"
-        },
         {
           "key_tag": 59159,
           "algorithm": 8,
@@ -153666,7 +153879,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-11-20",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-11"
@@ -153694,12 +153907,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 44047,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1a8a582ff781ccfa13c4928d373e2f29e7db7e4027174c68bd7b3e5772ef76c7"
-        },
         {
           "key_tag": 26554,
           "algorithm": 8,
@@ -154485,7 +154692,7 @@
         "iana": {
           "sponsor": "Reliance Industries Limited",
           "admin": "Reliance Industries Limited",
-          "tech": "Afilias Limited"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Reliance Industries Limited",
@@ -154504,7 +154711,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2023-08-28"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -154532,6 +154739,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "db9d2dcf05506fcb1f593ce8f9b5a0155e68706cb9bdfe7a945074312bc8f896"
+        },
+        {
+          "key_tag": 18697,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "c4a472d73d90fe121b34beecafd6c1bdeef17c2fb7569cd1b46094c0c403f017"
         }
       ],
       "nameservers": [
@@ -156358,7 +156571,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-12-17",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-24"
@@ -156381,12 +156594,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 13240,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "3fdb1d716cc4d502c89094eb8b0f44056e6bdebefdfdba79632c5dc606238e70"
-        },
         {
           "key_tag": 54982,
           "algorithm": 8,
@@ -156641,7 +156848,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-11"
@@ -156663,12 +156870,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 41074,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "ff2e8b0f81588f0266003eb8ac2d8617607069c425dde1bb7734fcc4f93c8d88"
-        },
         {
           "key_tag": 64069,
           "algorithm": 8,
@@ -156781,11 +156982,10 @@
         }
       },
       "registry_url": "http://www.ricoh.com",
-      "whois_server": "whois.nic.ricoh",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-06-22"
@@ -156813,6 +157013,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "60ff4ce45e722bc253d21348e4b285a44c77c60f75bfe704b033685bddd4f63d"
+        },
+        {
+          "key_tag": 16144,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "b8d8e20ff68f5ec737b7c4f0492341e3d5b1de8705e25d6885e9563ce4cad0a5"
         }
       ],
       "nameservers": [
@@ -156935,7 +157141,7 @@
         "iana": {
           "sponsor": "Reliance Industries Limited",
           "admin": "Reliance Industries Limited",
-          "tech": "Afilias Limited"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Reliance Industries Limited",
@@ -156954,7 +157160,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2023-08-28"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -156982,6 +157188,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "aebd50284035552652975d96493c1394e8c652c43ac366f019b0fed4ce3b5abf"
+        },
+        {
+          "key_tag": 39367,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "c5536b45d9b130ffae6580296f19f3ab117effd20c362d4d418fd1e15ac851ed"
         }
       ],
       "nameservers": [
@@ -158055,7 +158267,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-18",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-09-20"
@@ -158078,12 +158290,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 46654,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "36dcb391639dbef1612bffc2103e2ce37d3167bba29aa713fae7ceb540f6eb71"
-        },
         {
           "key_tag": 5882,
           "algorithm": 8,
@@ -159573,7 +159779,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-10-01",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-10-27"
@@ -159596,12 +159802,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 23797,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "619690e3da5905b5ebf372e40c035832805aa26c0643e0f217556ef62d5d166a"
-        },
         {
           "key_tag": 24514,
           "algorithm": 8,
@@ -159752,11 +159952,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.ryukyu",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-04-03"
@@ -159786,6 +159985,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "a19f9645f1832c3a1550f695dba8f68e26daa32be47967f71b29a4a865d834b8"
+        },
+        {
+          "key_tag": 45067,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "61075afdec02ed176e3f8f76a2141e8a4ddf9f1bece6b412527152803359cf38"
         }
       ],
       "nameservers": [
@@ -160669,7 +160874,7 @@
       "rdap_server": "https://rdap.nic.sakura/rdap/",
       "tld_created": "2015-06-04",
       "tld_updated": [
-        "2025-12-03"
+        "2026-11-30"
       ],
       "events": {
         "delegation": "2015-07-02"
@@ -160690,10 +160895,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 52330,
+          "key_tag": 33247,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "1ec9c8bb9dec28f30de9520fac9478b2dc3be4b6e12bc7c5469ac3e0e3fd63cb"
+          "digest": "20abe484b7bfd42ce1ec17801a775c77c10d2573ba49724fa75852aa5e68850e"
         }
       ],
       "nameservers": [
@@ -161886,7 +162091,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-07-24"
@@ -161909,12 +162114,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 41599,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "02843ff5975a697552b6331207523eed81a6fbe7a7f6aa90f9a2513bb3648092"
-        },
         {
           "key_tag": 44435,
           "algorithm": 8,
@@ -162784,7 +162983,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-01-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-10"
@@ -162807,12 +163006,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 60076,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "596e280e257bce8da04e98ffb42a2d9df28c1736d00a08a665fc92506d32f2a9"
-        },
         {
           "key_tag": 24244,
           "algorithm": 8,
@@ -163060,7 +163253,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ],
       "events": {
         "delegation": "2016-04-16"
@@ -163083,12 +163276,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 31606,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "70193b642aefe13270d7ff55a3fd26bcb1c6cdf4d43b04f694509de430381f4b"
-        },
         {
           "key_tag": 38849,
           "algorithm": 8,
@@ -163964,7 +164151,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2026-11-13"
+        "2026-11-23"
       ],
       "events": {
         "delegation": "2015-04-02"
@@ -163986,12 +164173,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 57649,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "24261732a51a4d33adc9a823ee1e38139bcabbda2f4c2eb7f6c8ceb3480b64b6"
-        },
         {
           "key_tag": 31619,
           "algorithm": 8,
@@ -166419,7 +166600,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-05-01"
@@ -166442,12 +166623,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 724,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "f499bbdb5e9d28391ef6c0d2de9ea020632e6a2d521eebc7a1ae884d693c95b6"
-        },
         {
           "key_tag": 13090,
           "algorithm": 8,
@@ -167875,7 +168050,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-02"
@@ -167898,12 +168073,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 62932,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "fe4a231c54b837a4cb8edf50861ad9739f580b1aab76ad8230be6ed655d57a59"
-        },
         {
           "key_tag": 5699,
           "algorithm": 8,
@@ -168016,11 +168185,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-12-05"
@@ -168048,6 +168216,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "9fbcf0afcb45e677cb42680ff35defd79f8accacaaa47df92cfd08e73a8afcb6"
+        },
+        {
+          "key_tag": 26855,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "bed5f71b4a938828e16a93d740d58d50c140aa0bbf0e34815644fbf8e6ade198"
         }
       ],
       "nameservers": [
@@ -168943,11 +169117,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.shop",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2016-05-05",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-23"
@@ -168980,6 +169153,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "30f44f9e79f1119aebed349d3ec34f7aedd83a58f1e706d8303c3bbfe83bc7ec"
+        },
+        {
+          "key_tag": 24784,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "4e691cddc15a790793dfe203f5c5e0c961818ce779556cc767a2a491d013300c"
         }
       ],
       "nameservers": [
@@ -172864,11 +173043,10 @@
         }
       },
       "registry_url": "http://softbank.com/",
-      "whois_server": "whois.nic.softbank",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-12-23",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2016-01-16"
@@ -172896,6 +173074,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "7a7cde44c2c68ce4d0440e7f9f01a1a0358ede57a9e007ae01ff94cb0506513a"
+        },
+        {
+          "key_tag": 46474,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "2b08f686f010323699e1d7281d7c841e300e702ae2fa47bd881e1c4848645e2d"
         }
       ],
       "nameservers": [
@@ -173875,11 +174059,10 @@
         }
       },
       "registry_url": "http://www.sony.com",
-      "whois_server": "whois.nic.sony",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-04-16"
@@ -173909,6 +174092,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "f783850c3c82680a57c926b79098ee5de999772dcf6745a56fcab20ce9330de5"
+        },
+        {
+          "key_tag": 20305,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "f89fb0bcf8226ba577b1d54f6bf8169296394fecd6571af46be0ca171ef8adf6"
         }
       ],
       "nameservers": [
@@ -174966,7 +175155,7 @@
         "iana": {
           "sponsor": "InterNetX Corp.",
           "admin": "InterNetX",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "InterNetX, Corp",
@@ -174985,7 +175174,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-07-09",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ],
       "events": {
         "delegation": "2015-07-24"
@@ -175012,6 +175201,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "8414f09570e69f8ff6099ef53136aa4304a85fe21bcb1f65e937af7c5e5133cd"
+        },
+        {
+          "key_tag": 49150,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "fc843608041f2405b9fc0b4a9503ce37447e77d733a32e4733d56393994ad7b3"
         }
       ],
       "nameservers": [
@@ -175866,7 +176061,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ],
       "events": {
         "delegation": "2016-04-16"
@@ -175889,12 +176084,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 6556,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "cef021e759c80743ac2b871f39db1aac7bfb542244b74ebd5c98776f5d4d844a"
-        },
         {
           "key_tag": 45,
           "algorithm": 8,
@@ -176516,7 +176705,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2025-08-27"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2015-09-26"
@@ -176540,10 +176729,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 28681,
+          "key_tag": 24169,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "cd787970d0a7de33bc49589fb72d41bde6db32c4470c93c170eb8f2d25978128"
+          "digest": "534c8672005ebd079fac2863f9ca002e587adec2d6f1d22e9dcb9630923c7544"
         }
       ],
       "nameservers": [
@@ -178897,11 +179086,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.suzuki",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-06-26",
       "tld_updated": [
-        "2019-08-27"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-07-02"
@@ -178931,6 +179119,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "dc04eaae9d4e306eec2a2d1ebd1f146b8e555ff28e0924ee22e36555ac44c386"
+        },
+        {
+          "key_tag": 32594,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "dcf29e65ab64ad5d8170c46b5e8a7965787cb62d5a3fe0b5bbbbeed65c9f4572"
         }
       ],
       "nameservers": [
@@ -180869,7 +181063,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-01-21"
@@ -180892,12 +181086,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 62422,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "9f3d7ceb441cd4dac22efcccf5e79d238163e139ab368abddaa1029302a77bcb"
-        },
         {
           "key_tag": 60541,
           "algorithm": 8,
@@ -181189,7 +181377,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-07-24"
@@ -181212,12 +181400,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 55006,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "038f7fe751b672c38c8a1748d2e8be90c1cb1ff8c35766ec10e0242e0c2fb843"
-        },
         {
           "key_tag": 58120,
           "algorithm": 8,
@@ -183435,7 +183617,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-24"
@@ -183458,12 +183640,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 35989,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "225862860c611d932591e3173ca1ff2a1903716878ee30981ab59e1d179570bb"
-        },
         {
           "key_tag": 14879,
           "algorithm": 8,
@@ -184364,7 +184540,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-05-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-05-22"
@@ -184386,12 +184562,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 16237,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "a2b1e70ec2a5831a069b94ccf9b39e547cd9a351055ea87f4b74dd99f7b061e1"
-        },
         {
           "key_tag": 35111,
           "algorithm": 8,
@@ -184839,7 +185009,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-20"
@@ -184862,12 +185032,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 14185,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "14d2ba968e8bda466149febec577c50eca9cb7759996fa762a5f8081c424b825"
-        },
         {
           "key_tag": 50299,
           "algorithm": 8,
@@ -186855,7 +187019,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-01-21"
@@ -186878,12 +187042,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 58525,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "74cceeb96ef2237b854b057ab38a9384865f16c48eeb467364d09458b75355ef"
-        },
         {
           "key_tag": 39790,
           "algorithm": 8,
@@ -187455,11 +187613,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.tokyo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-01-16",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-01-29"
@@ -187493,6 +187650,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "009538d854dc2b09a147c657b496a8cd5151bc2fbadd83cf0c322f625fa5a7ce"
+        },
+        {
+          "key_tag": 21584,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "d034fd60135afeaafe5596ae3aa7549e4d1268eda64709d98150f62f09fc6704"
         }
       ],
       "nameservers": [
@@ -187758,8 +187921,8 @@
       "orgs": {
         "iana": {
           "sponsor": "Hong Kong Zhongze International Limited",
-          "admin": "Jiangsu Bangning Science & technology Co.,Ltd.",
-          "tech": "Jiangsu Bangning Science & technology Co.,Ltd."
+          "admin": "Hong Kong Zhongze International Limited",
+          "tech": "Hong Kong Zhongze International Limited"
         },
         "icann": {
           "registry_operator": "Hong Kong Zhongze International Limited",
@@ -187778,7 +187941,7 @@
       "rdap_server": "https://rdap.zdnsgtld.com/top/",
       "tld_created": "2014-07-24",
       "tld_updated": [
-        "2026-10-09"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2014-08-03"
@@ -187937,11 +188100,10 @@
         }
       },
       "registry_url": "http://www.toray.com",
-      "whois_server": "whois.nic.toray",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-05-01"
@@ -187969,6 +188131,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "940a6f87f2d2482fc5541e20e646f38bb0535e7700d3317690bb42030c822d2c"
+        },
+        {
+          "key_tag": 56201,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "168f742b7c62970234957ede70875b51f65a954ce56bc2289d4610a1adb5a44b"
         }
       ],
       "nameservers": [
@@ -188069,11 +188237,10 @@
         }
       },
       "registry_url": "http://nic.toshiba",
-      "whois_server": "whois.nic.toshiba",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-10-09",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-04"
@@ -188103,6 +188270,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "3ef24a44f5ffda39fe23e4e4e4d2449e55a0b3001ec68a075a38313b6a4ff0d5"
+        },
+        {
+          "key_tag": 31999,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "a1eb30fd728a2745cdb58059227a37022046e693aaa2232272fe5e758fdb3670"
         }
       ],
       "nameservers": [
@@ -188687,11 +188860,10 @@
         }
       },
       "registry_url": "http://toyota.jp/",
-      "whois_server": "whois.nic.toyota",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ],
       "events": {
         "delegation": "2015-07-26"
@@ -188719,6 +188891,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "d29f5d4ba40bdfed42adbd4a710003739220b1d361d1a29e8e31f03bb067d738"
+        },
+        {
+          "key_tag": 16759,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "5e7dd6c39336df4dbc56a5024559c138f5a8769c347f66cf9c1230dac6dae79e"
         }
       ],
       "nameservers": [
@@ -189954,7 +190132,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-05"
@@ -189983,12 +190161,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 967,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "975d9fd3b056e286263f680f31106c7509ed466eae0aa08b3b045abae39945f6"
-        },
         {
           "key_tag": 3154,
           "algorithm": 8,
@@ -190105,7 +190277,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-15"
@@ -190133,12 +190305,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 11389,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1a8f262ddbe7316233e999f81ae452c17b3435c57bab9ceec4bae518f121e1f1"
-        },
         {
           "key_tag": 58307,
           "algorithm": 8,
@@ -190395,7 +190561,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-12-11"
@@ -190423,12 +190589,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 48547,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "f525871ee63ffed32856ba0c67f5115d5b011a437b67250e357df2bdcf1ea31c"
-        },
         {
           "key_tag": 64501,
           "algorithm": 8,
@@ -192230,7 +192390,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-08-18"
@@ -192253,12 +192413,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 54160,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "7ec37b9eec2fd88753a21503f50e7a96f59e706ef760d8143773b0d6b1b16e4c"
-        },
         {
           "key_tag": 39809,
           "algorithm": 8,
@@ -192374,7 +192528,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-06-11",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-07-11"
@@ -192397,12 +192551,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 59500,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "7c8d56d7ecd2a44500d7463258c99b2acb49ebc2bbabb7aeb3a658f2d21581ab"
-        },
         {
           "key_tag": 42605,
           "algorithm": 8,
@@ -192862,9 +193010,6 @@
       "iana_tag": "country-code",
       "type": "cctld",
       "tld_created": "2008-04-21",
-      "tld_updated": [
-        "2008-04-20"
-      ],
       "events": {
         "revocation": "2008-04-20"
       },
@@ -193563,7 +193708,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-31"
@@ -193586,12 +193731,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 2002,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "28e49220a4b3bc519f2cd5800b8c96db682a9651eec3bb19ff98d670cbe4be36"
-        },
         {
           "key_tag": 446,
           "algorithm": 8,
@@ -194687,7 +194826,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-08-28"
@@ -194710,12 +194849,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 28675,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "de83f2879537f8479c81335da97c8d0b923767b78b5fb56544889d3a7006efb2"
-        },
         {
           "key_tag": 8039,
           "algorithm": 8,
@@ -195133,7 +195266,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-03-20",
       "tld_updated": [
-        "2026-11-13"
+        "2026-11-23"
       ],
       "events": {
         "delegation": "2014-03-31"
@@ -195156,12 +195289,6 @@
         "geographic_scope": "city"
       },
       "ds_records": [
-        {
-          "key_tag": 13336,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "612d11e84db7671f5dc9b54fb8944d57474de91ca498ca80b6ebc05c162c3af0"
-        },
         {
           "key_tag": 22567,
           "algorithm": 8,
@@ -196466,7 +196593,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-04-06"
@@ -196489,12 +196616,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 64474,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "4dd8d2a7168f0358e8945f0558e2a643f3e941f6440fd26aa0d91b4e2b54b0e1"
-        },
         {
           "key_tag": 10669,
           "algorithm": 8,
@@ -196611,7 +196732,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-10-15",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-02-22"
@@ -196634,12 +196755,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 50971,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1809dba33d16e851270758c3ef774d65984af94f7c3de9b3470167ce19c22def"
-        },
         {
           "key_tag": 55381,
           "algorithm": 8,
@@ -197518,7 +197633,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-28"
@@ -197541,12 +197656,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 61366,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "94d6f007f7a3cd81d061701497a7e54f801a495e219370723bab6f2707b68d6e"
-        },
         {
           "key_tag": 18799,
           "algorithm": 8,
@@ -198878,7 +198987,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-29",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-10-24"
@@ -198901,12 +199010,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 3397,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "0bb2ad4280d93d2c86cdd0dc7cf335c35b50fee80e6e07c25a061c76a506a006"
-        },
         {
           "key_tag": 22111,
           "algorithm": 8,
@@ -201168,7 +201271,7 @@
       "rdap_server": "https://rdap.nic.weather/",
       "tld_created": "2015-12-23",
       "tld_updated": [
-        "2026-03-01"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2016-01-12"
@@ -201340,7 +201443,7 @@
       "rdap_server": "https://rdap.nic.weatherchannel/",
       "tld_created": "2016-01-22",
       "tld_updated": [
-        "2026-03-01"
+        "2026-12-04"
       ],
       "events": {
         "delegation": "2016-01-28"
@@ -201836,7 +201939,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ],
       "events": {
         "delegation": "2015-12-22"
@@ -201859,12 +201962,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 55549,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "fdd1f975d9e59017788b52570119039ed3d99efb0984cd966702a7af0a1eaee5"
-        },
         {
           "key_tag": 43102,
           "algorithm": 8,
@@ -202705,7 +202802,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-04-17"
@@ -202728,12 +202825,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 7762,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "bfffb5b824d7cc802beb433840269cd57749aa46593c40b9967bfba4c376fc6f"
-        },
         {
           "key_tag": 14065,
           "algorithm": 8,
@@ -206372,7 +206463,6 @@
           "date_removed": "2026-11-20"
         }
       },
-      "rdap_server": "https://rdap.teleinfo.cn/",
       "tld_created": "2016-03-18",
       "tld_updated": [
         "2026-11-20"
@@ -206382,7 +206472,6 @@
         "revocation": "2026-11-20"
       },
       "annotations": {
-        "rdap_source": "IANA",
         "registry_agreement_types": [
           "base",
           "non_sponsored"
@@ -209544,7 +209633,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-07-02"
@@ -209573,12 +209662,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 46216,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "a488e3a362b06a6999e5025415a1e989cf592c01e996a0e94104e296a1bded34"
-        },
         {
           "key_tag": 48259,
           "algorithm": 8,
@@ -212071,7 +212154,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-01-24"
@@ -212100,12 +212183,6 @@
         "language_code_source": "derived"
       },
       "ds_records": [
-        {
-          "key_tag": 56659,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "bd5e5982605e7ec6077b7742d7894a6959657afbfe9ee345eda682a9a4bf0252"
-        },
         {
           "key_tag": 32009,
           "algorithm": 8,
@@ -216461,7 +216538,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-11"
@@ -216490,12 +216567,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 5302,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1d8b69a4fcfc475fb7d9d7b5b1366b92c51826a503a530f2ea1c6d07d58b9d2a"
-        },
         {
           "key_tag": 61376,
           "algorithm": 8,
@@ -228832,7 +228903,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-02-05",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-03-05"
@@ -228866,12 +228937,6 @@
         "language_code_source": "derived"
       },
       "ds_records": [
-        {
-          "key_tag": 57124,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "02b28cd1839a544e6b0b047b0cc37a3c7d4dc4e34453ade1960d56127a776014"
-        },
         {
           "key_tag": 14491,
           "algorithm": 8,
@@ -229028,7 +229093,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-02-05",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-05-16"
@@ -229063,12 +229128,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 56524,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "b8c49da52d3bef085a04146ec9c966c341dd0c187019934c7862d57274aa49ce"
-        },
         {
           "key_tag": 20966,
           "algorithm": 8,
@@ -231093,7 +231152,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-01-29",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2016-02-13"
@@ -231116,12 +231175,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 64675,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "674c472960577338b3372085bb0a35e23308226578f018401a20914d4c928ad4"
-        },
         {
           "key_tag": 13570,
           "algorithm": 8,
@@ -231765,11 +231818,10 @@
         }
       },
       "registry_url": "http://www.gmoregistry.com/en/",
-      "whois_server": "whois.nic.gmo",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2015-02-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2015-02-19"
@@ -231799,6 +231851,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "f2a6e4458136145067fca10141180bac9fd4ca768908707d98e5e2412039a1e3"
+        },
+        {
+          "key_tag": 27041,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "703251f269731db65c3273f5bde8ca30232212098662b7c4797566ab99b69375"
         }
       ],
       "nameservers": [
@@ -232081,11 +232139,10 @@
         }
       },
       "registry_url": "http://www.gmo-registry.com/en/",
-      "whois_server": "whois.nic.yokohama",
       "rdap_server": "https://rdap.gmoregistry.net/rdap/",
       "tld_created": "2014-03-27",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ],
       "events": {
         "delegation": "2014-04-03"
@@ -232119,6 +232176,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "e03e2af9c07c1acde150dc51e5a2d8803f70626fb5b6deecdabc5f8fdd0bdbaa"
+        },
+        {
+          "key_tag": 64055,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "3a7d05a68a699f28408832e18a457a2f2ab7d1cd20b99017a1d7f53f5e705208"
         }
       ],
       "nameservers": [

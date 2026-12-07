@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-02T23:50:34Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -31,11 +31,10 @@
       }
     },
     "registry_url": "http://www.ricoh.com",
-    "whois_server": "whois.nic.ricoh",
     "rdap_server": "https://rdap.gmoregistry.net/rdap/",
     "tld_created": "2015-03-06",
     "tld_updated": [
-      "2023-06-20"
+      "2026-12-01"
     ],
     "events": {
       "delegation": "2015-06-22"
@@ -63,6 +62,12 @@
         "algorithm": 8,
         "digest_type": 2,
         "digest": "60ff4ce45e722bc253d21348e4b285a44c77c60f75bfe704b033685bddd4f63d"
+      },
+      {
+        "key_tag": 16144,
+        "algorithm": 8,
+        "digest_type": 2,
+        "digest": "b8d8e20ff68f5ec737b7c4f0492341e3d5b1de8705e25d6885e9563ce4cad0a5"
       }
     ],
     "nameservers": [

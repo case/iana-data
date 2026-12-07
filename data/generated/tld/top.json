@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-05T10:08:57Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -15,8 +15,8 @@
     "orgs": {
       "iana": {
         "sponsor": "Hong Kong Zhongze International Limited",
-        "admin": "Jiangsu Bangning Science & technology Co.,Ltd.",
-        "tech": "Jiangsu Bangning Science & technology Co.,Ltd."
+        "admin": "Hong Kong Zhongze International Limited",
+        "tech": "Hong Kong Zhongze International Limited"
       },
       "icann": {
         "registry_operator": "Hong Kong Zhongze International Limited",
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.zdnsgtld.com/top/",
     "tld_created": "2014-07-24",
     "tld_updated": [
-      "2026-10-09"
+      "2026-12-04"
     ],
     "events": {
       "delegation": "2014-08-03"

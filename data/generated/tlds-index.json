@@ -1,6 +1,6 @@
 {
   "description": "Index of per-TLD data files at data/generated/tld/",
-  "publication": "2026-11-21T09:10:17Z",
+  "publication": "2026-12-05T10:08:57Z",
   "count": 1603,
   "tlds": [
     {
@@ -126,7 +126,7 @@
       "delegated": true,
       "tld_created": "2015-02-05",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ]
     },
     {
@@ -315,7 +315,7 @@
       "delegated": true,
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-04"
       ]
     },
     {
@@ -887,7 +887,7 @@
       "delegated": true,
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-01"
       ]
     },
     {
@@ -1031,7 +1031,7 @@
       "delegated": true,
       "tld_created": "2016-09-29",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ]
     },
     {
@@ -1265,7 +1265,7 @@
       "delegated": true,
       "tld_created": "2014-02-13",
       "tld_updated": [
-        "2024-05-11"
+        "2026-11-30"
       ]
     },
     {
@@ -1326,10 +1326,7 @@
       "tld": "bl",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2007-10-10"
-      ]
+      "tld_created": "2007-10-11"
     },
     {
       "tld": "black",
@@ -1596,10 +1593,7 @@
       "tld": "bq",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2010-12-20",
-      "tld_updated": [
-        "2010-12-20"
-      ]
+      "tld_created": "2010-12-20"
     },
     {
       "tld": "br",
@@ -1625,7 +1619,7 @@
       "delegated": true,
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-22"
+        "2026-12-01"
       ]
     },
     {
@@ -1652,7 +1646,7 @@
       "delegated": true,
       "tld_created": "2015-04-09",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -1778,7 +1772,7 @@
       "delegated": true,
       "tld_created": "1991-09-03",
       "tld_updated": [
-        "2026-11-02"
+        "2026-11-28"
       ]
     },
     {
@@ -1886,7 +1880,7 @@
       "delegated": true,
       "tld_created": "2015-01-29",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -1895,7 +1889,7 @@
       "delegated": true,
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ]
     },
     {
@@ -2714,7 +2708,7 @@
       "delegated": true,
       "tld_created": "2015-04-23",
       "tld_updated": [
-        "2024-09-11"
+        "2026-12-04"
       ]
     },
     {
@@ -2993,7 +2987,7 @@
       "delegated": true,
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -3227,7 +3221,7 @@
       "delegated": true,
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2025-05-29"
+        "2026-11-25"
       ]
     },
     {
@@ -3281,7 +3275,7 @@
       "delegated": true,
       "tld_created": "2014-02-27",
       "tld_updated": [
-        "2019-08-28"
+        "2026-11-25"
       ]
     },
     {
@@ -3443,7 +3437,7 @@
       "delegated": true,
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ]
     },
     {
@@ -3557,10 +3551,7 @@
     {
       "tld": "eh",
       "type": "cctld",
-      "delegated": false,
-      "tld_updated": [
-        "1999-09-26"
-      ]
+      "delegated": false
     },
     {
       "tld": "email",
@@ -3631,7 +3622,7 @@
       "delegated": true,
       "tld_created": "2015-02-19",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -3676,7 +3667,7 @@
       "delegated": true,
       "tld_created": "1988-04-14",
       "tld_updated": [
-        "2026-10-26"
+        "2026-11-24"
       ]
     },
     {
@@ -4041,7 +4032,7 @@
       "delegated": true,
       "tld_created": "2015-10-29",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -4356,7 +4347,7 @@
       "delegated": true,
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ]
     },
     {
@@ -4590,7 +4581,7 @@
       "delegated": true,
       "tld_created": "1996-07-25",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-03"
       ]
     },
     {
@@ -4608,7 +4599,7 @@
       "delegated": true,
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2019-08-07"
+        "2026-11-24"
       ]
     },
     {
@@ -4752,7 +4743,7 @@
       "delegated": true,
       "tld_created": "2014-02-27",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -4797,7 +4788,7 @@
       "delegated": true,
       "tld_created": "2015-02-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -5211,7 +5202,7 @@
       "delegated": true,
       "tld_created": "2016-05-13",
       "tld_updated": [
-        "2023-06-12"
+        "2026-12-01"
       ]
     },
     {
@@ -5220,7 +5211,7 @@
       "delegated": true,
       "tld_created": "2015-04-23",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -5337,7 +5328,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -5508,7 +5499,7 @@
       "delegated": true,
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -5661,7 +5652,7 @@
       "delegated": true,
       "tld_created": "1989-05-08",
       "tld_updated": [
-        "2026-10-12"
+        "2026-11-25"
       ]
     },
     {
@@ -5688,7 +5679,7 @@
       "delegated": true,
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -5959,7 +5950,7 @@
       "delegated": true,
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -6013,7 +6004,7 @@
       "delegated": true,
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2024-04-23"
+        "2026-12-04"
       ]
     },
     {
@@ -6085,7 +6076,7 @@
       "delegated": true,
       "tld_created": "2014-06-05",
       "tld_updated": [
-        "2025-08-05"
+        "2026-11-23"
       ]
     },
     {
@@ -6166,7 +6157,7 @@
       "delegated": true,
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -6247,7 +6238,7 @@
       "delegated": true,
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6337,7 +6328,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6436,7 +6427,7 @@
       "delegated": true,
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -6679,7 +6670,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -6959,7 +6950,7 @@
       "delegated": true,
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -7040,7 +7031,7 @@
       "delegated": true,
       "tld_created": "2014-07-03",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ]
     },
     {
@@ -7319,7 +7310,7 @@
       "delegated": true,
       "tld_created": "2007-09-24",
       "tld_updated": [
-        "2020-10-19"
+        "2026-11-23"
       ]
     },
     {
@@ -7433,10 +7424,7 @@
       "tld": "mf",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2007-10-11",
-      "tld_updated": [
-        "2008-05-29"
-      ]
+      "tld_created": "2007-10-11"
     },
     {
       "tld": "mg",
@@ -7516,7 +7504,7 @@
       "delegated": true,
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -7786,7 +7774,7 @@
       "delegated": true,
       "tld_created": "1997-03-28",
       "tld_updated": [
-        "2021-10-18"
+        "2026-12-03"
       ]
     },
     {
@@ -7975,7 +7963,7 @@
       "delegated": true,
       "tld_created": "2014-01-16",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8047,7 +8035,7 @@
       "delegated": true,
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -8137,7 +8125,7 @@
       "delegated": true,
       "tld_created": "2016-04-21",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8191,7 +8179,7 @@
       "delegated": true,
       "tld_created": "2014-04-24",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8209,7 +8197,7 @@
       "delegated": true,
       "tld_created": "2015-02-05",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8227,7 +8215,7 @@
       "delegated": true,
       "tld_created": "2015-10-01",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8245,7 +8233,7 @@
       "delegated": true,
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8254,7 +8242,7 @@
       "delegated": true,
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8326,7 +8314,7 @@
       "delegated": true,
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8371,7 +8359,7 @@
       "delegated": true,
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2025-12-11"
+        "2026-11-30"
       ]
     },
     {
@@ -8407,7 +8395,7 @@
       "delegated": true,
       "tld_created": "2015-09-03",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8443,7 +8431,7 @@
       "delegated": true,
       "tld_created": "2014-02-20",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8583,7 +8571,7 @@
       "delegated": true,
       "tld_created": "2015-06-18",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8619,7 +8607,7 @@
       "delegated": true,
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8637,7 +8625,7 @@
       "delegated": true,
       "tld_created": "2014-06-26",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -8691,7 +8679,7 @@
       "delegated": true,
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-03"
       ]
     },
     {
@@ -8772,7 +8760,7 @@
       "delegated": true,
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -8925,7 +8913,7 @@
       "delegated": true,
       "tld_created": "2015-01-08",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9033,7 +9021,7 @@
       "delegated": true,
       "tld_created": "2015-09-24",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -9078,7 +9066,7 @@
       "delegated": true,
       "tld_created": "2015-10-29",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9123,7 +9111,7 @@
       "delegated": true,
       "tld_created": "2012-08-07",
       "tld_updated": [
-        "2025-05-15"
+        "2026-12-04"
       ]
     },
     {
@@ -9132,7 +9120,7 @@
       "delegated": true,
       "tld_created": "1989-08-27",
       "tld_updated": [
-        "2026-11-18"
+        "2026-11-28"
       ]
     },
     {
@@ -9213,7 +9201,7 @@
       "delegated": true,
       "tld_created": "2016-02-19",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9312,7 +9300,7 @@
       "delegated": true,
       "tld_created": "2016-01-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9474,7 +9462,7 @@
       "delegated": true,
       "tld_created": "2015-11-20",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9519,7 +9507,7 @@
       "delegated": true,
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2023-08-28"
+        "2026-12-04"
       ]
     },
     {
@@ -9618,7 +9606,7 @@
       "delegated": true,
       "tld_created": "2015-12-17",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9636,7 +9624,7 @@
       "delegated": true,
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9645,7 +9633,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -9663,7 +9651,7 @@
       "delegated": true,
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2023-08-28"
+        "2026-12-04"
       ]
     },
     {
@@ -9735,7 +9723,7 @@
       "delegated": true,
       "tld_created": "2016-08-18",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9816,7 +9804,7 @@
       "delegated": true,
       "tld_created": "2015-10-01",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9825,7 +9813,7 @@
       "delegated": true,
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -9870,7 +9858,7 @@
       "delegated": true,
       "tld_created": "2015-06-04",
       "tld_updated": [
-        "2025-12-03"
+        "2026-11-30"
       ]
     },
     {
@@ -9933,7 +9921,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -9987,7 +9975,7 @@
       "delegated": true,
       "tld_created": "2015-01-15",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -10005,7 +9993,7 @@
       "delegated": true,
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
@@ -10068,7 +10056,7 @@
       "delegated": true,
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2026-11-13"
+        "2026-11-23"
       ]
     },
     {
@@ -10212,7 +10200,7 @@
       "delegated": true,
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -10302,7 +10290,7 @@
       "delegated": true,
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2026-11-10"
+        "2026-11-25"
       ]
     },
     {
@@ -10311,7 +10299,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10365,7 +10353,7 @@
       "delegated": true,
       "tld_created": "2016-05-05",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -10608,7 +10596,7 @@
       "delegated": true,
       "tld_created": "2015-12-23",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10662,7 +10650,7 @@
       "delegated": true,
       "tld_created": "2015-03-06",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -10743,7 +10731,7 @@
       "delegated": true,
       "tld_created": "2015-07-09",
       "tld_updated": [
-        "2023-08-03"
+        "2026-11-28"
       ]
     },
     {
@@ -10815,7 +10803,7 @@
       "delegated": true,
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
@@ -10860,7 +10848,7 @@
       "delegated": true,
       "tld_created": "2015-09-17",
       "tld_updated": [
-        "2025-08-27"
+        "2026-12-04"
       ]
     },
     {
@@ -10986,7 +10974,7 @@
       "delegated": true,
       "tld_created": "2014-06-26",
       "tld_updated": [
-        "2019-08-27"
+        "2026-11-25"
       ]
     },
     {
@@ -11112,7 +11100,7 @@
       "delegated": true,
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11130,7 +11118,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11265,7 +11253,7 @@
       "delegated": true,
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11324,7 +11312,7 @@
       "delegated": true,
       "tld_created": "2015-05-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11351,7 +11339,7 @@
       "delegated": true,
       "tld_created": "2016-03-24",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11477,7 +11465,7 @@
       "delegated": true,
       "tld_created": "2016-01-08",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11513,7 +11501,7 @@
       "delegated": true,
       "tld_created": "2014-01-16",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -11531,7 +11519,7 @@
       "delegated": true,
       "tld_created": "2014-07-24",
       "tld_updated": [
-        "2026-10-09"
+        "2026-12-04"
       ]
     },
     {
@@ -11540,7 +11528,7 @@
       "delegated": true,
       "tld_created": "2015-04-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -11549,7 +11537,7 @@
       "delegated": true,
       "tld_created": "2014-10-09",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -11585,7 +11573,7 @@
       "delegated": true,
       "tld_created": "2015-07-16",
       "tld_updated": [
-        "2023-06-20"
+        "2026-12-01"
       ]
     },
     {
@@ -11666,7 +11654,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11675,7 +11663,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11693,7 +11681,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11792,7 +11780,7 @@
       "delegated": true,
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11801,7 +11789,7 @@
       "delegated": true,
       "tld_created": "2015-06-11",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11835,10 +11823,7 @@
       "tld": "um",
       "type": "cctld",
       "delegated": false,
-      "tld_created": "2008-04-21",
-      "tld_updated": [
-        "2008-04-20"
-      ]
+      "tld_created": "2008-04-21"
     },
     {
       "tld": "unicom",
@@ -11882,7 +11867,7 @@
       "delegated": true,
       "tld_created": "2016-04-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11945,7 +11930,7 @@
       "delegated": true,
       "tld_created": "2016-08-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -11972,7 +11957,7 @@
       "delegated": true,
       "tld_created": "2014-03-20",
       "tld_updated": [
-        "2026-11-13"
+        "2026-11-23"
       ]
     },
     {
@@ -12053,7 +12038,7 @@
       "delegated": true,
       "tld_created": "2015-11-25",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -12062,7 +12047,7 @@
       "delegated": true,
       "tld_created": "2015-10-15",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -12107,7 +12092,7 @@
       "delegated": true,
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -12197,7 +12182,7 @@
       "delegated": true,
       "tld_created": "2016-01-29",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -12332,7 +12317,7 @@
       "delegated": true,
       "tld_created": "2015-12-23",
       "tld_updated": [
-        "2026-03-01"
+        "2026-12-04"
       ]
     },
     {
@@ -12341,7 +12326,7 @@
       "delegated": true,
       "tld_created": "2016-01-22",
       "tld_updated": [
-        "2026-03-01"
+        "2026-12-04"
       ]
     },
     {
@@ -12367,7 +12352,7 @@
       "delegated": true,
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-02"
       ]
     },
     {
@@ -12412,7 +12397,7 @@
       "delegated": true,
       "tld_created": "2015-04-02",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -12858,7 +12843,7 @@
       "delegated": true,
       "tld_created": "2016-06-24",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -13038,7 +13023,7 @@
       "delegated": true,
       "tld_created": "2014-12-18",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -13318,7 +13303,7 @@
       "delegated": true,
       "tld_created": "2016-04-15",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -14208,7 +14193,7 @@
       "delegated": true,
       "tld_created": "2016-02-05",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -14218,7 +14203,7 @@
       "delegated": true,
       "tld_created": "2016-02-05",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -14363,7 +14348,7 @@
       "delegated": true,
       "tld_created": "2016-01-29",
       "tld_updated": [
-        "2026-11-12"
+        "2026-11-25"
       ]
     },
     {
@@ -14399,7 +14384,7 @@
       "delegated": true,
       "tld_created": "2015-02-13",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
@@ -14417,7 +14402,7 @@
       "delegated": true,
       "tld_created": "2014-03-27",
       "tld_updated": [
-        "2019-08-20"
+        "2026-11-25"
       ]
     },
     {
