@@ -18,7 +18,7 @@ from _pytest.outcomes import Failed, Skipped, XFailed
 
 from src.parse.organizations import build_resolver, parse_organizations_manual
 from src.utilities.download import get_iptoasn_path
-from tests.conftest import asn_artifact_is_usable, build_into
+from tests.conftest import asn_artifact_is_usable
 from tests.integration.asn_drift import (
     ASN_DRIFT,
     classify_missing_asn_role,
@@ -61,18 +61,13 @@ def _require_iptoasn_source() -> bool:
 
 
 @pytest.fixture(scope="module")
-def built(tmp_path_factory):
-    """One fresh build, yielding the parsed tlds.json and organizations.json.
+def built(full_build):
+    """The shared build's parsed tlds.json and organizations.json, gated by the ASN check.
 
-    Falls back to a preserve build when the artifact is absent and the nightly
-    opted out, so the structural assertions below still run.
-    """
-    fresh = _require_iptoasn_source()
-    tmp = tmp_path_factory.mktemp("orgs_integrity")
-    paths = build_into(tmp, preserve_asn=not fresh)
-
-    tlds = {e["tld"]: e for e in json.loads(paths.tlds_json.read_text())["tlds"]}
-    orgs_doc = json.loads(paths.organizations_json.read_text())
+    Why sharing is safe: docs/memory/log/2026-11-21-test-speed.md"""
+    _require_iptoasn_source()
+    tlds = {e["tld"]: e for e in json.loads(full_build.tlds_json.read_text())["tlds"]}
+    orgs_doc = json.loads(full_build.organizations_json.read_text())
     by_slug = {o["slug"]: o for o in orgs_doc["orgs"]}
     return SimpleNamespace(
         tlds=tlds, orgs=orgs_doc["orgs"], doc=orgs_doc, by_slug=by_slug

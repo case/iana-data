@@ -25,6 +25,8 @@ ISOLATED_GIT_ENV = {
     "HOME": "/nonexistent",
     # Inherited: the scripts need bash 4+, which macOS keeps outside the system dirs.
     "PATH": os.environ.get("PATH", os.defpath),
+    # Inherited when set: git commit -S buffers the signature there, and /tmp may be read-only.
+    **({"TMPDIR": os.environ["TMPDIR"]} if os.environ.get("TMPDIR") else {}),
 }
 
 GH_STUB = """#!/usr/bin/env bash

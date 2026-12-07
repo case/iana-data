@@ -1,181 +1,132 @@
-"""Test that no tests modify production data files."""
+"""The production-data guard in tests/conftest.py reports every kind of change."""
 
-import hashlib
-import os
 from pathlib import Path
 
 import pytest
 
+import tests.conftest
+from src.config import GENERATED_DIR, MANUAL_DIR, SOURCE_DIR
+from tests.conftest import describe_changes, snapshot_files
 
-def _get_directory_state(directory: Path) -> dict:
-    """Get state of all files in directory recursively."""
-    state = {}
-    if not directory.exists():
-        return state
-
-    for file_path in directory.rglob("*"):
-        if file_path.is_file():
-            # Store mtime, size, and hash for each file
-            state[str(file_path.relative_to(directory))] = {
-                "mtime": os.path.getmtime(file_path),
-                "size": file_path.stat().st_size,
-                "hash": hashlib.md5(file_path.read_bytes()).hexdigest(),
-            }
-    return state
+pytest_plugins = ["pytester"]
 
 
-def test_production_source_directory_not_modified_by_tests():
-    """
-    Test that data/source/ directory is not modified by test suite.
+@pytest.fixture
+def tree(tmp_path: Path) -> Path:
+    root = tmp_path / "source"
+    (root / "archive").mkdir(parents=True)
+    (root / "iana-tlds.txt").write_bytes(b"COM\n")
+    (root / "archive" / "old.txt").write_bytes(b"old\n")
+    return root
 
-    This test captures the state of all files in data/source/ to ensure
-    no tests are inadvertently reading from or writing to production source files.
-    Tests should ONLY use fixtures in tests/fixtures/ and tmp_path, never production data.
-    """
-    source_dir = Path("data/source")
 
-    if not source_dir.exists():
-        pytest.skip("Production data/source directory does not exist yet")
-
-    # Capture initial state of all files
-    initial_state = _get_directory_state(source_dir)
-
-    # Store in module-level variable for cleanup check
-    global _production_source_initial_state
-    _production_source_initial_state = {
-        "directory": source_dir,
-        "state": initial_state,
+def test_snapshot_covers_nested_files(tree):
+    assert set(snapshot_files([tree])) == {
+        tree / "iana-tlds.txt",
+        tree / "archive" / "old.txt",
     }
 
 
-def test_production_metadata_json_not_modified_by_tests():
-    """
-    Test that production metadata.json is not modified by test suite.
-
-    metadata.json tracks download state and should NEVER be modified by tests.
-    Tests should patch METADATA_FILE to redirect to tmp_path.
-    """
-    metadata_file = Path("data/generated/metadata.json")
-
-    if not metadata_file.exists():
-        pytest.skip("Production metadata.json does not exist yet")
-
-    # Store hash of content (not just mtime, as content is what matters)
-    initial_content = metadata_file.read_text()
-    initial_hash = hashlib.md5(initial_content.encode()).hexdigest()
-
-    # Store in module-level variable for cleanup check
-    global _production_metadata_initial_state
-    _production_metadata_initial_state = {
-        "hash": initial_hash,
-        "path": metadata_file,
-        "content_sample": initial_content[:200],  # For debugging
-    }
+def test_untouched_tree_reports_no_changes(tree):
+    assert describe_changes(snapshot_files([tree]), snapshot_files([tree])) == []
 
 
-def test_production_tlds_json_not_modified_by_tests():
-    """
-    Test that production tlds.json is not modified by test suite.
-
-    This test checks the modification time of data/generated/tlds.json
-    to ensure no tests are inadvertently writing to production files.
-    Tests should use fixtures with monkeypatch to redirect to temp directories.
-    """
-    production_file = Path("data/generated/tlds.json")
-
-    if not production_file.exists():
-        pytest.skip("Production tlds.json does not exist yet")
-
-    # Get the current mtime
-    initial_mtime = os.path.getmtime(production_file)
-    initial_size = production_file.stat().st_size
-
-    # Store in module-level variable for cleanup check
-    # This will be checked by the session-scoped fixture
-    global _production_file_initial_state
-    _production_file_initial_state = {
-        "mtime": initial_mtime,
-        "size": initial_size,
-        "path": production_file,
-    }
+def test_rewrite_with_identical_bytes_is_not_a_change(tree):
+    before = snapshot_files([tree])
+    (tree / "iana-tlds.txt").write_bytes(b"COM\n")
+    assert describe_changes(before, snapshot_files([tree])) == []
 
 
-@pytest.fixture(scope="session", autouse=True)
-def verify_production_files_unchanged():
-    """Session-scoped fixture to verify production files at test session end."""
-    # Setup: nothing needed
-    yield
+def test_modified_file_is_reported(tree):
+    before = snapshot_files([tree])
+    (tree / "iana-tlds.txt").write_bytes(b"NET\n")
+    assert describe_changes(before, snapshot_files([tree])) == [
+        f"modified: {tree / 'iana-tlds.txt'}"
+    ]
 
-    # Teardown: check if production metadata.json was modified
-    if "_production_metadata_initial_state" in globals():
-        state = _production_metadata_initial_state
-        metadata_file = state["path"]
 
-        if metadata_file.exists():
-            final_content = metadata_file.read_text()
-            final_hash = hashlib.md5(final_content.encode()).hexdigest()
+def test_created_file_is_reported(tree):
+    before = snapshot_files([tree])
+    (tree / "archive" / "new.txt").write_bytes(b"new\n")
+    assert describe_changes(before, snapshot_files([tree])) == [
+        f"created: {tree / 'archive' / 'new.txt'}"
+    ]
 
-            if final_hash != state["hash"]:
-                pytest.fail(
-                    f"Production file {metadata_file} was MODIFIED during test run!\n"
-                    f"Original hash: {state['hash']}, Final hash: {final_hash}.\n"
-                    f"Tests should NEVER write to data/generated/metadata.json.\n"
-                    f"Use patch('src.utilities.metadata.METADATA_FILE', str(tmp_path / 'metadata.json'))\n"
-                    f"to redirect metadata operations to test directories."
-                )
 
-    # Teardown: check if production source directory was modified
-    if "_production_source_initial_state" in globals():
-        state = _production_source_initial_state
-        source_dir = state["directory"]
-        initial_state = state["state"]
+def test_deleted_file_is_reported(tree):
+    before = snapshot_files([tree])
+    (tree / "archive" / "old.txt").unlink()
+    assert describe_changes(before, snapshot_files([tree])) == [
+        f"deleted: {tree / 'archive' / 'old.txt'}"
+    ]
 
-        if source_dir.exists():
-            final_state = _get_directory_state(source_dir)
 
-            # Check for modified or deleted files
-            for rel_path, initial_file_state in initial_state.items():
-                if rel_path not in final_state:
-                    pytest.fail(
-                        f"Production file {source_dir / rel_path} was DELETED during test run! "
-                        f"Tests should NEVER modify production data in data/source/. "
-                        f"Use tmp_path and patch SOURCE_DIR to redirect to test directories."
-                    )
-                final_file_state = final_state[rel_path]
-                if final_file_state["hash"] != initial_file_state["hash"]:
-                    pytest.fail(
-                        f"Production file {source_dir / rel_path} was MODIFIED during test run! "
-                        f"Original hash: {initial_file_state['hash']}, Final hash: {final_file_state['hash']}. "
-                        f"Tests should NEVER write to production data in data/source/. "
-                        f"Use tmp_path and patch SOURCE_DIR to redirect to test directories. "
-                        f"Example: patch('src.utilities.download.SOURCE_DIR', str(tmp_path / 'data' / 'source'))"
-                    )
+def test_deleted_root_reports_every_file(tree):
+    before = snapshot_files([tree])
+    (tree / "archive" / "old.txt").unlink()
+    (tree / "archive").rmdir()
+    (tree / "iana-tlds.txt").unlink()
+    tree.rmdir()
+    assert describe_changes(before, snapshot_files([tree])) == [
+        f"deleted: {tree / 'archive' / 'old.txt'}",
+        f"deleted: {tree / 'iana-tlds.txt'}",
+    ]
 
-            # Check for new files
-            for rel_path in final_state:
-                if rel_path not in initial_state:
-                    pytest.fail(
-                        f"Production file {source_dir / rel_path} was CREATED during test run! "
-                        f"Tests should NEVER write to production data in data/source/. "
-                        f"Use tmp_path and patch SOURCE_DIR to redirect to test directories."
-                    )
 
-    # Teardown: check if production generated file was modified
-    if "_production_file_initial_state" in globals():
-        state = _production_file_initial_state
-        production_file = state["path"]
+def test_missing_root_snapshots_as_empty(tmp_path):
+    assert snapshot_files([tmp_path / "absent"]) == {}
 
-        if not production_file.exists():
-            return  # File was deleted during tests (unexpected but not our concern here)
 
-        final_mtime = os.path.getmtime(production_file)
-        final_size = production_file.stat().st_size
+@pytest.mark.parametrize("directory", [SOURCE_DIR, MANUAL_DIR, GENERATED_DIR])
+def test_every_configured_data_dir_is_guarded(directory):
+    path = tests.conftest.REPO_ROOT / directory
+    assert any(path.is_relative_to(root) for root in tests.conftest.PRODUCTION_DATA)
 
-        if final_mtime != state["mtime"] or final_size != state["size"]:
-            pytest.fail(
-                f"Production file {production_file} was modified during test run! "
-                f"Original mtime: {state['mtime']}, Final mtime: {final_mtime}. "
-                f"Original size: {state['size']}, Final size: {final_size}. "
-                f"Tests should use fixtures with monkeypatch to redirect build output to temp directories. "
-                f"Example: monkeypatch.setattr('src.build.tlds.TLDS_OUTPUT_FILE', str(tmp_path / 'tlds.json'))"
-            )
+
+@pytest.fixture
+def guarded_run(pytester, monkeypatch, tree):
+    """Run an inner pytest session under the real guard hooks, pointed at ``tree``."""
+    monkeypatch.setattr(tests.conftest, "PRODUCTION_DATA", (tree,))
+    pytester.makeconftest(
+        "from tests.conftest import pytest_sessionfinish, pytest_sessionstart"
+    )
+
+    def run(test_module: str) -> pytest.RunResult:
+        pytester.makepyfile(test_module)
+        return pytester.runpytest_inprocess("-p", "no:cacheprovider")
+
+    return run
+
+
+def test_guard_fails_a_write_made_during_collection(guarded_run, tree):
+    target = tree / "import-time.txt"
+    result = guarded_run(
+        f"from pathlib import Path\n"
+        f"Path({str(target)!r}).write_text('x')\n"
+        f"def test_passes(): pass\n"
+    )
+    assert result.ret == pytest.ExitCode.TESTS_FAILED
+    result.stdout.fnmatch_lines([f"created: {target}"])
+
+
+def test_guard_fails_a_write_made_during_a_test(guarded_run, tree):
+    target = tree / "iana-tlds.txt"
+    result = guarded_run(
+        f"from pathlib import Path\n"
+        f"def test_writes(): Path({str(target)!r}).write_bytes(b'NET')\n"
+    )
+    assert result.ret == pytest.ExitCode.TESTS_FAILED
+    result.stdout.fnmatch_lines([f"modified: {target}"])
+
+
+def test_guard_fails_a_write_even_when_no_tests_are_collected(guarded_run, tree):
+    target = tree / "archive" / "old.txt"
+    result = guarded_run(f"from pathlib import Path\nPath({str(target)!r}).unlink()\n")
+    assert result.ret == pytest.ExitCode.TESTS_FAILED
+    result.stdout.fnmatch_lines([f"deleted: {target}"])
+
+
+def test_guard_passes_a_run_that_leaves_data_alone(guarded_run):
+    result = guarded_run("def test_passes(): pass\n")
+    assert result.ret == pytest.ExitCode.OK
+    assert "tests changed production data" not in result.stdout.str()

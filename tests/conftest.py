@@ -1,7 +1,10 @@
 """Shared pytest fixtures and configuration."""
 
+import hashlib
 import os
 import shutil
+import sys
+from collections.abc import Iterable
 from pathlib import Path
 from unittest.mock import patch
 
@@ -55,6 +58,76 @@ def build_into(tmp: Path, *, preserve_asn: bool | None = None):
         result = build_tlds_json(paths, preserve_asn=preserve_asn)
     assert not result.get("error"), result.get("error")
     return paths
+
+
+@pytest.fixture(scope="session")
+def full_build(tmp_path_factory):
+    """One read-only build_into() of the whole graph, shared by every module that only inspects it."""
+    return build_into(tmp_path_factory.mktemp("full_build"))
+
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+PRODUCTION_DATA = (REPO_ROOT / "data",)
+
+
+def snapshot_files(roots: Iterable[Path]) -> dict[Path, str]:
+    """SHA-256 of every file under ``roots``. A missing root contributes no entries."""
+    digests = {}
+    for root in roots:
+        for path in root.rglob("*"):
+            if path.is_file():
+                with path.open("rb") as f:
+                    digests[path] = hashlib.file_digest(f, "sha256").hexdigest()
+    return digests
+
+
+def describe_changes(before: dict[Path, str], after: dict[Path, str]) -> list[str]:
+    """One sorted line per created, deleted or modified file."""
+    return sorted(
+        [f"deleted: {p}" for p in before.keys() - after.keys()]
+        + [f"created: {p}" for p in after.keys() - before.keys()]
+        + [
+            f"modified: {p}"
+            for p in before.keys() & after.keys()
+            if before[p] != after[p]
+        ]
+    )
+
+
+PRODUCTION_BASELINE = pytest.StashKey[dict[Path, str]]()
+
+
+def pytest_sessionstart(session: pytest.Session) -> None:
+    """Hash production data before collection, so import-time writes are caught too."""
+    session.stash[PRODUCTION_BASELINE] = snapshot_files(PRODUCTION_DATA)
+
+
+def pytest_sessionfinish(session: pytest.Session) -> None:
+    """Fail the run if anything changed a file under data/."""
+    before = session.stash.get(PRODUCTION_BASELINE, None)
+    if before is None:
+        return
+    changes = describe_changes(before, snapshot_files(PRODUCTION_DATA))
+    if not changes:
+        return
+    reporter = session.config.pluginmanager.get_plugin("terminalreporter")
+    if reporter is not None:
+        reporter.write_sep("=", "tests changed production data", red=True)
+        reporter.write_line("Redirect writes to tmp_path.")
+        for line in changes:
+            reporter.write_line(line)
+    else:
+        sys.stderr.write("Tests changed production data:\n" + "\n".join(changes) + "\n")
+    if session.exitstatus in (pytest.ExitCode.OK, pytest.ExitCode.NO_TESTS_COLLECTED):
+        session.exitstatus = pytest.ExitCode.TESTS_FAILED
+
+
+@pytest.fixture(scope="session", autouse=True)
+def skip_fsync():
+    """No-op os.fsync for the whole session. Why: docs/memory/log/2026-05-15-atomic-writes.md"""
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr(os, "fsync", lambda fd: None)
+        yield
 
 
 @pytest.fixture(autouse=True)

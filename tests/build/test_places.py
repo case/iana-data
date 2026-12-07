@@ -5,7 +5,6 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
-from _pytest.monkeypatch import MonkeyPatch
 
 from src.build.places import (
     _build_countries,
@@ -13,30 +12,13 @@ from src.build.places import (
     _ordered_place,
     _overlay_country_coordinates,
 )
-from src.build.tlds import OutputPaths, build_tlds_json
-from tests.conftest import asn_artifact_is_usable
 
 
 @pytest.fixture(scope="module")
-def places(tmp_path_factory):
-    """Build all outputs once and return the parsed places.json records by slug."""
-    tmp = tmp_path_factory.mktemp("places_build")
-    mp = MonkeyPatch()
-    mp.setattr("src.utilities.metadata.METADATA_FILE", str(tmp / "metadata.json"))
-    paths = OutputPaths(
-        tlds_json=tmp / "tlds.json",
-        tlds_index=tmp / "tlds-index.json",
-        tld_dir=tmp / "tld",
-        organizations_json=tmp / "organizations.json",
-        places_json=tmp / "places.json",
-        cultures_json=tmp / "cultures.json",
-        agreements_json=tmp / "agreements.json",
-    )
-    build_tlds_json(paths, preserve_asn=not asn_artifact_is_usable())
-    data = json.loads(Path(paths.places_json).read_text(encoding="utf-8"))
-    by_slug = {rec["slug"]: rec for rec in data["places"]}
-    yield SimpleNamespace(by_slug=by_slug)
-    mp.undo()
+def places(full_build):
+    """The shared build's places.json records by slug."""
+    data = json.loads(Path(full_build.places_json).read_text(encoding="utf-8"))
+    return SimpleNamespace(by_slug={rec["slug"]: rec for rec in data["places"]})
 
 
 def test_country_carries_iso_numeric(places):

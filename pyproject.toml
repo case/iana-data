@@ -31,6 +31,9 @@ testpaths = ["tests"]
 norecursedirs = [".git", ".tox", "dist", "*.egg"]
 addopts = "--durations=20 --durations-min=1.0"
 
+[tool.coverage.run]
+core = "sysmon" # PEP 669 monitoring; the default trace core added ~50% to suite time. Why: docs/memory/log/2026-11-21-test-speed.md
+
 [tool.coverage.report]
 precision = 0
 show_missing = true

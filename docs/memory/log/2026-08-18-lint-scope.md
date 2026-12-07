@@ -36,3 +36,16 @@ The cause was scope, not drift. Two runners disagreed about which files to read:
 ## Still open
 
 `ruff.toml` has no `select`, so the repo rides ruff's implicit defaults (412 rules here, after the `BLE001` ignore). The 2026-08-07 entry says the file makes the rule set "an explicit, reviewable choice"; it does not, and the next ruff minor can move it again with no diff. Pinning `select` is deferred to its own change so that findings from a rule-set change are not confused with findings from this scope change.
+
+## JSON discovery follows git (2026-11-27)
+
+`bin/lint-json.py` found files with `Path.rglob("*.json")` and skipped a hand-kept set of directory
+names. It walked into linked worktrees under `.claude/worktrees/`, whose copies of `dprint.json` and
+`corrupted-metadata.json` miss the root-relative exclusions, and into untracked junk such as a
+`.Trash-1000/` directory. `bin/test` in the main checkout failed whenever a worktree existed.
+
+It now lists files with `git ls-files -z --cached --others --exclude-standard -- '*.json'`: tracked
+files plus untracked files git would add. dprint likewise skips gitignored files. Git skips nested
+repositories and ignored paths, so the directory skip list is gone. Duplicate entries for a
+conflicted path are collapsed, and a tracked file deleted from the worktree is skipped. Outside a git
+repository the script exits 2.
