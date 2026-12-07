@@ -4,6 +4,7 @@ import subprocess
 import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
+from typing import TypedDict
 from urllib.parse import parse_qs
 
 import pytest
@@ -19,10 +20,15 @@ ENV = {
 }
 
 
+class ListenerState(TypedDict):
+    bodies: list[str]
+    status: int
+    url: str
+
+
 @pytest.fixture
 def listener():
     """A local endpoint recording each request body; `status` sets its reply."""
-    state = {"bodies": [], "status": 200}
 
     class Handler(BaseHTTPRequestHandler):
         def do_POST(self):
@@ -36,12 +42,16 @@ def listener():
             pass
 
     server = HTTPServer(("127.0.0.1", 0), Handler)
+    state: ListenerState = {
+        "bodies": [],
+        "status": 200,
+        "url": f"http://127.0.0.1:{server.server_port}/1/messages.json",
+    }
     # shutdown() waits out one poll; the 0.5s default cost every test half a second.
     thread = threading.Thread(
         target=server.serve_forever, kwargs={"poll_interval": 0.01}, daemon=True
     )
     thread.start()
-    state["url"] = f"http://127.0.0.1:{server.server_port}/1/messages.json"
     yield state
     server.shutdown()
     thread.join()

@@ -20,11 +20,14 @@ required-version = ">=0.10"
 dev = [
   "langcodes==3.5.1",
   "pydeps==3.0.9",
-  "pyright>=1.1.411",
   "pytest>=9.1.1",
   "pytest-cov>=7.1.0",
   "ruff>=0.17.0",
+  "ty>=1.2.0",
 ]
+
+[tool.ty.rules]
+possibly-unresolved-reference = "error" # ty ships this off; it has caught real bugs here. Why: docs/memory/log/2026-12-07-ty.md
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
