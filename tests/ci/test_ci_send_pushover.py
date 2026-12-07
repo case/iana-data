@@ -36,7 +36,10 @@ def listener():
             pass
 
     server = HTTPServer(("127.0.0.1", 0), Handler)
-    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    # shutdown() waits out one poll; the 0.5s default cost every test half a second.
+    thread = threading.Thread(
+        target=server.serve_forever, kwargs={"poll_interval": 0.01}, daemon=True
+    )
     thread.start()
     state["url"] = f"http://127.0.0.1:{server.server_port}/1/messages.json"
     yield state

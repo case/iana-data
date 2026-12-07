@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Validate JSON: every file parses, and data artifacts are canonical.
 
-Syntax-checks every committed JSON file; format-checks data/generated and
+Syntax-checks every JSON file git tracks or would add; format-checks data/generated and
 data/manual against the writer's canonical form. ``--fix`` rewrites offenders.
 """
 
 import argparse
 import json
+import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -16,8 +18,6 @@ from src.utilities.content_changed import (
     canonicalize_json_file,
     is_json_canonical,
 )
-
-EXCLUDED_DIRS = {".git", ".venv", "node_modules", "__pycache__"}
 
 # Test fixtures that are intentionally invalid JSON.
 EXCLUDED_FILES = {
@@ -31,13 +31,34 @@ EXCLUDED_FILES = {
 FORMAT_DIRS = (Path("data/generated"), Path("data/manual"))
 
 
-def find_json_files(root: Path):
-    for path in root.rglob("*.json"):
-        if any(part in EXCLUDED_DIRS for part in path.parts):
-            continue
-        if path.relative_to(root) in EXCLUDED_FILES:
-            continue
-        yield path
+def find_json_files(root: Path) -> list[Path]:
+    """JSON files git tracks or would add, so ignored paths and nested worktrees stay out.
+
+    Raises subprocess.CalledProcessError when ``root`` is not inside a git repository.
+    """
+    listed = subprocess.run(
+        [
+            "git",
+            "ls-files",
+            "-z",
+            "--cached",
+            "--others",
+            "--exclude-standard",
+            "--",
+            "*.json",
+        ],
+        cwd=root,
+        capture_output=True,
+        check=True,
+    ).stdout
+    # dict.fromkeys dedupes: a conflicted path is listed once per merge stage.
+    names = dict.fromkeys(Path(os.fsdecode(raw)) for raw in listed.split(b"\0") if raw)
+    # is_file: --cached still lists a tracked file deleted from the worktree.
+    return [
+        root / rel
+        for rel in names
+        if rel not in EXCLUDED_FILES and (root / rel).is_file()
+    ]
 
 
 def in_format_scope(rel: Path) -> bool:
@@ -59,7 +80,16 @@ def main() -> int:
     fixed: list[Path] = []
     count = 0
 
-    for path in find_json_files(root):
+    try:
+        paths = find_json_files(root)
+    except subprocess.CalledProcessError as e:
+        print(
+            f"git ls-files failed: {e.stderr.decode(errors='replace').strip()}",
+            file=sys.stderr,
+        )
+        return 2
+
+    for path in paths:
         count += 1
         rel = path.relative_to(root)
         in_scope = in_format_scope(rel)

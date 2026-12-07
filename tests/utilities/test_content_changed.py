@@ -1,6 +1,7 @@
 """Tests for content change detection utilities."""
 
 import json
+import os
 import shutil
 import stat
 from pathlib import Path
@@ -253,6 +254,43 @@ def test_atomic_write_preserves_original_when_update_fails(tmp_path, monkeypatch
     )
     temp_files = [p for p in tmp_path.iterdir() if p.name.startswith("existing.json.")]
     assert temp_files == [], f"Temp file lingered after failure: {temp_files}"
+
+
+def test_atomic_write_fsyncs_the_temp_file_before_replacing(tmp_path, monkeypatch):
+    # tests/conftest.py stubs os.fsync suite-wide; this spy guards the production call.
+    filepath = tmp_path / "new-file.json"
+    data = json.loads((FIXTURES_DIR / "rdap.json").read_text())
+    events = []
+    real_replace = os.replace
+    monkeypatch.setattr(
+        os, "fsync", lambda fd: events.append(("fsync", os.fstat(fd).st_ino))
+    )
+    monkeypatch.setattr(
+        os,
+        "replace",
+        lambda src, dst: (events.append(("replace",)), real_replace(src, dst)),
+    )
+
+    assert write_json_if_changed(filepath, data) == (True, "written")
+
+    assert events == [("fsync", filepath.stat().st_ino), ("replace",)]
+
+
+def test_atomic_write_preserves_original_when_fsync_fails(tmp_path, monkeypatch):
+    filepath = tmp_path / "existing.json"
+    shutil.copy(FIXTURES_DIR / "rdap.json", filepath)
+    original_bytes = filepath.read_bytes()
+    new_data = json.loads((FIXTURES_DIR / "rdap-new-content.json").read_text())
+
+    def refuse(fd):
+        raise OSError("fsync refused")
+
+    monkeypatch.setattr(os, "fsync", refuse)
+
+    assert write_json_if_changed(filepath, new_data) == (False, "error")
+
+    assert filepath.read_bytes() == original_bytes
+    assert [p.name for p in tmp_path.iterdir()] == ["existing.json"]
 
 
 def test_canonical_json_two_space_indent_unicode_no_newline():

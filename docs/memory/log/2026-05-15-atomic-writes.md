@@ -28,3 +28,8 @@ tags: [log, decision, io, safety]
 - `test_atomic_write_uses_0o644_permissions`
 - `test_atomic_write_preserves_original_when_update_fails` (file byte-identical after rename failure)
 - `test_atomic_write_leaves_no_temp_file_on_success`
+- `test_atomic_write_fsyncs_the_temp_file_before_replacing` and `test_atomic_write_preserves_original_when_fsync_fails`, plus the matching `atomic_write_bytes` pair in `tests/utilities/test_file_io.py`
+
+## Tests stub out fsync (2026-11-21)
+
+The session-scoped autouse fixture `skip_fsync` in `tests/conftest.py` makes `os.fsync` a no-op for the whole suite. A build writes ~1,600 per-TLD files, and syncing each one left pytest at 44% CPU: the suite took 85s with coverage, and 54s with the stub. Test output is throwaway, so durability adds nothing there. Session scope matters: a function-scoped fixture would start after the module- and session-scoped build fixtures, which do most of the writing. This is common practice: Bazaar's selftest and Git's `GIT_TEST_FSYNC` do the same. The four spy tests above re-patch `os.fsync` to guard the production call. Subprocess tests are unaffected, since the stub lives only in the pytest process.

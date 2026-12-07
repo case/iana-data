@@ -1,5 +1,6 @@
 """Tests for centralized file I/O utilities."""
 
+import os
 import stat
 from pathlib import Path
 
@@ -182,6 +183,45 @@ def test_atomic_write_bytes_keeps_the_original_when_the_replace_fails(
     monkeypatch.setattr("src.utilities.file_io.os.replace", refuse)
 
     with pytest.raises(OSError, match="replace refused"):
+        atomic_write_bytes(target, b"new")
+
+    assert target.read_bytes() == b"old"
+    assert [p.name for p in tmp_path.iterdir()] == ["file.json"]
+
+
+def test_atomic_write_bytes_fsyncs_the_temp_file_before_replacing(
+    tmp_path, monkeypatch
+):
+    # tests/conftest.py stubs os.fsync suite-wide; this spy guards the production call.
+    target = tmp_path / "file.json"
+    events = []
+    real_replace = os.replace
+    monkeypatch.setattr(
+        os, "fsync", lambda fd: events.append(("fsync", os.fstat(fd).st_ino))
+    )
+    monkeypatch.setattr(
+        os,
+        "replace",
+        lambda src, dst: (events.append(("replace",)), real_replace(src, dst)),
+    )
+
+    atomic_write_bytes(target, b"new")
+
+    assert events == [("fsync", target.stat().st_ino), ("replace",)]
+
+
+def test_atomic_write_bytes_keeps_the_original_when_the_fsync_fails(
+    tmp_path, monkeypatch
+):
+    target = tmp_path / "file.json"
+    target.write_bytes(b"old")
+
+    def refuse(fd):
+        raise OSError("fsync refused")
+
+    monkeypatch.setattr(os, "fsync", refuse)
+
+    with pytest.raises(OSError, match="fsync refused"):
         atomic_write_bytes(target, b"new")
 
     assert target.read_bytes() == b"old"
