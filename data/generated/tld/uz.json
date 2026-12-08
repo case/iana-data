@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-08T12:47:57Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -24,7 +24,7 @@
     "rdap_server": "https://rdap.cctld.uz/",
     "tld_created": "1995-04-29",
     "tld_updated": [
-      "2026-03-30"
+      "2026-12-07"
     ],
     "annotations": {
       "rdap_source": "IANA",
@@ -87,9 +87,9 @@
         "hostname": "ns4.uz",
         "ipv4": [
           {
-            "ip": "83.69.136.139",
-            "asn": 31492,
-            "as_org": "UZSCI-AS UZSCINET",
+            "ip": "185.196.212.11",
+            "asn": 35326,
+            "as_org": "SUVAN-NET \"SUVAN NET\" LLC",
             "as_country": "UZ"
           }
         ],
