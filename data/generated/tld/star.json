@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-09T14:13:29Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -14,7 +14,7 @@
     "type": "gtld",
     "orgs": {
       "iana": {
-        "sponsor": "Star India Private Limited",
+        "sponsor": "JioStar India Private Limited",
         "admin": "Star India Private Limited",
         "tech": "Identity Digital Inc."
       },
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.identitydigital.services/rdap/",
     "tld_created": "2015-12-10",
     "tld_updated": [
-      "2024-05-03"
+      "2026-12-08"
     ],
     "events": {
       "delegation": "2015-12-22"

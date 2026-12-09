@@ -1,6 +1,6 @@
 {
   "description": "Index of per-TLD data files at data/generated/tld/",
-  "publication": "2026-12-08T12:47:57Z",
+  "publication": "2026-12-09T14:13:29Z",
   "count": 1603,
   "tlds": [
     {
@@ -5121,7 +5121,7 @@
       "delegated": true,
       "tld_created": "2016-02-05",
       "tld_updated": [
-        "2026-11-13"
+        "2026-12-08"
       ]
     },
     {
@@ -10236,7 +10236,7 @@
       "delegated": true,
       "tld_created": "2014-11-06",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-08"
       ]
     },
     {
@@ -10785,7 +10785,7 @@
       "delegated": true,
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2024-05-03"
+        "2026-12-08"
       ]
     },
     {
