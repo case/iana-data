@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-09T14:13:29Z",
+  "publication": "2026-12-10T16:19:59Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -42134,7 +42134,7 @@
       "rdap_server": "https://rdap.ryce-rsp.com/rdap/",
       "tld_created": "2014-03-13",
       "tld_updated": [
-        "2026-10-19"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-03-19"
@@ -42164,6 +42164,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "8d75a1c8e3b04bb3c4d2806b075284ba997383c9a7f9db67499d85d8e600d235"
+        },
+        {
+          "key_tag": 19897,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "f7241badf2529107e2b68b87fdb43f3575d52be5bc3a054ee465b43d96084e14"
         }
       ],
       "nameservers": [
@@ -103842,7 +103848,7 @@
       "rdap_server": "https://rdap.ryce-rsp.com/rdap/",
       "tld_created": "2014-02-20",
       "tld_updated": [
-        "2026-10-19"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-03-05"
@@ -103872,6 +103878,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "3d58791c3bccf61d15649d4d6a7b686b7cdf411dbe4af145ece40fed88ebcbcf"
+        },
+        {
+          "key_tag": 30194,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "119e87702898886c01c1723d48a620f99bd93126623958f48eac0d867d0fe976"
         }
       ],
       "nameservers": [
@@ -108236,7 +108248,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-10-16",
       "tld_updated": [
-        "2023-08-15"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-11-19"
@@ -125125,7 +125137,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-10-16",
       "tld_updated": [
-        "2023-08-15"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-11-19"
@@ -175843,7 +175855,7 @@
         "iana": {
           "sponsor": "JioStar India Private Limited",
           "admin": "Star India Private Limited",
-          "tech": "Identity Digital Inc."
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "JioStar India Private Limited",
@@ -175862,7 +175874,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2015-12-10",
       "tld_updated": [
-        "2026-12-08"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2015-12-22"
@@ -175889,6 +175901,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "306c152bc34676bf135928882fc21c5702bf37c893f71d4df51e3a84ad6b62e1"
+        },
+        {
+          "key_tag": 27569,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "a62c0ce89b13d8fbf4dd037fe670f977f74a96c9ec33e5cbc0874b0a5af25384"
         }
       ],
       "nameservers": [
@@ -185892,7 +185910,7 @@
       "rdap_server": "https://rdap.ryce-rsp.com/rdap/",
       "tld_created": "2014-05-29",
       "tld_updated": [
-        "2025-09-01"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-06-04"
@@ -185923,6 +185941,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c69a3d977e6dfbeb38ea5627c10cfbd818c97a111ef0c24d1c6e21b9484846fb"
+        },
+        {
+          "key_tag": 21149,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "63e47e8623483f1da9a574d45b28b928d33dc8437875f5dbf7ccbe9d7396cc47"
         }
       ],
       "nameservers": [
@@ -203163,7 +203187,7 @@
       "rdap_server": "https://rdap.ryce-rsp.com/rdap/",
       "tld_created": "2013-12-19",
       "tld_updated": [
-        "2025-09-01"
+        "2026-12-09"
       ],
       "events": {
         "delegation": "2014-01-03"
@@ -203194,6 +203218,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "ce9ba7bc8f43cfe6f1d63cdcc5882bb072bce1aa1ad0b7e739a8edfe60328ec3"
+        },
+        {
+          "key_tag": 37382,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "fc138234cbffa4ac0ae9ade5239ed425ff31d3bc2c9709cca7ba3dbe474c0aa7"
         }
       ],
       "nameservers": [
