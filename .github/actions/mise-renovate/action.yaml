@@ -13,7 +13,7 @@ runs:
       run: python3 -I "$GITHUB_ACTION_PATH/check-report.py" "$GITHUB_ACTION_PATH/renovate-global.json" --clear
 
     - name: Run Renovate on mise.toml
-      uses: renovatebot/github-action@1376d90bcd3a4d4e7393ae762eea56ac684aee38 # v48.0.0
+      uses: renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5 # v48.0.1
       env:
         RENOVATE_REPOSITORIES: ${{ github.repository }}
         LOG_LEVEL: info
