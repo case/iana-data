@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-10T16:19:59Z",
+  "publication": "2026-12-11T17:36:31Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -8454,7 +8454,7 @@
       "rdap_server": "https://rdap.nic.analytics/",
       "tld_created": "2015-11-20",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-10"
       ],
       "events": {
         "delegation": "2015-12-21"
@@ -8481,6 +8481,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c08755f7be6273af24944d2fc49c0d1590ddd440aaa7440a08ffc67e2288c5a1"
+        },
+        {
+          "key_tag": 43553,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "943c4634950214f0a68f2b7efd3fa301f6d04b8dc8dc1d16e800a111f125e433"
         }
       ],
       "nameservers": [
@@ -146971,7 +146977,7 @@
       "rdap_server": "https://rdap.nominet.uk/pn/",
       "tld_created": "1997-07-10",
       "tld_updated": [
-        "2024-02-15"
+        "2026-12-10"
       ],
       "annotations": {
         "iana_admin_alias": "Nominet",
@@ -146990,6 +146996,14 @@
         ],
         "geographic_scope": "country"
       },
+      "ds_records": [
+        {
+          "key_tag": 55368,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "232c2254b7a82636f9ab0af5f8b2bbb3a06ebe15eaecab255b19fc983be97c10"
+        }
+      ],
       "nameservers": [
         {
           "hostname": "dns1.nic.pn",

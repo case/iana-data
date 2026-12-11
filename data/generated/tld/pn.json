@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-11T17:36:31Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -23,7 +23,7 @@
     "rdap_server": "https://rdap.nominet.uk/pn/",
     "tld_created": "1997-07-10",
     "tld_updated": [
-      "2024-02-15"
+      "2026-12-10"
     ],
     "annotations": {
       "iana_admin_alias": "Nominet",
@@ -42,6 +42,14 @@
       ],
       "geographic_scope": "country"
     },
+    "ds_records": [
+      {
+        "key_tag": 55368,
+        "algorithm": 13,
+        "digest_type": 2,
+        "digest": "232c2254b7a82636f9ab0af5f8b2bbb3a06ebe15eaecab255b19fc983be97c10"
+      }
+    ],
     "nameservers": [
       {
         "hostname": "dns1.nic.pn",
