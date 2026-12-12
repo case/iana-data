@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-12T16:28:15Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -15,7 +15,7 @@
     "orgs": {
       "iana": {
         "sponsor": "DISH Technologies L.L.C.",
-        "admin": "Hughes Satellite Systems Corporation",
+        "admin": "DISH Technologies L.L.C.",
         "tech": "Tucows.com, Co."
       },
       "icann": {
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.mobile-registry.com/rdap/",
     "tld_created": "2016-09-22",
     "tld_updated": [
-      "2025-12-12"
+      "2026-12-11"
     ],
     "events": {
       "delegation": "2016-09-30"
@@ -43,6 +43,8 @@
     "annotations": {
       "iana_sponsor_alias": "Dish Network",
       "iana_sponsor_slug": "dish-network",
+      "iana_admin_alias": "Dish Network",
+      "iana_admin_slug": "dish-network",
       "iana_tech_alias": "Tucows",
       "iana_tech_slug": "tucows",
       "icann_registry_operator_alias": "Dish Network",
