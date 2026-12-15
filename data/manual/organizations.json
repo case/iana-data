@@ -728,7 +728,6 @@
     "source_names": {
       "iana": [
         "Afilias",
-        "Afilias Limited",
         "Binky Moon, LLC",
         "Dog Beach, LLC",
         "Identity Digital Inc.",
@@ -749,6 +748,10 @@
     },
     "archived": {
       "iana": [
+        {
+          "name": "Afilias Limited",
+          "archived_on": "2026-12-15"
+        },
         {
           "name": "Donuts Inc",
           "archived_on": "2026-11-10"

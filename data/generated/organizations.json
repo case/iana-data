@@ -1,6 +1,6 @@
 {
   "description": "Organizations that play roles for TLDs in the IANA root zone, with a reverse-index of those roles. Consolidated subset: this covers the curated multi-source organizations only; the single-source long tail is not yet included, so absence here does not mean a TLD has no operator.",
-  "publication": "2026-12-12T16:28:16Z",
+  "publication": "2026-12-15T21:27:22Z",
   "sources": [
     "data/source/iana-tlds.json (IANA)",
     "data/source/icann-gtlds.json (ICANN)",
@@ -2436,7 +2436,6 @@
       "source_names": {
         "iana": [
           "Afilias",
-          "Afilias Limited",
           "Binky Moon, LLC",
           "Dog Beach, LLC",
           "Identity Digital Inc.",
@@ -2457,6 +2456,10 @@
       },
       "archived": {
         "iana": [
+          {
+            "name": "Afilias Limited",
+            "archived_on": "2026-12-15"
+          },
           {
             "name": "Donuts Inc",
             "archived_on": "2026-11-10"
