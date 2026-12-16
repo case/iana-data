@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-12T16:28:15Z",
+  "publication": "2026-12-16T13:09:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -36,7 +36,7 @@
       "rdap_server": "https://rdap.nic.aaa/",
       "tld_created": "2015-08-13",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-08-28"
@@ -59,12 +59,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 31852,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "89f7670afc091b199b47900e4ce4135b9463b7f74d3d19a1c732e78c345d4de6"
-        },
         {
           "key_tag": 62303,
           "algorithm": 13,
@@ -5581,7 +5575,7 @@
       "rdap_server": "https://rdap.nic.airtel/",
       "tld_created": "2015-06-18",
       "tld_updated": [
-        "2025-12-11"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-07-08"
@@ -5609,6 +5603,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "49d75f57e4393dfa7fb4fb380df31f83d178109da2a791f9d6d1d875260113be"
+        },
+        {
+          "key_tag": 42149,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "76f10f019d9b1daf199722da7e5f010ecbdd51e81e03f32b03210f9faf06e382"
         }
       ],
       "nameservers": [
@@ -6609,7 +6609,7 @@
       "rdap_server": "https://rdap.nic.ally/",
       "tld_created": "2015-10-22",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-03-24"
@@ -6632,12 +6632,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 22405,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "774c1930a734067dc62e7ae54bcdeadaa2281a57155b8f0af3683bfcbf7fe46c"
-        },
         {
           "key_tag": 48758,
           "algorithm": 13,
@@ -7567,7 +7561,7 @@
       "orgs": {
         "iana": {
           "sponsor": "AmFam, Inc.",
-          "admin": "FairWinds Partners, LLC",
+          "admin": "Fairwinds (USA) Inc.",
           "tech": "GoDaddy Registry"
         },
         "icann": {
@@ -7586,7 +7580,7 @@
       "rdap_server": "https://rdap.nic.americanfamily/",
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-07-26"
@@ -7609,12 +7603,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 16975,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "50d98dc6d7a2bc4ce8121a409ef96e22ea6ff8b0334f0629151093ac247bd80f"
-        },
         {
           "key_tag": 20560,
           "algorithm": 13,
@@ -7931,7 +7919,7 @@
       "orgs": {
         "iana": {
           "sponsor": "AmFam, Inc.",
-          "admin": "FairWinds Partners, LLC",
+          "admin": "Fairwinds (USA) Inc.",
           "tech": "GoDaddy Registry"
         },
         "icann": {
@@ -7950,7 +7938,7 @@
       "rdap_server": "https://rdap.nic.amfam/",
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-07-23"
@@ -7973,12 +7961,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 56680,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "18afbe180bf3ddde328e5f7e0d2bb7869db47ab073a3d4f29a7be3e65bdca003"
-        },
         {
           "key_tag": 3687,
           "algorithm": 13,
@@ -10344,7 +10326,7 @@
       "rdap_server": "https://rdap.nic.aramco/",
       "tld_created": "2015-08-20",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-10-15"
@@ -10371,6 +10353,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "aeb0cbb0275b05900f98a2f97cb6a47accf5d2f559439ddc79afc695341a9dee"
+        },
+        {
+          "key_tag": 20989,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "4470f9c90c1141c0005593e07a9007fc2fe57deda66d6f9400efe564d1a26d60"
         }
       ],
       "nameservers": [
@@ -12245,7 +12233,7 @@
       "orgs": {
         "iana": {
           "sponsor": "The Gap, Inc.",
-          "admin": "FairWinds Partners, LLC",
+          "admin": "Fairwinds (USA) Inc.",
           "tech": "GoDaddy Registry"
         },
         "icann": {
@@ -12264,7 +12252,7 @@
       "rdap_server": "https://rdap.nic.athleta/",
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-08-04"
@@ -12287,12 +12275,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 14776,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "cc5ce98fe2c8ebb8da9b7cef6efae743b1b92a8b60d276c42510fd7c55177632"
-        },
         {
           "key_tag": 25050,
           "algorithm": 13,
@@ -15545,7 +15527,7 @@
       "rdap_server": "https://rdap.nic.banamex/",
       "tld_created": "2016-07-21",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-07-28"
@@ -15568,12 +15550,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 38095,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "eb04c740fb681ab87a2376cfb9e5ce3a865f930da98246836670d0bb29478229"
-        },
         {
           "key_tag": 22391,
           "algorithm": 13,
@@ -17193,7 +17169,7 @@
       "rdap_server": "https://rdap.nic.basketball/",
       "tld_created": "2016-10-13",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-10-19"
@@ -17215,12 +17191,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 48130,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "02653b2567731ff23c16036c9f0d51a3596fb8c93b6bd0801b74e7267af995af"
-        },
         {
           "key_tag": 59610,
           "algorithm": 13,
@@ -20424,7 +20394,7 @@
       "rdap_server": "https://rdap.nic.bharti/",
       "tld_created": "2015-05-08",
       "tld_updated": [
-        "2025-12-11"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-06-14"
@@ -20452,6 +20422,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c75a41dda300752c5772d66a6022fcb9fd51d94ecc9d42dc8db4c4f85521b0d7"
+        },
+        {
+          "key_tag": 39167,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "317784c1705591a86be6eaf90a125e6ee4675d1bbb38559a2db530092f886bca"
         }
       ],
       "nameservers": [
@@ -25167,7 +25143,7 @@
       "rdap_server": "https://rdap.nic.booking/",
       "tld_created": "2016-07-07",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-07-23"
@@ -25189,12 +25165,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 29245,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "35e34127bc68cc91698d0b5ec4562002aa8293da7c6ce0bc1c75cff3e6529ec4"
-        },
         {
           "key_tag": 7210,
           "algorithm": 13,
@@ -30322,7 +30292,7 @@
       "rdap_server": "https://rdap.nic.calvinklein/",
       "tld_created": "2016-07-28",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-08-04"
@@ -30345,12 +30315,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 46744,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "bb8a91f6ed57b17da3d9f3f91b7ece068799ba0f09c5310bcbc80150bf1555a3"
-        },
         {
           "key_tag": 55231,
           "algorithm": 13,
@@ -34380,7 +34344,7 @@
       "rdap_server": "https://rdap.nic.cbn/",
       "tld_created": "2014-11-20",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-02-13"
@@ -34403,12 +34367,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 38299,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1907c6c2996fc1df2198492f294525824c6321ae8a891284b0bc74efc2083538"
-        },
         {
           "key_tag": 57661,
           "algorithm": 13,
@@ -36024,7 +35982,7 @@
       "rdap_server": "https://rdap.nic.ch/",
       "tld_created": "1987-05-20",
       "tld_updated": [
-        "2026-07-01"
+        "2026-12-14"
       ],
       "annotations": {
         "rdap_source": "supplemental",
@@ -36045,10 +36003,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 58745,
+          "key_tag": 51057,
           "algorithm": 13,
           "digest_type": 2,
-          "digest": "083ed7735a6aad21d51cb0af5c485055602b392435e92b2c13614a6bc8d46b92"
+          "digest": "2cff47a6a016a43e0762a937ce226b2b0b01f41db287135cdbe568d508e42b2b"
         }
       ],
       "nameservers": [
@@ -74528,7 +74486,7 @@
       "orgs": {
         "iana": {
           "sponsor": "The Gap, Inc.",
-          "admin": "FairWinds Partners, LLC",
+          "admin": "Fairwinds (USA) Inc.",
           "tech": "GoDaddy Registry"
         },
         "icann": {
@@ -74547,7 +74505,7 @@
       "rdap_server": "https://rdap.nic.gap/",
       "tld_created": "2016-07-14",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2016-08-04"
@@ -99090,7 +99048,7 @@
         "iana": {
           "sponsor": "Reliance Industries Limited",
           "admin": "Reliance Industries Limited",
-          "tech": "Afilias Limited"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "Reliance Industries Limited",
@@ -99109,7 +99067,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2026-12-04"
+        "2026-12-14"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -99132,12 +99090,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 5476,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "d03f2390954d50f114b39620e940a7de9d1fb60661cdeb43757b5d4a76fa8180"
-        },
         {
           "key_tag": 50770,
           "algorithm": 8,
@@ -109463,7 +109415,7 @@
       "rdap_server": "https://rdap.nic.li/",
       "tld_created": "1993-02-26",
       "tld_updated": [
-        "2026-07-01"
+        "2026-12-14"
       ],
       "annotations": {
         "rdap_source": "supplemental",
@@ -109484,10 +109436,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 22695,
+          "key_tag": 53954,
           "algorithm": 13,
           "digest_type": 2,
-          "digest": "798ef08ce942abacfa9a8db7b70f2a6f5a4c19c709e4d16c676bb8a5fdc9e2dd"
+          "digest": "c238b7934e927211069b4e2451606dd85b58d286d2c133bbc628dd8da0165309"
         }
       ],
       "nameservers": [
@@ -154715,7 +154667,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2026-12-04"
+        "2026-12-14"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -154738,12 +154690,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 19927,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "db9d2dcf05506fcb1f593ce8f9b5a0155e68706cb9bdfe7a945074312bc8f896"
-        },
         {
           "key_tag": 18697,
           "algorithm": 8,
@@ -157164,7 +157110,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2026-12-04"
+        "2026-12-14"
       ],
       "events": {
         "delegation": "2016-11-15"
@@ -157187,12 +157133,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 19549,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "aebd50284035552652975d96493c1394e8c652c43ac366f019b0fed4ce3b5abf"
-        },
         {
           "key_tag": 39367,
           "algorithm": 8,
@@ -194042,7 +193982,7 @@
       "whois_server": "whois.nic.org.uy",
       "tld_created": "1990-09-10",
       "tld_updated": [
-        "2026-11-14"
+        "2026-12-14"
       ],
       "annotations": {
         "country_name_iso": "Uruguay",
@@ -194059,12 +193999,6 @@
         "geographic_scope": "country"
       },
       "ds_records": [
-        {
-          "key_tag": 19730,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "e85a089d69f869cf923df395f279f1c92bd136a33b60988748b0186e12f7b88e"
-        },
         {
           "key_tag": 35285,
           "algorithm": 8,
@@ -220519,7 +220453,7 @@
       "rdap_server": "https://rdap.nic.xn--mgba3a3ejt/",
       "tld_created": "2015-08-20",
       "tld_updated": [
-        "2024-05-11"
+        "2026-12-15"
       ],
       "events": {
         "delegation": "2015-10-15"
@@ -220552,6 +220486,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c3a28d5f3c622803433961c5b5769c4df33e5c83abe9d1c2dd78ff4657fc8468"
+        },
+        {
+          "key_tag": 25024,
+          "algorithm": 13,
+          "digest_type": 2,
+          "digest": "eeceeefd620492f678d75e2c2eab499417d131206f6e0c48f12a20ca69b00d30"
         }
       ],
       "nameservers": [

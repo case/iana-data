@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-16T13:09:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -15,7 +15,7 @@
     "orgs": {
       "iana": {
         "sponsor": "The Gap, Inc.",
-        "admin": "FairWinds Partners, LLC",
+        "admin": "Fairwinds (USA) Inc.",
         "tech": "GoDaddy Registry"
       },
       "icann": {
@@ -34,7 +34,7 @@
     "rdap_server": "https://rdap.nic.gap/",
     "tld_created": "2016-07-14",
     "tld_updated": [
-      "2024-05-11"
+      "2026-12-15"
     ],
     "events": {
       "delegation": "2016-08-04"

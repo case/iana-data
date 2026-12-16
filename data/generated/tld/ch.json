@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-16T13:09:25Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -24,7 +24,7 @@
     "rdap_server": "https://rdap.nic.ch/",
     "tld_created": "1987-05-20",
     "tld_updated": [
-      "2026-07-01"
+      "2026-12-14"
     ],
     "annotations": {
       "rdap_source": "supplemental",
@@ -45,10 +45,10 @@
     },
     "ds_records": [
       {
-        "key_tag": 58745,
+        "key_tag": 51057,
         "algorithm": 13,
         "digest_type": 2,
-        "digest": "083ed7735a6aad21d51cb0af5c485055602b392435e92b2c13614a6bc8d46b92"
+        "digest": "2cff47a6a016a43e0762a937ce226b2b0b01f41db287135cdbe568d508e42b2b"
       }
     ],
     "nameservers": [
