@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-16T13:09:25Z",
+  "publication": "2026-12-17T08:01:35Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -15922,7 +15922,7 @@
       "rdap_server": "https://rdap.nic.bank/",
       "tld_created": "2014-11-26",
       "tld_updated": [
-        "2026-11-13"
+        "2026-12-16"
       ],
       "events": {
         "delegation": "2015-01-09"
@@ -15951,12 +15951,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 32743,
-          "algorithm": 13,
-          "digest_type": 2,
-          "digest": "c962ca12693bf639b1eeb2c9e5a5e90988ab334038e8daff0c1cd05454b57038"
-        },
         {
           "key_tag": 53289,
           "algorithm": 13,
@@ -33984,7 +33978,7 @@
       "rdap_server": "https://rdap.nic.catholic/",
       "tld_created": "2016-11-16",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-16"
       ],
       "events": {
         "delegation": "2016-12-01"
@@ -34005,12 +33999,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 21967,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "a6aac594f31e65e79e0dcede4d0a0b10eaa0f4db43dd7174fd928e01bd5542a0"
-        },
         {
           "key_tag": 48425,
           "algorithm": 13,
@@ -210504,7 +210492,7 @@
       "rdap_server": "https://rdap.nic.xn--80aqecdr1a/",
       "tld_created": "2016-11-16",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-16"
       ],
       "events": {
         "delegation": "2016-12-01"
@@ -210531,12 +210519,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 50089,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1c651bd0c4b0b51d953b5baab9df5fb4256b88ca5883cea94ae060c1e5c313a4"
-        },
         {
           "key_tag": 25454,
           "algorithm": 13,
@@ -222720,7 +222702,7 @@
       "rdap_server": "https://rdap.nic.xn--mgbi4ecexp/",
       "tld_created": "2016-11-16",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-16"
       ],
       "events": {
         "delegation": "2016-12-01"
@@ -222747,12 +222729,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 5914,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "308b25083f486a76906992484720bd2f9f944fcb49111512ea95957417f3c03d"
-        },
         {
           "key_tag": 45810,
           "algorithm": 13,
@@ -227848,7 +227824,7 @@
       "rdap_server": "https://rdap.nic.xn--tiq49xqyj/",
       "tld_created": "2016-11-16",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-16"
       ],
       "events": {
         "delegation": "2016-12-01"
@@ -227875,12 +227851,6 @@
         "language_code_source": "IANA"
       },
       "ds_records": [
-        {
-          "key_tag": 20710,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "c1fbac37a1a9b6fb9dc85ba47c7f98ad7cf2d78cbbd3cda8c93d389870616ba0"
-        },
         {
           "key_tag": 51024,
           "algorithm": 13,
