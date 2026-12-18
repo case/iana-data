@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-21T09:10:17Z",
+  "publication": "2026-12-18T07:43:48Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -14,8 +14,8 @@
     "type": "gtld",
     "orgs": {
       "iana": {
-        "sponsor": "Radix Technologies Inc.",
-        "admin": "Radix Technologies Inc.",
+        "sponsor": "Squarespace Registry LLC",
+        "admin": "Squarespace Registry LLC",
         "tech": "Tucows.com, Co."
       },
       "icann": {
@@ -30,21 +30,17 @@
         "date_removed": null
       }
     },
-    "registry_url": "https://radix.website/",
+    "registry_url": "https://www.squarespace.com/",
     "whois_server": "whois.nic.space",
     "rdap_server": "https://rdap.radix.host/rdap/",
     "tld_created": "2014-05-22",
     "tld_updated": [
-      "2026-04-21"
+      "2026-12-17"
     ],
     "events": {
       "delegation": "2014-05-30"
     },
     "annotations": {
-      "iana_sponsor_alias": "Radix",
-      "iana_sponsor_slug": "radix",
-      "iana_admin_alias": "Radix",
-      "iana_admin_slug": "radix",
       "iana_tech_alias": "Tucows",
       "iana_tech_slug": "tucows",
       "rdap_source": "IANA",

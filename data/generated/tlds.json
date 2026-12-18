@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-17T08:01:35Z",
+  "publication": "2026-12-18T07:43:48Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -212,7 +212,7 @@
       "rdap_server": "https://rdap.nic.aarp/",
       "tld_created": "2015-10-22",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-17"
       ],
       "events": {
         "delegation": "2015-11-03"
@@ -235,12 +235,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 26254,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "bff5bd7c3f7a468cdcc7caf66e978a5d9b5211f39241039a5218b82aa62fb6c6"
-        },
         {
           "key_tag": 44121,
           "algorithm": 13,
@@ -114385,14 +114379,16 @@
       "whois_server": "whois.domreg.lt",
       "tld_created": "1992-06-03",
       "tld_updated": [
-        "2026-05-01"
+        "2026-12-17"
       ],
       "annotations": {
         "country_name_iso": "Lithuania",
         "as_org_aliases": [
+          "Netnod AB",
           "RcodeZero"
         ],
         "as_org_slugs": [
+          "netnod",
           "rcodezero"
         ],
         "geographic_scope": "country"
@@ -114484,6 +114480,25 @@
               "asn": 44358,
               "as_org": "DOMREG-ANY-AS Kauno Technologijos Universitetas",
               "as_country": "LT"
+            }
+          ]
+        },
+        {
+          "hostname": "n.tld.lt",
+          "ipv4": [
+            {
+              "ip": "194.146.106.42",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
+            }
+          ],
+          "ipv6": [
+            {
+              "ip": "2001:67c:1010:10::53",
+              "asn": 8674,
+              "as_org": "NETNOD-IX Netnod AB",
+              "as_country": "SE"
             }
           ]
         },
@@ -174412,8 +174427,8 @@
       "type": "gtld",
       "orgs": {
         "iana": {
-          "sponsor": "Radix Technologies Inc.",
-          "admin": "Radix Technologies Inc.",
+          "sponsor": "Squarespace Registry LLC",
+          "admin": "Squarespace Registry LLC",
           "tech": "Tucows.com, Co."
         },
         "icann": {
@@ -174428,21 +174443,17 @@
           "date_removed": null
         }
       },
-      "registry_url": "https://radix.website/",
+      "registry_url": "https://www.squarespace.com/",
       "whois_server": "whois.nic.space",
       "rdap_server": "https://rdap.radix.host/rdap/",
       "tld_created": "2014-05-22",
       "tld_updated": [
-        "2026-04-21"
+        "2026-12-17"
       ],
       "events": {
         "delegation": "2014-05-30"
       },
       "annotations": {
-        "iana_sponsor_alias": "Radix",
-        "iana_sponsor_slug": "radix",
-        "iana_admin_alias": "Radix",
-        "iana_admin_slug": "radix",
         "iana_tech_alias": "Tucows",
         "iana_tech_slug": "tucows",
         "rdap_source": "IANA",

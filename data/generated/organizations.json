@@ -1,6 +1,6 @@
 {
   "description": "Organizations that play roles for TLDs in the IANA root zone, with a reverse-index of those roles. Consolidated subset: this covers the curated multi-source organizations only; the single-source long tail is not yet included, so absence here does not mean a TLD has no operator.",
-  "publication": "2026-12-15T21:27:22Z",
+  "publication": "2026-12-18T07:43:49Z",
   "sources": [
     "data/source/iana-tlds.json (IANA)",
     "data/source/icann-gtlds.json (ICANN)",
@@ -4721,6 +4721,7 @@
             "leclerc",
             "li",
             "lr",
+            "lt",
             "lu",
             "lv",
             "merck",
@@ -5595,7 +5596,6 @@
             "online",
             "press",
             "site",
-            "space",
             "store",
             "tech",
             "uno",
@@ -5607,7 +5607,6 @@
             "online",
             "press",
             "site",
-            "space",
             "store",
             "tech",
             "uno",
