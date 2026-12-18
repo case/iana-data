@@ -44,7 +44,7 @@ jobs:
       - name: Install mise and the pinned toolchain
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          version: "2026.11.4" # Matches mise.toml min_version
+          version: "2026.12.11" # Matches mise.toml min_version
 
       - name: Install dependencies
         timeout-minutes: 15

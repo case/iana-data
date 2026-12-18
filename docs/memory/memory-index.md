@@ -11,6 +11,7 @@ Agents: consult before suggesting layout, naming, dependencies, vendors, or conv
 
 ## Log (newest first)
 
+- [2026-12-18 arbitre replaces jactionlint](log/2026-12-18-arbitre.md) - jactionlint was renamed to arbitre at v3.0.0. `bin/lint` and the tests now run arbitre 3.0.0, and mise moves to 2026.12.11, the first release whose registry knows the name. Both skipped the 7-day cooldown by owner decision
 - [2026-12-07 ty replaces pyright](log/2026-12-07-ty.md) - `bin/lint` type-checks with ty 1.2.0. It found four issues pyright passed, all fixed in code; `possibly-unresolved-reference` is turned on because ty ships it off. 1.2.0 skipped the 7-day cooldown by owner decision
 - [2026-11-21 Test suite speed](log/2026-11-21-test-speed.md) - `bin/test` gates every push. Tests stub out `fsync`, which cut the suite from 85s to 54s, and coverage runs on the `sysmon` core, which makes it nearly free. Rust pytest replacements were rejected
 - [2026-11-27 Renovate mise tag prefix](log/2026-11-27-renovate-mise-prefix.md) - Renovate's mise github backend kept jactionlint's `v` tag prefix, which mise drops, so a policy `packageRules` entry strips it for that tool; a test fails if a tool it names sets `version_prefix`. Renovate 44.234.1 also wanted `dependencyDashboard` as `{"enabled": false}`

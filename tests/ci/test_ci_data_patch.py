@@ -761,7 +761,7 @@ class TestTimeoutBudgets:
 
 
 class TestActionPins:
-    """jactionlint requires SHA pins; this adds that each action has only one."""
+    """arbitre requires SHA pins; this adds that each action has only one."""
 
     # No YAML parser is a dependency here; a `uses:` value is one plain scalar.
     USES = re.compile(r"^\s*(?:- )?uses: (?!\./)(\S+?)@(\S+)", re.MULTILINE)

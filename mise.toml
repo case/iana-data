@@ -1,5 +1,5 @@
 # Matches every jdx/mise-action version: and Renovate's constraints.mise; tests/ci/test_mise_lock.py checks they agree.
-min_version = "2026.11.4"
+min_version = "2026.12.11"
 
 [settings]
 lockfile = true
@@ -18,4 +18,4 @@ locked = true
 uv = "0.13.13"
 shellcheck = "0.12.0"
 dprint = "0.66.2"
-jactionlint = "2.7.1"
+arbitre = "3.0.0"

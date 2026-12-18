@@ -10,7 +10,7 @@
   "platformCommit": "enabled",
   "allowedUnsafeExecutions": [],
   "constraints": {
-    "mise": "2026.11.4"
+    "mise": "2026.12.11"
   },
   "enabledManagers": [
     "mise"
@@ -42,7 +42,7 @@
         "mise"
       ],
       "matchDepNames": [
-        "jactionlint"
+        "arbitre"
       ],
       "matchDatasources": [
         "github-releases"

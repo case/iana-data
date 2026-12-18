@@ -26,9 +26,9 @@ def policy() -> dict:
 
 @pytest.fixture(scope="module")
 def facts() -> dict:
-    """The workflows and actions as jactionlint parses them, so no test matches YAML text."""
-    binary = shutil.which("jactionlint")
-    assert binary, "jactionlint not on PATH; run `mise install`"
+    """The workflows and actions as arbitre parses them, so no test matches YAML text."""
+    binary = shutil.which("arbitre")
+    assert binary, "arbitre not on PATH; run `mise install`"
     result = subprocess.run(
         [binary, "--export-facts", "--no-online"],
         cwd=REPO_ROOT,
@@ -100,7 +100,7 @@ REPO_MISE_TOML = REPO_ROOT / "mise.toml"
 # Renovate's mise github backend keeps a tag's `v`; mise names tag `v2.6.0` as version `2.6.0`.
 GITHUB_BACKEND_V_RULE = {
     "matchManagers": ["mise"],
-    "matchDepNames": ["jactionlint"],
+    "matchDepNames": ["arbitre"],
     "matchDatasources": ["github-releases"],
     "extractVersion": "^v?(?<version>.+)$",
 }

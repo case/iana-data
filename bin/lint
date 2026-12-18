@@ -19,8 +19,8 @@ if ! command -v dprint > /dev/null; then
   echo "bin/lint: dprint not found; install it (mise install)" >&2
   exit 1
 fi
-if ! command -v jactionlint > /dev/null; then
-  echo "bin/lint: jactionlint not found; install it (mise install)" >&2
+if ! command -v arbitre > /dev/null; then
+  echo "bin/lint: arbitre not found; install it (mise install)" >&2
   exit 1
 fi
 
@@ -65,8 +65,8 @@ group "Formatting: dprint check (whole repo, per dprint.json)" \
 # Offline; mise's own `mise lock --check` arrives in a release newer than the pinned mise.
 group "mise: mise.lock pins every mise.toml tool and platform" \
   uv run python .github/actions/mise-renovate/check-lock.py mise.toml mise.lock
-group "GitHub Actions: jactionlint (workflows, actions, dependabot)" \
-  jactionlint --profile default --no-online
+group "GitHub Actions: arbitre (workflows, actions, dependabot)" \
+  arbitre --profile default --no-online
 
 printf '\n'
 if [ ${#failed[@]} -eq 0 ]; then

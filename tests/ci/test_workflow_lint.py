@@ -1,4 +1,4 @@
-"""The workflows and composite actions pass jactionlint, the same check bin/lint runs."""
+"""The workflows and composite actions pass arbitre, the same check bin/lint runs."""
 
 import shutil
 import subprocess
@@ -7,10 +7,10 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).parent.parent.parent
 
 
-def test_workflows_and_actions_pass_jactionlint():
+def test_workflows_and_actions_pass_arbitre():
     """Required, not skipped: a missing linter must not read as a clean run."""
-    binary = shutil.which("jactionlint")
-    assert binary, "jactionlint not on PATH; run `mise install`"
+    binary = shutil.which("arbitre")
+    assert binary, "arbitre not on PATH; run `mise install`"
 
     result = subprocess.run(
         [binary, "--profile", "default", "--no-online", "--no-color"],

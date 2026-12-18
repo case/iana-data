@@ -186,8 +186,8 @@ def test_ci_and_renovate_run_the_min_version_of_mise():
         (CHECK_LOCK.parent / "renovate-global.json").read_text(encoding="utf-8")
     )
     assert policy["constraints"] == {"mise": min_version}
-    binary = shutil.which("jactionlint")
-    assert binary, "jactionlint not on PATH; run `mise install`"
+    binary = shutil.which("arbitre")
+    assert binary, "arbitre not on PATH; run `mise install`"
     facts = json.loads(
         subprocess.run(
             [binary, "--export-facts", "--no-online"],
@@ -236,9 +236,9 @@ def test_a_backend_prefixed_tool_matches_its_registry_lock_key(tmp_path):
 
 
 def test_a_backend_prefixed_tool_locked_under_its_full_name_matches(tmp_path):
-    tools = '"aqua:jdx/jactionlint" = "2.4.0"\n'
-    lock = lock_entry("jactionlint", "2.4.0").replace(
-        "tools.jactionlint", 'tools."aqua:jdx/jactionlint"'
+    tools = '"github:jdx/arbitre" = "3.0.0"\n'
+    lock = lock_entry("arbitre", "3.0.0").replace(
+        "tools.arbitre", 'tools."github:jdx/arbitre"'
     )
     result = check(tmp_path, mise_toml(tools), lock)
     assert result.returncode == 0, result.stdout + result.stderr
