@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-18T07:43:48Z",
+  "publication": "2026-12-19T07:26:16Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -1096,7 +1096,7 @@
       "rdap_server": "https://rdap.nic.able/",
       "tld_created": "2016-03-03",
       "tld_updated": [
-        "2026-11-17"
+        "2026-12-18"
       ],
       "events": {
         "delegation": "2016-06-21"
@@ -1118,12 +1118,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 48877,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "6effec2f6db34b2d1086a3b4cedd6e4109135877e533d6d1bf0f7ca760eb018f"
-        },
         {
           "key_tag": 26098,
           "algorithm": 13,
@@ -20382,7 +20376,7 @@
       "rdap_server": "https://rdap.nic.bharti/",
       "tld_created": "2015-05-08",
       "tld_updated": [
-        "2026-12-15"
+        "2026-12-18"
       ],
       "events": {
         "delegation": "2015-06-14"
@@ -86517,7 +86511,7 @@
       "whois_server": "whois.hkirc.hk",
       "tld_created": "1990-01-03",
       "tld_updated": [
-        "2026-01-07"
+        "2026-12-18"
       ],
       "annotations": {
         "country_name_iso": "Hong Kong",
@@ -86539,10 +86533,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 11209,
+          "key_tag": 7399,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "87b3704efc01844572ea103f0379ff94e889b703ed877afbd6868f4a9abab725"
+          "digest": "489e1f11a29aa73fc386bbf67d0d16cbc196f78141d186b0aaf64e996015e95a"
         }
       ],
       "nameservers": [
@@ -127206,7 +127200,7 @@
       "rdap_server": "https://whois.nic.mtr/rdap/",
       "tld_created": "2015-07-31",
       "tld_updated": [
-        "2025-12-19"
+        "2026-12-18"
       ],
       "events": {
         "delegation": "2015-10-07"
@@ -127222,10 +127216,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 57064,
+          "key_tag": 34447,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "ccbb0e5e27dae01117b6d23f09f9e7fcc0e6286c26b4383fac827c1eaaea6027"
+          "digest": "4dc1e10c2ff350ba2761a55bf64cadc7cf1298f60879613f4d13b8c342221e77"
         }
       ],
       "nameservers": [
@@ -135033,7 +135027,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2025-12-23"
+        "2026-12-18"
       ],
       "events": {
         "delegation": "2014-07-18"
@@ -135061,6 +135055,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "c9ce8fb22e6e9eaa566d79696115fc26158be3f19c520de9490748be01982f4d"
+        },
+        {
+          "key_tag": 11134,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "f70103e80a0a1d9e29ccbffb9b8f9ab0939253f28760787180ad30123721cd7b"
         }
       ],
       "nameservers": [
@@ -218711,7 +218711,7 @@
       "whois_server": "whois.hkirc.hk",
       "tld_created": "2010-07-12",
       "tld_updated": [
-        "2026-01-07"
+        "2026-12-18"
       ],
       "events": {
         "delegation": "2010-07-12"
@@ -218741,10 +218741,10 @@
       },
       "ds_records": [
         {
-          "key_tag": 29905,
+          "key_tag": 5191,
           "algorithm": 8,
           "digest_type": 2,
-          "digest": "1520d14524e15029b5b0f9a2ce10d1dee15b90b873f615cae51fa4e2fe317efd"
+          "digest": "713dc76ed1f784823856cb2a0c5beba52f32489a40055f5489d9627b1fa6450b"
         }
       ],
       "nameservers": [

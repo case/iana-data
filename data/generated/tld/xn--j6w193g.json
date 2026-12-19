@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-19T07:26:16Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -26,7 +26,7 @@
     "whois_server": "whois.hkirc.hk",
     "tld_created": "2010-07-12",
     "tld_updated": [
-      "2026-01-07"
+      "2026-12-18"
     ],
     "events": {
       "delegation": "2010-07-12"
@@ -56,10 +56,10 @@
     },
     "ds_records": [
       {
-        "key_tag": 29905,
+        "key_tag": 5191,
         "algorithm": 8,
         "digest_type": 2,
-        "digest": "1520d14524e15029b5b0f9a2ce10d1dee15b90b873f615cae51fa4e2fe317efd"
+        "digest": "713dc76ed1f784823856cb2a0c5beba52f32489a40055f5489d9627b1fa6450b"
       }
     ],
     "nameservers": [

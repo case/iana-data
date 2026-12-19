@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-19T07:26:16Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -23,7 +23,7 @@
     "whois_server": "whois.hkirc.hk",
     "tld_created": "1990-01-03",
     "tld_updated": [
-      "2026-01-07"
+      "2026-12-18"
     ],
     "annotations": {
       "country_name_iso": "Hong Kong",
@@ -45,10 +45,10 @@
     },
     "ds_records": [
       {
-        "key_tag": 11209,
+        "key_tag": 7399,
         "algorithm": 8,
         "digest_type": 2,
-        "digest": "87b3704efc01844572ea103f0379ff94e889b703ed877afbd6868f4a9abab725"
+        "digest": "489e1f11a29aa73fc386bbf67d0d16cbc196f78141d186b0aaf64e996015e95a"
       }
     ],
     "nameservers": [

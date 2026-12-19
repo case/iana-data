@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-16T13:09:25Z",
+  "publication": "2026-12-19T07:26:16Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -35,7 +35,7 @@
     "rdap_server": "https://rdap.nic.bharti/",
     "tld_created": "2015-05-08",
     "tld_updated": [
-      "2026-12-15"
+      "2026-12-18"
     ],
     "events": {
       "delegation": "2015-06-14"
