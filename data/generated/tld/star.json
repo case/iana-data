@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-10T16:19:59Z",
+  "publication": "2026-12-22T08:26:53Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -15,7 +15,7 @@
     "orgs": {
       "iana": {
         "sponsor": "JioStar India Private Limited",
-        "admin": "Star India Private Limited",
+        "admin": "JioStar India Pvt. Ltd.",
         "tech": "Identity Digital Limited"
       },
       "icann": {
@@ -30,12 +30,12 @@
         "date_removed": null
       }
     },
-    "registry_url": "http://www.startv.com",
+    "registry_url": "https://www.jiostar.com/",
     "whois_server": "whois.nic.star",
     "rdap_server": "https://rdap.identitydigital.services/rdap/",
     "tld_created": "2015-12-10",
     "tld_updated": [
-      "2026-12-09"
+      "2026-12-21"
     ],
     "events": {
       "delegation": "2015-12-22"
@@ -57,12 +57,6 @@
       ]
     },
     "ds_records": [
-      {
-        "key_tag": 59872,
-        "algorithm": 8,
-        "digest_type": 2,
-        "digest": "306c152bc34676bf135928882fc21c5702bf37c893f71d4df51e3a84ad6b62e1"
-      },
       {
         "key_tag": 27569,
         "algorithm": 8,
