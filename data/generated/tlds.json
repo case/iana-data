@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-22T08:26:53Z",
+  "publication": "2026-12-23T08:17:52Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -4041,7 +4041,7 @@
       "rdap_server": "https://rdap.nic.afl/",
       "tld_created": "2015-02-19",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2015-03-28"
@@ -4062,12 +4062,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 13525,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "3ed455af1ed7b0b93e6e2d245360464c9d6549def04606b10e76fd52bd692ca3"
-        },
         {
           "key_tag": 42641,
           "algorithm": 13,
@@ -7380,7 +7374,7 @@
       "rdap_server": "https://rdap.nic.americanexpress/",
       "tld_created": "2016-07-22",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-08-08"
@@ -7403,12 +7397,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 34516,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1586cd9180548b70d0d4978f816744c95202f6d63e8685866025116314e629a7"
-        },
         {
           "key_tag": 10998,
           "algorithm": 13,
@@ -7738,7 +7726,7 @@
       "rdap_server": "https://rdap.nic.amex/",
       "tld_created": "2016-07-21",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-08-08"
@@ -7761,12 +7749,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 33586,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "7deb639c1b7c68838cb13ac4063cef638bd32b47a399f6fe712e893a9a8cec19"
-        },
         {
           "key_tag": 55649,
           "algorithm": 13,
@@ -8893,7 +8875,7 @@
       "rdap_server": "https://rdap.nic.anz/",
       "tld_created": "2016-06-09",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-06-21"
@@ -8914,12 +8896,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 62806,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "93266a86bc6d50ad9da1dde33b73589f9cd0be961a058eb386475f63891206c8"
-        },
         {
           "key_tag": 14397,
           "algorithm": 13,
@@ -13421,7 +13397,7 @@
       "rdap_server": "https://rdap.nic.auspost/",
       "tld_created": "2016-08-11",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-08-17"
@@ -13442,12 +13418,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 50557,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "8631f3b3daa56f69e46a0513ae0ba9943a0992a664a7ebc25c2a4e8792c5df83"
-        },
         {
           "key_tag": 56894,
           "algorithm": 13,
@@ -31433,7 +31403,7 @@
       "rdap_server": "https://rdap.nic.capitalone/",
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-11-19"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-08-10"
@@ -31456,12 +31426,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 35674,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "18a369b6ca7ecd8c34858091e85c169d7d7df070b019a714e8928f6489ed4985"
-        },
         {
           "key_tag": 8258,
           "algorithm": 13,
@@ -31759,7 +31723,7 @@
       "rdap_server": "https://rdap.nic.caravan/",
       "tld_created": "2014-05-22",
       "tld_updated": [
-        "2026-11-20"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2014-08-15"
@@ -31782,12 +31746,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 3526,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "370991b8e6e9f532e4b6ddf051fae510353e27e0b99a3f9b7b359c48620c507e"
-        },
         {
           "key_tag": 14590,
           "algorithm": 13,
@@ -34484,7 +34442,7 @@
       "rdap_server": "https://rdap.nic.cbre/",
       "tld_created": "2016-06-16",
       "tld_updated": [
-        "2026-11-12"
+        "2026-12-22"
       ],
       "events": {
         "delegation": "2016-07-02"
@@ -34507,12 +34465,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 29824,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "1e62d3ea2ec98f8360413e0291ee4a9f51870c43a37cc027317fba746fde3fe2"
-        },
         {
           "key_tag": 17711,
           "algorithm": 13,
