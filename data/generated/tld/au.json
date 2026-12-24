@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-24T08:16:46Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -24,7 +24,7 @@
     "rdap_server": "https://rdap.cctld.au/rdap/",
     "tld_created": "1986-03-05",
     "tld_updated": [
-      "2026-09-08"
+      "2026-12-23"
     ],
     "annotations": {
       "rdap_source": "IANA",
@@ -62,6 +62,44 @@
             "asn": 38332,
             "as_org": "AUDA-AU-AS - .au Domain Administration Ltd",
             "as_country": "AU"
+          }
+        ]
+      },
+      {
+        "hostname": "c.au",
+        "ipv4": [
+          {
+            "ip": "162.159.24.179",
+            "asn": 13335,
+            "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+            "as_country": "US"
+          }
+        ],
+        "ipv6": [
+          {
+            "ip": "2400:cb00:2049:1::a29f:18b3",
+            "asn": 13335,
+            "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+            "as_country": "US"
+          }
+        ]
+      },
+      {
+        "hostname": "d.au",
+        "ipv4": [
+          {
+            "ip": "162.159.25.38",
+            "asn": 13335,
+            "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+            "as_country": "US"
+          }
+        ],
+        "ipv6": [
+          {
+            "ip": "2400:cb00:2049:1::a29f:1926",
+            "asn": 13335,
+            "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+            "as_country": "US"
           }
         ]
       },

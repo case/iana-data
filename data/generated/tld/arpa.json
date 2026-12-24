@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-24T08:16:46Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -57,15 +57,15 @@
         "ipv4": [
           {
             "ip": "198.41.0.4",
-            "asn": 20172,
-            "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+            "asn": 36623,
+            "as_org": "HGTLD - VeriSign Global Registry Services",
             "as_country": "US"
           }
         ],
         "ipv6": [
           {
             "ip": "2001:503:ba3e::2:30",
-            "asn": 396566,
+            "asn": 396549,
             "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
             "as_country": "US"
           }

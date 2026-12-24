@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-24T08:16:46Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -28,7 +28,6 @@
     "annotations": {
       "country_name_iso": "Portugal",
       "as_org_aliases": [
-        "AFNIC.fr",
         "DNS.PT",
         "Netnod AB",
         "NIC.br",
@@ -36,7 +35,6 @@
         "RcodeZero"
       ],
       "as_org_slugs": [
-        "afnic",
         "dns-pt",
         "netnod",
         "nic-br",
@@ -212,7 +210,7 @@
           {
             "ip": "192.93.0.4",
             "asn": 2486,
-            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
             "as_country": "FR"
           }
         ],
@@ -220,7 +218,7 @@
           {
             "ip": "2001:660:3005:1::1:2",
             "asn": 2486,
-            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
             "as_country": "FR"
           }
         ]

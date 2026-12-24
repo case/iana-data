@@ -1,6 +1,6 @@
 {
   "description": "Per-TLD bootstrap data, from IANA sources",
-  "publication": "2026-11-11T22:19:37Z",
+  "publication": "2026-12-24T08:16:46Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -28,13 +28,11 @@
     "annotations": {
       "country_name_iso": "Algeria",
       "as_org_aliases": [
-        "AFNIC.fr",
         "AFRINIC",
         "Packet Clearing House",
         "RIPE NCC"
       ],
       "as_org_slugs": [
-        "afnic",
         "afrinic",
         "packet-clearing-house",
         "ripe-ncc"
@@ -112,7 +110,7 @@
           {
             "ip": "192.134.0.49",
             "asn": 2486,
-            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
             "as_country": "FR"
           }
         ],
@@ -120,7 +118,7 @@
           {
             "ip": "2001:660:3006:1::1:1",
             "asn": 2486,
-            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+            "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
             "as_country": "FR"
           }
         ]

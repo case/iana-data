@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-23T08:17:52Z",
+  "publication": "2026-12-24T08:16:46Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -92,7 +92,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -268,7 +268,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -1151,7 +1151,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -1333,7 +1333,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -1513,7 +1513,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -2138,7 +2138,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -2774,12 +2774,10 @@
         "rdap_source": "IANA",
         "country_name_iso": "Andorra",
         "as_org_aliases": [
-          "AFNIC.fr",
           "Knipp Medien",
           "Red.es"
         ],
         "as_org_slugs": [
-          "afnic",
           "knipp-medien",
           "red-es"
         ],
@@ -2857,7 +2855,7 @@
             {
               "ip": "192.134.0.49",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -2865,7 +2863,7 @@
             {
               "ip": "2001:660:3006:1::1:1",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -3163,7 +3161,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -3790,7 +3788,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -4095,7 +4093,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -5036,7 +5034,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -5551,7 +5549,7 @@
       "rdap_server": "https://rdap.nic.airtel/",
       "tld_created": "2015-06-18",
       "tld_updated": [
-        "2026-12-15"
+        "2026-12-23"
       ],
       "events": {
         "delegation": "2015-07-08"
@@ -5613,7 +5611,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -6641,7 +6639,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -6801,7 +6799,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -6809,7 +6807,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -7430,7 +7428,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -7606,7 +7604,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -7782,7 +7780,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -7958,7 +7956,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -8140,7 +8138,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -8461,7 +8459,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -8758,12 +8756,10 @@
         ],
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ]
       },
       "ds_records": [
@@ -8786,8 +8782,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -8929,7 +8925,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -10202,7 +10198,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -10345,7 +10341,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -10813,15 +10809,15 @@
           "ipv4": [
             {
               "ip": "198.41.0.4",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36623,
+              "as_org": "HGTLD - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:503:ba3e::2:30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -12266,7 +12262,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -12557,7 +12553,7 @@
       "rdap_server": "https://rdap.cctld.au/rdap/",
       "tld_created": "1986-03-05",
       "tld_updated": [
-        "2026-09-08"
+        "2026-12-23"
       ],
       "annotations": {
         "rdap_source": "IANA",
@@ -12595,6 +12591,44 @@
               "asn": 38332,
               "as_org": "AUDA-AU-AS - .au Domain Administration Ltd",
               "as_country": "AU"
+            }
+          ]
+        },
+        {
+          "hostname": "c.au",
+          "ipv4": [
+            {
+              "ip": "162.159.24.179",
+              "asn": 13335,
+              "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+              "as_country": "US"
+            }
+          ],
+          "ipv6": [
+            {
+              "ip": "2400:cb00:2049:1::a29f:18b3",
+              "asn": 13335,
+              "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+              "as_country": "US"
+            }
+          ]
+        },
+        {
+          "hostname": "d.au",
+          "ipv4": [
+            {
+              "ip": "162.159.25.38",
+              "asn": 13335,
+              "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+              "as_country": "US"
+            }
+          ],
+          "ipv6": [
+            {
+              "ip": "2400:cb00:2049:1::a29f:1926",
+              "asn": 13335,
+              "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+              "as_country": "US"
             }
           ]
         },
@@ -13451,7 +13485,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -14628,7 +14662,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -15535,7 +15569,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -15993,7 +16027,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -16994,7 +17028,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -17170,7 +17204,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -17566,7 +17600,7 @@
             {
               "ip": "37.209.194.2",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -18581,9 +18615,10 @@
         }
       },
       "registry_url": "https://bdia.btcl.com.bd/",
+      "whois_server": "whois.btcl.net.bd",
       "tld_created": "1999-05-20",
       "tld_updated": [
-        "2025-09-01"
+        "2026-12-23"
       ],
       "annotations": {
         "country_name_iso": "Bangladesh",
@@ -19234,7 +19269,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -19992,7 +20027,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -20000,7 +20035,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -20402,7 +20437,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -20710,7 +20745,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -20890,7 +20925,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -21826,7 +21861,7 @@
             {
               "ip": "204.74.105.1",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -21834,7 +21869,7 @@
             {
               "ip": "2610:a1:3180::53",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ]
@@ -21845,7 +21880,7 @@
             {
               "ip": "204.74.107.1",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -21853,7 +21888,7 @@
             {
               "ip": "2610:a1:3280::53",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ]
@@ -21883,7 +21918,7 @@
             {
               "ip": "37.209.194.13",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -21983,7 +22018,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -21991,7 +22026,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -22288,7 +22323,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -23798,12 +23833,10 @@
       "annotations": {
         "country_name_iso": "Bolivia, Plurinational State of",
         "as_org_aliases": [
-          "AFNIC.fr",
           "NIC.br",
           "Packet Clearing House"
         ],
         "as_org_slugs": [
-          "afnic",
           "nic-br",
           "packet-clearing-house"
         ],
@@ -23866,7 +23899,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -23874,7 +23907,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -25138,7 +25171,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -25473,7 +25506,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -25481,7 +25514,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -25618,7 +25651,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -26655,7 +26688,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -27190,7 +27223,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -28563,7 +28596,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -29278,7 +29311,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -29286,7 +29319,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -30288,7 +30321,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -31014,7 +31047,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -31459,7 +31492,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -31779,7 +31812,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -32905,7 +32938,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -33966,7 +33999,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -34146,7 +34179,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -34322,7 +34355,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -34498,7 +34531,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -34674,7 +34707,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -34682,8 +34715,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -34693,16 +34726,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -34713,7 +34746,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -34721,7 +34754,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -34731,7 +34764,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -34739,7 +34772,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -36591,7 +36624,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -37130,7 +37163,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -37806,13 +37839,11 @@
       "annotations": {
         "country_name_iso": "Côte d'Ivoire",
         "as_org_aliases": [
-          "AFNIC.fr",
           "AFRINIC",
           "Packet Clearing House",
           "University of Oregon"
         ],
         "as_org_slugs": [
-          "afnic",
           "afrinic",
           "packet-clearing-house",
           "university-of-oregon"
@@ -37853,7 +37884,7 @@
             {
               "ip": "192.134.0.49",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -37861,7 +37892,7 @@
             {
               "ip": "2001:660:3006:1::1:1",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -38319,7 +38350,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -38634,7 +38665,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -40588,7 +40619,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -40935,7 +40966,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -40943,7 +40974,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -41081,7 +41112,7 @@
           "ipv4": [
             {
               "ip": "203.119.26.1",
-              "asn": 24151,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -41119,7 +41150,7 @@
           "ipv4": [
             {
               "ip": "203.119.28.1",
-              "asn": 24409,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -42187,8 +42218,8 @@
           "ipv6": [
             {
               "ip": "2001:503:a83e::2:30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42217,7 +42248,7 @@
           "ipv4": [
             {
               "ip": "192.26.92.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -42225,8 +42256,8 @@
           "ipv6": [
             {
               "ip": "2001:503:83eb::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42236,7 +42267,7 @@
           "ipv4": [
             {
               "ip": "192.31.80.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -42244,8 +42275,8 @@
           "ipv6": [
             {
               "ip": "2001:500:856e::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42255,7 +42286,7 @@
           "ipv4": [
             {
               "ip": "192.12.94.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -42263,8 +42294,8 @@
           "ipv6": [
             {
               "ip": "2001:502:1ca1::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42282,8 +42313,8 @@
           "ipv6": [
             {
               "ip": "2001:503:d414::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42301,8 +42332,8 @@
           "ipv6": [
             {
               "ip": "2001:503:eea3::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42320,8 +42351,8 @@
           "ipv6": [
             {
               "ip": "2001:502:8cc::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42339,8 +42370,8 @@
           "ipv6": [
             {
               "ip": "2001:503:39c1::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42350,16 +42381,16 @@
           "ipv4": [
             {
               "ip": "192.48.79.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:502:7094::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42369,16 +42400,16 @@
           "ipv4": [
             {
               "ip": "192.52.178.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:503:d2d::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42388,16 +42419,16 @@
           "ipv4": [
             {
               "ip": "192.41.162.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:d937::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42407,16 +42438,16 @@
           "ipv4": [
             {
               "ip": "192.55.83.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:501:b1f9::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -42544,7 +42575,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -43088,7 +43119,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -43430,7 +43461,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -43438,8 +43469,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -43449,16 +43480,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -43469,7 +43500,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -43477,7 +43508,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -43487,7 +43518,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -43495,7 +43526,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -44499,7 +44530,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -45027,7 +45058,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -45035,7 +45066,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -45674,7 +45705,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -45848,7 +45879,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -46705,7 +46736,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -47652,7 +47683,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -49327,7 +49358,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -49692,7 +49723,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -50153,7 +50184,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -51394,7 +51425,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -52619,7 +52650,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -54998,7 +55029,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -56264,7 +56295,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -56750,7 +56781,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -56999,7 +57030,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -57536,13 +57567,11 @@
       "annotations": {
         "country_name_iso": "Algeria",
         "as_org_aliases": [
-          "AFNIC.fr",
           "AFRINIC",
           "Packet Clearing House",
           "RIPE NCC"
         ],
         "as_org_slugs": [
-          "afnic",
           "afrinic",
           "packet-clearing-house",
           "ripe-ncc"
@@ -57620,7 +57649,7 @@
             {
               "ip": "192.134.0.49",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -57628,7 +57657,7 @@
             {
               "ip": "2001:660:3006:1::1:1",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -57761,7 +57790,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -58489,8 +58518,8 @@
           "ipv6": [
             {
               "ip": "2001:503:a83e::2:30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58519,7 +58548,7 @@
           "ipv4": [
             {
               "ip": "192.26.92.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -58527,8 +58556,8 @@
           "ipv6": [
             {
               "ip": "2001:503:83eb::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58538,7 +58567,7 @@
           "ipv4": [
             {
               "ip": "192.31.80.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -58546,8 +58575,8 @@
           "ipv6": [
             {
               "ip": "2001:500:856e::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58557,7 +58586,7 @@
           "ipv4": [
             {
               "ip": "192.12.94.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -58565,8 +58594,8 @@
           "ipv6": [
             {
               "ip": "2001:502:1ca1::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58584,8 +58613,8 @@
           "ipv6": [
             {
               "ip": "2001:503:d414::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58603,8 +58632,8 @@
           "ipv6": [
             {
               "ip": "2001:503:eea3::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58622,8 +58651,8 @@
           "ipv6": [
             {
               "ip": "2001:502:8cc::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58641,8 +58670,8 @@
           "ipv6": [
             {
               "ip": "2001:503:39c1::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58652,16 +58681,16 @@
           "ipv4": [
             {
               "ip": "192.48.79.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:502:7094::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58671,16 +58700,16 @@
           "ipv4": [
             {
               "ip": "192.52.178.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:503:d2d::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58690,16 +58719,16 @@
           "ipv4": [
             {
               "ip": "192.41.162.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:d937::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -58709,16 +58738,16 @@
           "ipv4": [
             {
               "ip": "192.55.83.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:501:b1f9::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -60308,7 +60337,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -63646,7 +63675,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -64511,7 +64540,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -64693,7 +64722,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -65512,7 +65541,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -66244,7 +66273,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -67186,7 +67215,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -67601,7 +67630,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -67783,7 +67812,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -68328,7 +68357,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -68685,7 +68714,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -70231,7 +70260,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -71092,7 +71121,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -71238,7 +71267,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -71246,7 +71275,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -72063,7 +72092,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -72238,7 +72267,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -72420,7 +72449,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -73416,7 +73445,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -73424,7 +73453,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -74477,7 +74506,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -74659,7 +74688,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -74841,7 +74870,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -76072,7 +76101,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -76212,7 +76241,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -76220,7 +76249,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -76520,7 +76549,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -78823,7 +78852,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -79212,7 +79241,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -79577,7 +79606,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -80936,7 +80965,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -80944,7 +80973,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -81312,7 +81341,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -82180,7 +82209,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -84620,7 +84649,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -85086,7 +85115,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -86108,7 +86137,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -86247,7 +86276,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -86523,7 +86552,7 @@
           "ipv4": [
             {
               "ip": "125.208.49.10",
-              "asn": 24151,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -87745,7 +87774,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -88075,7 +88104,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -88257,7 +88286,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -88431,7 +88460,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -89333,7 +89362,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -90180,7 +90209,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -90339,7 +90368,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -90347,7 +90376,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -90552,7 +90581,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -90560,7 +90589,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -90810,7 +90839,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -90992,7 +91021,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -91130,7 +91159,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -91848,13 +91877,11 @@
       "annotations": {
         "country_name_iso": "Ireland",
         "as_org_aliases": [
-          "AFNIC.fr",
           "CIRA.ca",
           "Netnod AB",
           "RcodeZero"
         ],
         "as_org_slugs": [
-          "afnic",
           "cira",
           "netnod",
           "rcodezero"
@@ -91952,7 +91979,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -91960,7 +91987,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -94069,7 +94096,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -94546,7 +94573,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -94967,7 +94994,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -95666,7 +95693,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -96158,7 +96185,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -96408,9 +96435,9 @@
           "ipv6": [
             {
               "ip": "2001:678:b0:0:193:189:123:2",
-              "asn": 0,
-              "as_org": "Not routed",
-              "as_country": "None"
+              "asn": 39200,
+              "as_org": "IRNICAnyCAST-AS Institute for Research in Fundamental Sciences",
+              "as_country": "IR"
             }
           ]
         },
@@ -96427,9 +96454,9 @@
           "ipv6": [
             {
               "ip": "2001:678:b1:0:193:189:122:83",
-              "asn": 0,
-              "as_org": "Not routed",
-              "as_country": "None"
+              "asn": 35285,
+              "as_org": "IRNIC-AS Institute for Research in Fundamental Sciences",
+              "as_country": "IR"
             }
           ]
         },
@@ -96465,9 +96492,9 @@
           "ipv6": [
             {
               "ip": "2001:14e8:c:0:194:225:70:83",
-              "asn": 0,
-              "as_org": "Not routed",
-              "as_country": "None"
+              "asn": 6736,
+              "as_org": "IRANET-IPM Institute for Research in Fundamental Sciences",
+              "as_country": "IR"
             }
           ]
         }
@@ -97493,7 +97520,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -98166,7 +98193,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -99448,7 +99475,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -100873,7 +100900,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -101611,7 +101638,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -102624,7 +102651,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -103907,7 +103934,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -104226,7 +104253,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -104682,7 +104709,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -105401,7 +105428,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -106653,7 +106680,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -107261,7 +107288,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -107443,7 +107470,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -108483,7 +108510,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -108491,7 +108518,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -109123,7 +109150,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -109904,7 +109931,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -110622,7 +110649,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -111160,7 +111187,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -112385,7 +112412,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -113452,7 +113479,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -115222,7 +115249,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -115893,7 +115920,7 @@
             {
               "ip": "193.51.208.13",
               "asn": 2200,
-              "as_org": "FR-RENATER - Renater",
+              "as_org": "FR-RENATER RENATER",
               "as_country": "FR"
             }
           ],
@@ -115936,7 +115963,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -115944,7 +115971,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -118026,7 +118053,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -118239,7 +118266,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -119706,7 +119733,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -120229,7 +120256,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -120403,7 +120430,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -120730,7 +120757,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -121134,7 +121161,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -121835,7 +121862,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -122156,7 +122183,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -122510,7 +122537,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -122797,7 +122824,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -122900,7 +122927,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -122908,7 +122935,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -123962,7 +123989,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -124502,7 +124529,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -125539,7 +125566,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -126288,7 +126315,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -126296,7 +126323,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -126407,7 +126434,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -126415,7 +126442,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -126669,7 +126696,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -126782,11 +126809,9 @@
       "annotations": {
         "country_name_iso": "Malta",
         "as_org_aliases": [
-          "AFNIC.fr",
           "Packet Clearing House"
         ],
         "as_org_slugs": [
-          "afnic",
           "packet-clearing-house"
         ],
         "geographic_scope": "country"
@@ -126822,7 +126847,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -126830,7 +126855,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -127471,7 +127496,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -127479,7 +127504,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -128910,7 +128935,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -129029,7 +129054,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -129037,8 +129062,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -129048,16 +129073,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -129068,7 +129093,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -129076,7 +129101,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -129086,7 +129111,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -129094,7 +129119,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -129442,7 +129467,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -129839,7 +129864,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -129960,8 +129985,8 @@
           "ipv6": [
             {
               "ip": "2001:503:a83e::2:30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -129990,7 +130015,7 @@
           "ipv4": [
             {
               "ip": "192.26.92.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -129998,8 +130023,8 @@
           "ipv6": [
             {
               "ip": "2001:503:83eb::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130009,7 +130034,7 @@
           "ipv4": [
             {
               "ip": "192.31.80.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -130017,8 +130042,8 @@
           "ipv6": [
             {
               "ip": "2001:500:856e::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130028,7 +130053,7 @@
           "ipv4": [
             {
               "ip": "192.12.94.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -130036,8 +130061,8 @@
           "ipv6": [
             {
               "ip": "2001:502:1ca1::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130055,8 +130080,8 @@
           "ipv6": [
             {
               "ip": "2001:503:d414::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130074,8 +130099,8 @@
           "ipv6": [
             {
               "ip": "2001:503:eea3::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130093,8 +130118,8 @@
           "ipv6": [
             {
               "ip": "2001:502:8cc::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130112,8 +130137,8 @@
           "ipv6": [
             {
               "ip": "2001:503:39c1::30",
-              "asn": 396600,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130123,16 +130148,16 @@
           "ipv4": [
             {
               "ip": "192.48.79.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:502:7094::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130142,16 +130167,16 @@
           "ipv4": [
             {
               "ip": "192.52.178.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:503:d2d::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130161,16 +130186,16 @@
           "ipv4": [
             {
               "ip": "192.41.162.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:d937::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130180,16 +130205,16 @@
           "ipv4": [
             {
               "ip": "192.55.83.30",
-              "asn": 20172,
-              "as_org": "VGRS-AC27 - VeriSign Global Registry Services",
+              "asn": 36625,
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:501:b1f9::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 27544,
+              "as_org": "NLAMS-5 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -130280,7 +130305,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -130456,7 +130481,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -130815,7 +130840,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -131904,7 +131929,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -132406,7 +132431,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -132674,7 +132699,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -132805,7 +132830,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -133309,7 +133334,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -134058,7 +134083,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -135248,7 +135273,7 @@
             {
               "ip": "37.209.194.2",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -135761,7 +135786,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -135969,8 +135994,8 @@
           "ipv6": [
             {
               "ip": "2001:dce:d454::53",
-              "asn": 38064,
-              "as_org": "NZ-AS-NS1-AP - ASN for anycast peering of",
+              "asn": 45285,
+              "as_org": "NZ-AS-NS2-AP - ASN for anycast peering",
               "as_country": "NZ"
             }
           ]
@@ -136663,7 +136688,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -136792,7 +136817,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -136966,7 +136991,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -137294,7 +137319,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -137687,7 +137712,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -138521,7 +138546,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -139510,7 +139535,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -139694,7 +139719,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -139953,7 +139978,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -139961,7 +139986,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -140479,7 +140504,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -140634,7 +140659,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -140642,7 +140667,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -141356,7 +141381,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -142254,7 +142279,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -143035,7 +143060,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -143361,7 +143386,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -143897,7 +143922,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -144973,7 +144998,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -146328,7 +146353,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -146791,7 +146816,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -146799,7 +146824,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -147681,7 +147706,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -148274,7 +148299,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -150258,7 +150283,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -150434,7 +150459,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -150691,7 +150716,6 @@
       "annotations": {
         "country_name_iso": "Portugal",
         "as_org_aliases": [
-          "AFNIC.fr",
           "DNS.PT",
           "Netnod AB",
           "NIC.br",
@@ -150699,7 +150723,6 @@
           "RcodeZero"
         ],
         "as_org_slugs": [
-          "afnic",
           "dns-pt",
           "netnod",
           "nic-br",
@@ -150875,7 +150898,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -150883,7 +150906,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -151589,7 +151612,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -152203,7 +152226,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -152531,7 +152554,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -152539,7 +152562,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -156163,7 +156186,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -156940,7 +156963,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -158033,7 +158056,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -159051,7 +159074,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -159906,7 +159929,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -161321,7 +161344,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -161683,7 +161706,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -161858,7 +161881,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -162528,7 +162551,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -163917,7 +163940,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -164742,7 +164765,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -166184,7 +166207,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -166366,7 +166389,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -166936,7 +166959,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -167257,7 +167280,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -168131,7 +168154,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -169068,7 +169091,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -169338,12 +169361,10 @@
         ],
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ]
       },
       "ds_records": [
@@ -169366,8 +169387,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -170159,7 +170180,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -170178,7 +170199,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -172285,7 +172306,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -172293,7 +172314,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -172412,7 +172433,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -172420,7 +172441,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -172991,7 +173012,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -174009,7 +174030,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -175638,7 +175659,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -176128,7 +176149,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -177064,7 +177085,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -177427,7 +177448,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -177936,7 +177957,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -178661,7 +178682,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -179026,7 +179047,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -179940,7 +179961,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -180417,7 +180438,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -180594,7 +180615,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -181130,7 +181151,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -181627,7 +181648,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -182648,7 +182669,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -183876,7 +183897,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -184022,7 +184043,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -184030,7 +184051,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -186061,7 +186082,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -186241,7 +186262,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -186524,7 +186545,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -187030,13 +187051,11 @@
       "annotations": {
         "country_name_iso": "Tunisia",
         "as_org_aliases": [
-          "AFNIC.fr",
           "AFRINIC",
           "Packet Clearing House",
           "RGnet"
         ],
         "as_org_slugs": [
-          "afnic",
           "afrinic",
           "packet-clearing-house",
           "rgnet"
@@ -187115,7 +187134,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -187123,7 +187142,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -187563,7 +187582,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -188044,7 +188063,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -188183,7 +188202,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -188298,7 +188317,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -188306,7 +188325,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -188804,7 +188823,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -189306,7 +189325,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -191451,7 +191470,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -193806,7 +193825,7 @@
             {
               "ip": "204.74.105.1",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -193814,7 +193833,7 @@
             {
               "ip": "2610:a1:3180::53",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ]
@@ -193825,7 +193844,7 @@
             {
               "ip": "204.74.107.1",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -193833,7 +193852,7 @@
             {
               "ip": "2610:a1:3280::53",
               "asn": 399169,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ]
@@ -193863,7 +193882,7 @@
             {
               "ip": "37.209.194.15",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -195501,7 +195520,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -195509,8 +195528,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -195520,16 +195539,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -195540,7 +195559,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -195548,7 +195567,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -195558,7 +195577,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -195566,7 +195585,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -197167,7 +197186,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -198139,7 +198158,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -198703,7 +198722,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -199193,7 +199212,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -199670,7 +199689,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -200112,7 +200131,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -200287,7 +200306,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -201197,7 +201216,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -201370,7 +201389,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -201530,7 +201549,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -201538,8 +201557,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -201549,16 +201568,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -201569,7 +201588,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -201577,7 +201596,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -201587,7 +201606,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -201595,7 +201614,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -201692,7 +201711,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -202411,7 +202430,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -202594,7 +202613,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -202613,7 +202632,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -202839,7 +202858,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -202847,7 +202866,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -203250,7 +203269,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -203426,7 +203445,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -203606,7 +203625,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -204189,7 +204208,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -204548,7 +204567,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -204730,7 +204749,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -205615,7 +205634,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -206194,7 +206213,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -206600,7 +206619,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -206608,8 +206627,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -206619,16 +206638,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -206639,7 +206658,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -206647,7 +206666,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -206657,7 +206676,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -206665,7 +206684,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -206986,7 +207005,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -207005,7 +207024,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -207549,12 +207568,10 @@
         "iana_transliteration": "zaixian",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -207580,8 +207597,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -208053,7 +208070,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -208061,8 +208078,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208072,16 +208089,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208092,7 +208109,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -208100,7 +208117,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208110,7 +208127,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -208118,7 +208135,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -208204,7 +208221,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -208212,8 +208229,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208223,16 +208240,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208243,7 +208260,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -208251,7 +208268,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -208261,7 +208278,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -208269,7 +208286,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -209273,7 +209290,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -209292,7 +209309,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -209449,7 +209466,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffc3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -209460,7 +209477,7 @@
           "ipv4": [
             {
               "ip": "125.208.43.1",
-              "asn": 24151,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -210497,7 +210514,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -211581,7 +211598,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -211589,8 +211606,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -211600,16 +211617,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -211620,7 +211637,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -211628,7 +211645,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -211638,7 +211655,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -211646,7 +211663,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -211919,7 +211936,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -211938,7 +211955,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -212561,7 +212578,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -212569,8 +212586,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -212580,16 +212597,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -212600,7 +212617,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -212608,7 +212625,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -212618,7 +212635,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -212626,7 +212643,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -215054,7 +215071,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -215062,8 +215079,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -215073,16 +215090,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -215093,7 +215110,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -215101,7 +215118,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -215111,7 +215128,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -215119,7 +215136,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -215175,12 +215192,10 @@
         "iana_transliteration": "zhongwen wang",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -215206,8 +215221,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -216619,7 +216634,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -218312,7 +218327,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffc3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -218323,7 +218338,7 @@
           "ipv4": [
             {
               "ip": "125.208.43.1",
-              "asn": 24151,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -218422,7 +218437,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -218430,8 +218445,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -218441,16 +218456,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -218461,7 +218476,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -218469,7 +218484,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -218479,7 +218494,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -218487,7 +218502,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -218725,7 +218740,7 @@
           "ipv4": [
             {
               "ip": "125.208.49.10",
-              "asn": 24151,
+              "asn": 24406,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -219433,7 +219448,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -219958,12 +219973,10 @@
         "iana_transliteration": "shouji",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -219989,8 +220002,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -220258,7 +220271,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -220447,7 +220460,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -220587,9 +220600,9 @@
           "ipv6": [
             {
               "ip": "2001:678:b0:0:193:189:123:2",
-              "asn": 0,
-              "as_org": "Not routed",
-              "as_country": "None"
+              "asn": 39200,
+              "as_org": "IRNICAnyCAST-AS Institute for Research in Fundamental Sciences",
+              "as_country": "IR"
             }
           ]
         },
@@ -220606,9 +220619,9 @@
           "ipv6": [
             {
               "ip": "2001:678:b1:0:193:189:122:83",
-              "asn": 0,
-              "as_org": "Not routed",
-              "as_country": "None"
+              "asn": 35285,
+              "as_org": "IRNIC-AS Institute for Research in Fundamental Sciences",
+              "as_country": "IR"
             }
           ]
         }
@@ -220705,7 +220718,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -221162,7 +221175,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -221170,7 +221183,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -221936,7 +221949,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -221944,7 +221957,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -222048,7 +222061,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -222707,7 +222720,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -223637,7 +223650,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -223645,8 +223658,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -223656,16 +223669,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -223676,7 +223689,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -223684,7 +223697,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -223694,7 +223707,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -223702,7 +223715,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -223943,7 +223956,7 @@
             {
               "ip": "37.209.194.3",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -224277,7 +224290,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -224761,12 +224774,10 @@
         "iana_transliteration": "jiankang",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -224792,8 +224803,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -225605,13 +225616,11 @@
         "iana_translation_en": "Tunisia",
         "iana_transliteration": "tunis",
         "as_org_aliases": [
-          "AFNIC.fr",
           "AFRINIC",
           "Packet Clearing House",
           "RGnet"
         ],
         "as_org_slugs": [
-          "afnic",
           "afrinic",
           "packet-clearing-house",
           "rgnet"
@@ -225693,7 +225702,7 @@
             {
               "ip": "192.93.0.4",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -225701,7 +225710,7 @@
             {
               "ip": "2001:660:3005:1::1:2",
               "asn": 2486,
-              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -225824,7 +225833,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -225832,8 +225841,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -225843,16 +225852,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -225863,7 +225872,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -225871,7 +225880,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -225881,7 +225890,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -225889,7 +225898,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -226721,12 +226730,10 @@
         "iana_transliteration": "shijie",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -226752,8 +226759,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -227513,7 +227520,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227521,8 +227528,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227532,16 +227539,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227552,7 +227559,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -227560,7 +227567,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227570,7 +227577,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227578,7 +227585,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227664,7 +227671,7 @@
           "ipv4": [
             {
               "ip": "192.42.173.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227672,8 +227679,8 @@
           "ipv6": [
             {
               "ip": "2001:500:120::30",
-              "asn": 10515,
-              "as_org": "CLT-NIC - VeriSign Infrastructure & Operations",
+              "asn": 396549,
+              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227683,16 +227690,16 @@
           "ipv4": [
             {
               "ip": "192.42.174.30",
-              "asn": 36629,
-              "as_org": "MGTLD - VeriSign Global Registry Services",
+              "asn": 21313,
+              "as_org": "VERISIGN-AS VeriSign Inc.",
               "as_country": "US"
             }
           ],
           "ipv6": [
             {
               "ip": "2001:500:121::30",
-              "asn": 396566,
-              "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
+              "asn": 397194,
+              "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227703,7 +227710,7 @@
             {
               "ip": "192.42.175.30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ],
@@ -227711,7 +227718,7 @@
             {
               "ip": "2001:500:122::30",
               "asn": 36625,
-              "as_org": "KGTLD - VeriSign Global Registry Services",
+              "as_org": "DEFRA-7 - VeriSign Global Registry Services",
               "as_country": "US"
             }
           ]
@@ -227721,7 +227728,7 @@
           "ipv4": [
             {
               "ip": "192.42.176.30",
-              "asn": 397204,
+              "asn": 397210,
               "as_org": "VRSN-AC28 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227729,7 +227736,7 @@
           "ipv6": [
             {
               "ip": "2001:500:123::30",
-              "asn": 396566,
+              "asn": 396549,
               "as_org": "VRSN-AC50-340 - VeriSign Global Registry Services",
               "as_country": "US"
             }
@@ -227829,7 +227836,7 @@
             {
               "ip": "37.209.194.9",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -228648,12 +228655,10 @@
         "iana_transliteration": "xinxi",
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ],
         "language_code": "zh",
         "language_name_en": "Chinese",
@@ -228679,8 +228684,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
@@ -229352,7 +229357,7 @@
             {
               "ip": "37.209.194.6",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -229503,7 +229508,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -229522,7 +229527,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -230413,7 +230418,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd2::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -230432,7 +230437,7 @@
           "ipv6": [
             {
               "ip": "2001:dc7:ffd3::1",
-              "asn": 24406,
+              "asn": 24151,
               "as_org": "CNNIC-CRITICAL-AP - China Internet Network Infomation Center",
               "as_country": "CN"
             }
@@ -230598,7 +230603,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -231752,7 +231757,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -231889,7 +231894,7 @@
             {
               "ip": "37.209.194.10",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -232077,7 +232082,7 @@
             {
               "ip": "37.209.194.4",
               "asn": 397213,
-              "as_org": "SECURITYSERVICES - Vercara, LLC",
+              "as_org": "VERCARA - Vercara, LLC",
               "as_country": "US"
             }
           ],
@@ -232562,7 +232567,7 @@
             {
               "ip": "194.0.9.1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ],
@@ -232570,7 +232575,7 @@
             {
               "ip": "2001:678:c::1",
               "asn": 2484,
-              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+              "as_org": "NIC-FR-DNS-ANYCAST-AFNIC AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
               "as_country": "FR"
             }
           ]
@@ -232672,12 +232677,10 @@
         ],
         "iana_delegation_round": "2012",
         "as_org_aliases": [
-          "Microsoft",
-          "Teleinfo"
+          "Microsoft"
         ],
         "as_org_slugs": [
-          "microsoft",
-          "teleinfo"
+          "microsoft"
         ]
       },
       "ds_records": [
@@ -232700,8 +232703,8 @@
           "ipv4": [
             {
               "ip": "103.61.60.1",
-              "asn": 138457,
-              "as_org": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+              "asn": 139137,
+              "as_org": "CAICTNET - Chinese Academy of Telecommunication Research",
               "as_country": "CN"
             }
           ],
