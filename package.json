@@ -9,8 +9,8 @@
     "checkly:deploy": "npx checkly deploy --config monitoring/checkly/checkly.config.ts"
   },
   "devDependencies": {
-    "checkly": "10.10.0",
+    "checkly": "10.14.0",
     "jiti": "2.7.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
