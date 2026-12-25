@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-24T08:16:46Z",
+  "publication": "2026-12-25T08:32:45Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -20866,7 +20866,7 @@
       "rdap_server": "https://rdap.nic.bid/",
       "tld_created": "2014-02-13",
       "tld_updated": [
-        "2026-12-21"
+        "2026-12-24"
       ],
       "events": {
         "delegation": "2014-03-02"
@@ -108126,7 +108126,7 @@
         "iana": {
           "sponsor": "IRI Domain Management, LLC",
           "admin": "Kirton McConkie",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "IRI Domain Management, LLC",
@@ -108145,7 +108145,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-10-16",
       "tld_updated": [
-        "2026-12-09"
+        "2026-12-24"
       ],
       "events": {
         "delegation": "2014-11-19"
@@ -108178,6 +108178,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "cd5ac0cb52d71dc6d369cc4cca8aad970690bcf3bc33f2202890668e47d34a5a"
+        },
+        {
+          "key_tag": 32699,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "560019356615aaab404a721f0a1dd160d5a8fecd99d4a459b33ff7a88572d13f"
         }
       ],
       "nameservers": [
@@ -125030,7 +125036,7 @@
         "iana": {
           "sponsor": "IRI Domain Management, LLC (\"Applicant\")",
           "admin": "Kirton McConkie",
-          "tech": "Afilias"
+          "tech": "Identity Digital Limited"
         },
         "icann": {
           "registry_operator": "IRI Domain Management, LLC",
@@ -125049,7 +125055,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-10-16",
       "tld_updated": [
-        "2026-12-09"
+        "2026-12-24"
       ],
       "events": {
         "delegation": "2014-11-19"
@@ -125081,6 +125087,12 @@
           "algorithm": 8,
           "digest_type": 2,
           "digest": "32bc7847356b87ef6e35d7ca36f19e481361d235c1e4ab7593012db12280425d"
+        },
+        {
+          "key_tag": 17282,
+          "algorithm": 8,
+          "digest_type": 2,
+          "digest": "da593fd0b36fd91647791ee2982e304e581889758e61595df6e9eb3747843a86"
         }
       ],
       "nameservers": [
