@@ -15,7 +15,7 @@ locked = true
 [tools]
 # pyproject.toml's [tool.uv] required-version stays the authority on what uv the
 # project accepts; tests/test_tool_pins.py fails if this drifts outside it.
-uv = "0.13.13"
+uv = "0.13.15"
 shellcheck = "0.12.0"
-dprint = "0.66.2"
+dprint = "0.67.1"
 arbitre = "3.0.0"
