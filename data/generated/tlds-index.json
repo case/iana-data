@@ -1,6 +1,6 @@
 {
   "description": "Index of per-TLD data files at data/generated/tld/",
-  "publication": "2026-12-25T08:32:45Z",
+  "publication": "2026-12-30T08:58:23Z",
   "count": 1603,
   "tlds": [
     {
@@ -1361,7 +1361,7 @@
       "delegated": true,
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -2960,7 +2960,7 @@
       "delegated": true,
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -3230,7 +3230,7 @@
       "delegated": true,
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -3356,7 +3356,7 @@
       "delegated": true,
       "tld_created": "2016-04-21",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -3383,7 +3383,7 @@
       "delegated": true,
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -3455,7 +3455,7 @@
       "delegated": true,
       "tld_created": "2016-09-22",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -6562,7 +6562,7 @@
       "delegated": true,
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -7594,7 +7594,7 @@
       "delegated": true,
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -8467,7 +8467,7 @@
       "delegated": true,
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -8634,7 +8634,7 @@
       "delegated": true,
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -8850,7 +8850,7 @@
       "delegated": true,
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {
@@ -10515,7 +10515,7 @@
       "delegated": true,
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ]
     },
     {

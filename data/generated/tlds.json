@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-25T08:32:45Z",
+  "publication": "2026-12-30T08:58:23Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -22481,7 +22481,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-08-04"
@@ -49155,7 +49155,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-12-20"
@@ -54296,7 +54296,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-08-10"
@@ -56090,7 +56090,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-04-21",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-05-18"
@@ -56578,7 +56578,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-05-27"
@@ -57428,7 +57428,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-09-22",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-09-30"
@@ -107090,7 +107090,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-06-30",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-08-04"
@@ -123579,7 +123579,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-12-20"
@@ -137161,7 +137161,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-05-27"
@@ -139807,7 +139807,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-05-19",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-05-27"
@@ -143193,7 +143193,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-12-15",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-12-20"
@@ -171657,7 +171657,7 @@
       "rdap_server": "https://rdap.mobile-registry.com/rdap/",
       "tld_created": "2016-08-04",
       "tld_updated": [
-        "2026-12-11"
+        "2026-12-29"
       ],
       "events": {
         "delegation": "2016-08-10"
