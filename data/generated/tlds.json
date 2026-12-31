@@ -1,6 +1,6 @@
 {
   "description": "Enhanced TLD bootstrap data, from IANA sources",
-  "publication": "2026-12-30T08:58:23Z",
+  "publication": "2026-12-31T08:56:45Z",
   "sources": {
     "iana_tlds": "https://data.iana.org/TLD/v1/tlds.json",
     "iana_rdap": "https://data.iana.org/rdap/dns.json"
@@ -34119,7 +34119,7 @@
       "rdap_server": "https://rdap.nic.cba/",
       "tld_created": "2015-03-26",
       "tld_updated": [
-        "2026-11-20"
+        "2026-12-30"
       ],
       "events": {
         "delegation": "2015-06-22"
@@ -34140,12 +34140,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 31729,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "84871955bc863e5911b72369b1d1eb75ff087a8093edb4ba4bfb48f95813c034"
-        },
         {
           "key_tag": 8578,
           "algorithm": 13,
@@ -135004,7 +134998,7 @@
       "rdap_server": "https://rdap.identitydigital.services/rdap/",
       "tld_created": "2014-07-10",
       "tld_updated": [
-        "2026-12-18"
+        "2026-12-30"
       ],
       "events": {
         "delegation": "2014-07-18"
@@ -135027,12 +135021,6 @@
         ]
       },
       "ds_records": [
-        {
-          "key_tag": 44089,
-          "algorithm": 8,
-          "digest_type": 2,
-          "digest": "c9ce8fb22e6e9eaa566d79696115fc26158be3f19c520de9490748be01982f4d"
-        },
         {
           "key_tag": 11134,
           "algorithm": 8,
