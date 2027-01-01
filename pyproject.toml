@@ -18,7 +18,7 @@ required-version = ">=0.10"
 
 [dependency-groups]
 dev = [
-  "langcodes==3.5.1",
+  "langcodes==3.5.2",
   "pydeps==3.0.9",
   "pytest>=9.1.1",
   "pytest-cov>=7.1.0",
