@@ -176,8 +176,8 @@ importers:
   .:
     devDependencies:
       checkly:
-        specifier: 10.14.0
-        version: 10.14.0(bare-buffer@3.7.1)(supports-color@8.1.1)
+        specifier: 10.15.1
+        version: 10.15.1(bare-buffer@3.7.1)(supports-color@8.1.1)
       jiti:
         specifier: 2.7.0
         version: 2.7.0
@@ -645,8 +645,8 @@ packages:
     resolution: {integrity: sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==}
     engines: {node: '>=22'}
 
-  checkly@10.14.0:
-    resolution: {integrity: sha512-7QiKrvYppsmQ6Rur09ANVkkAFNx3MbWL2eE7e763aDVsiAtlaP3UV9yMSsNNwHVzOHldK+gJgWukjWPxETyjWg==}
+  checkly@10.15.1:
+    resolution: {integrity: sha512-12xAMaFJZk7VFG5ObK3vRJELTYBFHWd0s5s0lkmo3hlmauf2gSyuAlyhI41CTsDPcedZJbW8esVRuz5/ChU0cg==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -1716,7 +1716,7 @@ snapshots:
 
   chalk@6.0.1: {}
 
-  checkly@10.14.0(bare-buffer@3.7.1)(supports-color@8.1.1):
+  checkly@10.15.1(bare-buffer@3.7.1)(supports-color@8.1.1):
     dependencies:
       '@oclif/core': 5.1.17
       '@oclif/plugin-help': 7.0.13
