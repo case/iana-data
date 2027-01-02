@@ -30,15 +30,16 @@
       "iana": [
         "AFNIC",
         "Association Française pour le Nommage Internet en Coopération (A.F.N.I.C.)"
-      ],
-      "asn": [
-        "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)"
       ]
     },
     "aliases": [],
     "homepage": "https://www.afnic.fr/",
     "archived": {
       "asn": [
+        {
+          "name": "NIC-FR-DNS-UNICAST-PARIS2 - AFNIC (Association Francaise pour le Nommage Internet en Cooperation)",
+          "archived_on": "2026-12-24"
+        },
         {
           "name": "NIC-FR-DNS-UNICAST-PARIS2 AFNIC Association Francaise pour le Nommage Internet en Cooperation",
           "archived_on": "2026-11-02"
@@ -1375,13 +1376,13 @@
   {
     "display_name": "Teleinfo",
     "slug": "teleinfo",
-    "source_names": {
-      "asn": [
-        "CAICT-AS-AP - China Academy of Information and Communications Technology"
-      ]
-    },
+    "source_names": {},
     "archived": {
       "asn": [
+        {
+          "name": "CAICT-AS-AP - China Academy of Information and Communications Technology",
+          "archived_on": "2026-12-24"
+        },
         {
           "name": "CAICT-AS-AP China Academy of Information and Communications Technology",
           "archived_on": "2026-11-02"
@@ -1459,7 +1460,6 @@
     "slug": "ultradns",
     "source_names": {
       "asn": [
-        "SECURITYSERVICES - Vercara, LLC",
         "VERCARA - Vercara, LLC"
       ]
     },
@@ -1470,6 +1470,10 @@
         {
           "name": "SECURITYSERVICES",
           "archived_on": "2026-11-02"
+        },
+        {
+          "name": "SECURITYSERVICES - Vercara, LLC",
+          "archived_on": "2026-12-24"
         }
       ]
     }
